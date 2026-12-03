@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+    <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      overflow: hidden;
+      height: 100%;
+    }
+    #vis {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #vis.vega-embed { width: 100%; display: flex; }
+    .vega-embed details, .vega-embed summary { display: none !important; }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300, "stroke": null}, "axis": {"labelFontSize": 12, "titleFontSize": 13}, "legend": {"labelFontSize": 12, "titleFontSize": 13}, "title": {"anchor": "start", "fontSize": 18, "subtitleColor": "#555", "subtitleFontSize": 12}}, "layer": [{"mark": {"type": "bar"}, "encoding": {"color": {"field": "region", "legend": {"title": "Region (click to highlight)"}, "scale": {"domain": ["Europe", "North America", "Asia Pacific", "South America", "Africa", "Australia", "Middle East", "Other"], "range": ["#4C78A8", "#F58518", "#54A24B", "#E45756", "#B279A2", "#72B7B2", "#9D755D", "#BAB0AC"]}, "type": "nominal"}, "opacity": {"condition": {"param": "param_8a39bdd63d0ff06d", "value": 1}, "value": 0.25}, "tooltip": [{"field": "country_name", "title": "Country", "type": "nominal"}, {"field": "region", "title": "Region", "type": "nominal"}, {"field": "facilities", "title": "Facilities", "type": "quantitative"}, {"field": "networks", "format": ",", "title": "Network connections", "type": "quantitative"}, {"field": "fac_per_million", "format": ".2f", "title": "Facilities per million people", "type": "quantitative"}], "x": {"field": "facilities", "title": "Number of facilities", "type": "quantitative"}, "y": {"field": "country_name", "sort": "-x", "title": null, "type": "nominal"}}, "name": "view_c6cdee0abe7f944e_0"}, {"mark": {"type": "text", "align": "left", "dx": 4, "fontSize": 11}, "encoding": {"text": {"field": "facilities", "type": "quantitative"}, "x": {"field": "facilities", "type": "quantitative"}, "y": {"field": "country_name", "sort": "-x", "type": "nominal"}}}], "data": {"name": "data-683457ebf2f6218031813cba8fb8645f"}, "height": 620, "params": [{"name": "param_8a39bdd63d0ff06d", "select": {"type": "point", "fields": ["region"]}, "bind": "legend", "views": ["view_c6cdee0abe7f944e_0"]}], "width": 680, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "datasets": {"data-683457ebf2f6218031813cba8fb8645f": [{"country_code": "US", "iso3": "USA", "numeric_id": 840, "country_name": "United States", "facilities": 1381, "networks": 12501, "exchanges": 893, "carriers": 967, "region": "North America", "population": 340003797.0, "pop_missing": false, "fac_per_million": 4.061719346034245}, {"country_code": "BR", "iso3": "BRA", "numeric_id": 76, "country_name": "Brazil", "facilities": 370, "networks": 3728, "exchanges": 223, "carriers": 182, "region": "South America", "population": 211998573.0, "pop_missing": false, "fac_per_million": 1.7452947666775096}, {"country_code": "DE", "iso3": "DEU", "numeric_id": 276, "country_name": "Germany", "facilities": 328, "networks": 4180, "exchanges": 305, "carriers": 534, "region": "Europe", "population": 83516593.0, "pop_missing": false, "fac_per_million": 3.927363272589437}, {"country_code": "GB", "iso3": "GBR", "numeric_id": 826, "country_name": "United Kingdom", "facilities": 248, "networks": 3376, "exchanges": 156, "carriers": 203, "region": "Europe", "population": 69281000.0, "pop_missing": false, "fac_per_million": 3.579625005412739}, {"country_code": "IN", "iso3": "IND", "numeric_id": 356, "country_name": "India", "facilities": 246, "networks": 2619, "exchanges": 207, "carriers": 66, "region": "Asia Pacific", "population": 1450935791.0, "pop_missing": false, "fac_per_million": 0.1695457521455544}, {"country_code": "FR", "iso3": "FRA", "numeric_id": 250, "country_name": "France", "facilities": 227, "networks": 2698, "exchanges": 119, "carriers": 447, "region": "Europe", "population": 68551653.0, "pop_missing": false, "fac_per_million": 3.3113716455531716}, {"country_code": "ID", "iso3": "IDN", "numeric_id": 360, "country_name": "Indonesia", "facilities": 206, "networks": 4261, "exchanges": 217, "carriers": 46, "region": "Asia Pacific", "population": 283487931.0, "pop_missing": false, "fac_per_million": 0.7266623283514669}, {"country_code": "CA", "iso3": "CAN", "numeric_id": 124, "country_name": "Canada", "facilities": 166, "networks": 1309, "exchanges": 100, "carriers": 33, "region": "North America", "population": 41262329.0, "pop_missing": false, "fac_per_million": 4.0230399985420116}, {"country_code": "NL", "iso3": "NLD", "numeric_id": 528, "country_name": "Netherlands, Kingdom of the", "facilities": 162, "networks": 3608, "exchanges": 289, "carriers": 653, "region": "Europe", "population": 17993485.0, "pop_missing": false, "fac_per_million": 9.003258679460927}, {"country_code": "AU", "iso3": "AUS", "numeric_id": 36, "country_name": "Australia", "facilities": 158, "networks": 2204, "exchanges": 138, "carriers": 167, "region": "Australia", "population": 27194286.0, "pop_missing": false, "fac_per_million": 5.810044065874721}, {"country_code": "JP", "iso3": "JPN", "numeric_id": 392, "country_name": "Japan", "facilities": 114, "networks": 1228, "exchanges": 143, "carriers": 134, "region": "Asia Pacific", "population": 123975371.0, "pop_missing": false, "fac_per_million": 0.9195374781334592}, {"country_code": "IT", "iso3": "ITA", "numeric_id": 380, "country_name": "Italy", "facilities": 105, "networks": 1262, "exchanges": 71, "carriers": 92, "region": "Europe", "population": 58952704.0, "pop_missing": false, "fac_per_million": 1.7810887860207396}, {"country_code": "RU", "iso3": "RUS", "numeric_id": 643, "country_name": "Russia", "facilities": 103, "networks": 1081, "exchanges": 117, "carriers": 42, "region": "Europe", "population": 143669648.0, "pop_missing": false, "fac_per_million": 0.7169224775994439}, {"country_code": "NZ", "iso3": "NZL", "numeric_id": 554, "country_name": "New Zealand", "facilities": 93, "networks": 720, "exchanges": 43, "carriers": 13, "region": "Asia Pacific", "population": 5290000.0, "pop_missing": false, "fac_per_million": 17.58034026465028}, {"country_code": "PL", "iso3": "POL", "numeric_id": 616, "country_name": "Poland", "facilities": 81, "networks": 1468, "exchanges": 98, "carriers": 51, "region": "Europe", "population": 36559233.0, "pop_missing": false, "fac_per_million": 2.215582586210165}, {"country_code": "CH", "iso3": "CHE", "numeric_id": 756, "country_name": "Switzerland", "facilities": 78, "networks": 778, "exchanges": 66, "carriers": 61, "region": "Europe", "population": 9005582.0, "pop_missing": false, "fac_per_million": 8.6612947391962}, {"country_code": "ES", "iso3": "ESP", "numeric_id": 724, "country_name": "Spain", "facilities": 72, "networks": 846, "exchanges": 68, "carriers": 89, "region": "Europe", "population": 48848840.0, "pop_missing": false, "fac_per_million": 1.4739346932291535}, {"country_code": "AR", "iso3": "ARG", "numeric_id": 32, "country_name": "Argentina", "facilities": 70, "networks": 593, "exchanges": 36, "carriers": 44, "region": "South America", "population": 45696159.0, "pop_missing": false, "fac_per_million": 1.5318574149744182}, {"country_code": "AT", "iso3": "AUT", "numeric_id": 40, "country_name": "Austria", "facilities": 58, "networks": 514, "exchanges": 28, "carriers": 68, "region": "Europe", "population": 9177982.0, "pop_missing": false, "fac_per_million": 6.3194719710716365}, {"country_code": "HK", "iso3": "HKG", "numeric_id": 344, "country_name": "Hong Kong", "facilities": 57, "networks": 1108, "exchanges": 46, "carriers": 27, "region": "Asia Pacific", "population": 7524100.0, "pop_missing": false, "fac_per_million": 7.57565688919605}]}};
+      var embedOpt = {"mode": "vega-lite", "actions": false};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

@@ -13,7 +13,7 @@ for column in ['net_count', 'ix_count', 'carrier_count']:
 data = data.dropna(subset=['net_count', 'carrier_count', 'region_continent'])
 
 continents = sorted(data['region_continent'].unique())
-colors = plt.cm.tab10.colors
+colors = plt.cm.Paired.colors
 color_by_continent = {
     continent: colors[index % len(colors)]
     for index, continent in enumerate(continents)
@@ -28,7 +28,7 @@ for continent in continents:
         label=continent,
         color=color_by_continent[continent],
         alpha=0.55,
-        s=24,
+        s=45,
         edgecolors='none',
     )
 

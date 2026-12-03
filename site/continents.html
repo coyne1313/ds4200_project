@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facility network counts by continent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+  <header class="page-bar">
+    <a href="index.html#countries">← Back to the story</a>
+    <span>PeeringDB facilities</span>
+  </header>
+
+  <main class="page-main">
+    <h1>A typical facility looks similar on every continent</h1>
+    <p class="lede">
+      Boxplots of how many networks are listed at each facility. Outliers are
+      hidden; the y-axis is a symmetric log so the upper quartiles stay readable.
+    </p>
+
+    <figure>
+      <img
+        src="img/facility_networks_by_continent.png"
+        alt="Boxplots of networks connected to each PeeringDB facility, by continent, on a symmetric log scale, outliers hidden.">
+      <figcaption>
+        Networks per facility, by continent. Boxes show the interquartile
+        range; whiskers follow the usual 1.5× IQR rule. Extreme outliers are
+        omitted so the typical site is visible.
+      </figcaption>
+    </figure>
+
+    <div class="prose">
+      <p>
+        The map and the country ranking make the world look sharply unequal:
+        Europe and North America have the buildings; Africa and much of Asia
+        do not. This chart asks a narrower question. Conditional on a facility
+        existing, how packed is it with networks?
+      </p>
+      <p>
+        The medians barely move. Across continents the typical listed facility
+        has two or three networks. Europe and Australia sit a little higher
+        in the upper quartile; the Middle East a little lower. South America,
+        Africa, and Asia Pacific overlap Europe more than the choropleth
+        would lead you to expect.
+      </p>
+      <p>
+        That is the point of hiding outliers. The giant carrier hotels —
+        visible as the long tail in
+        <a href="networks.html">networks versus carriers</a> —
+        would stretch the boxes until every continent looked the same: a
+        spike at the top. With those tails clipped, you can see that the
+        ordinary interconnection building is a modest room everywhere.
+      </p>
+      <p>
+        So the geographic gap in PeeringDB is mostly a gap in <em>how many
+        facilities get listed</em>, not a gap in how densely each one is
+        filled. Policy and investment arguments that treat “Africa has fewer
+        networks per building” as the main fact are looking at the wrong
+        distribution. The missing objects are the buildings themselves.
+      </p>
+    </div>
+  </main>
+</body>
+</html>

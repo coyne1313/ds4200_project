@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Networks and carriers at PeeringDB facilities</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+  <header class="page-bar">
+    <a href="index.html#growth">← Back to the story</a>
+    <span>PeeringDB facilities</span>
+  </header>
+
+  <main class="page-main">
+    <h1>Most facilities are small. A few are the internet’s living rooms.</h1>
+    <p class="lede">
+      Each point is one PeeringDB facility. Axes use a symmetric log scale
+      because a handful of carrier hotels dwarf everyone else.
+    </p>
+
+    <figure>
+      <img
+        src="img/networks_vs_carriers.png"
+        alt="Scatter plot of networks versus carriers at PeeringDB facilities, colored by continent, on symmetric log scales.">
+      <figcaption>
+        Networks connected to a facility versus carriers available there.
+        Color is continent. Both axes are symlog with a linear threshold at 1.
+      </figcaption>
+    </figure>
+
+    <div class="prose">
+      <p>
+        A facility listing answers “does this building exist in the directory?”
+        This chart asks what is inside it. <em>Networks</em> are autonomous
+        systems that have listed themselves at the site. <em>Carriers</em> are
+        transport providers that can be reached there. Both counts are
+        self-reported, so zeros are common: many sites have networks listed
+        and no carriers, or the reverse.
+      </p>
+      <p>
+        The cloud of points sits near the origin on every continent. The
+        median facility has two or three networks and zero listed carriers.
+        The interesting structure is the long tail: facilities with tens or
+        hundreds of networks, and a smaller set that also stack up on the
+        carrier axis. Those are the carrier hotels and major colocation
+        campuses — Equinix, Digital Realty, DE-CIX-adjacent buildings — where
+        peering actually happens at scale.
+      </p>
+      <p>
+        Europe reaches farther up the carrier axis than other regions. That
+        matches a market with dense city exchanges and a long history of
+        open colocation. North America and Asia Pacific fill out the
+        high-network, low-carrier band: large internet buildings that are
+        busy with networks but not always listed as multi-carrier hotels.
+        Africa, the Middle East, and South America occupy the same small-site
+        cluster; they are not a different shape of facility so much as fewer
+        points in the tail.
+      </p>
+      <p>
+        The log scales are doing real work. On a linear axis the handful of
+        giant sites would flatten everyone else to the axes. The story is
+        inequality <em>within</em> the directory: interconnection is
+        concentrated in buildings, not just in countries. That is the
+        facility-level version of the
+        <a href="index.html#countries">country ranking</a>.
+      </p>
+    </div>
+  </main>
+</body>
+</html>

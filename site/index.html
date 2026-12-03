@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Where the internet meets — PeeringDB facilities</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="dots" aria-label="Story sections">
+    <a href="#density" class="is-active" data-scene="density" aria-label="Facility density map"></a>
+    <a href="#growth" data-scene="growth" aria-label="Growth by region"></a>
+    <a href="#countries" data-scene="countries" aria-label="Top countries"></a>
+  </nav>
+
+  <main class="story">
+    <section class="scene" id="density">
+      <div class="viz">
+        <div class="viz-frame">
+          <iframe
+            src="charts/chart2_density_map.html"
+            title="World map of PeeringDB facilities per million people"
+            loading="eager"></iframe>
+        </div>
+      </div>
+      <aside class="panel">
+        <p class="kicker">Internet infrastructure</p>
+        <h1>Where the internet actually lives</h1>
+        <p>
+          Physical infrastructure defines access to the internet. Traffic between two networks must
+          cross in at least one point of interconnection: a colocation facility, a carrier hotel, or an
+          internet exchange. Those rooms are the integral and physical layer of connectivity.
+        </p>
+        <p>
+          <a href="https://www.peeringdb.com/" target="_blank" rel="noopener">PeeringDB</a>
+          is an industry directory of these connection points. Operators list which
+          facilities they occupy, which exchanges they join, and which carriers
+          they can reach. This project maps <strong>5,893 listed facilities</strong>
+          in 169 countries, using population rates from the 2024 World Bank report to contextualize the
+          data per capita.
+        </p>
+        <p>
+          The map shows facilities per million people, where a darker hue indicates a higher density.
+          Color is capped at 9.5 (the 95th percentile) such that some
+          microstates do not wash out everyone else. Gray indicates that no population
+          figure was available. Hover over a country for a closer look.
+        </p>
+        <p class="note">
+          Even after adjusting for population, Europe and North America stay
+          dark. Much of Africa and Asia stays pale. This indicates that 
+          listed interconnection sites are scarce relative
+          to the number of people in these regions.
+        </p>
+        <div class="grow"></div>
+        <p class="scroll-hint">Scroll</p>
+      </aside>
+    </section>
+
+    <section class="scene" id="growth">
+      <div class="viz">
+        <div class="viz-frame">
+          <iframe
+            src="charts/chart3_growth_by_region.html"
+            title="Cumulative PeeringDB facilities by region over time"
+            loading="lazy"></iframe>
+        </div>
+      </div>
+      <aside class="panel">
+        <p class="kicker">2010 – 2026</p>
+        <h2>Newer regions are growing fastest, but the leaders have not moved much.</h2>
+        <p>
+          Each line is a running total of facilities whose PeeringDB record
+          was created that year (not the year the building opened). Notably, the 2010
+          jump indicates the database coming online, not a boom in construction. Data for 2026
+          is incomplete.
+        </p>
+        <p>
+          Europe still has the most listed sites (2,034), followed by North America
+          with 1,657. Interestingly, Asia Pacific and South America have climbed faster from a
+          smaller base. Africa and the Middle East remain small in absolute
+          terms. <strong>Click a region in the legend to isolate it.</strong>
+        </p>
+        <p>
+          But a listing is only indicates the presence of abuilding. How many networks actually
+          sit inside each facility is a different question, and the
+          distribution is heavily skewed:
+          <a href="networks.html" target="_blank" rel="noopener">networks versus carriers at each site</a>.
+        </p>
+        <p class="note">
+          “Other” is two Antarctic facilities and is left off this chart.
+        </p>
+      </aside>
+    </section>
+
+    <section class="scene panel-left" id="countries">
+      <aside class="panel">
+        <p class="kicker">Concentration</p>
+        <h2>Ten countries host about 60% of the rooms</h2>
+        <p>
+          The top ten countries hold 59% of listed facilities; the top twenty
+          hold 73%. The United States alone has 1,381 sites — more than
+          Brazil, Germany, and the United Kingdom combined.
+        </p>
+        <p>
+          Count and density diverge. India is fifth by facilities (246) but
+          has 0.17 per million people. The Netherlands has 162 facilities and
+          9.0 per million. Click a region in the legend to highlight those
+          countries.
+        </p>
+        <p>
+          The ranking is about how many buildings exist. Whether a typical
+          building is densely interconnected is more stable across continents
+          than the map might suggest:
+          <a href="continents.html" target="_blank" rel="noopener">network counts by continent</a>.
+        </p>
+        <p class="note">
+          Facilities from PeeringDB. Population from the World Bank, 2024.
+        </p>
+      </aside>
+      <div class="viz">
+        <div class="viz-frame">
+          <iframe
+            src="charts/chart1_top_countries.html"
+            title="Top 20 countries by number of PeeringDB facilities"
+            loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const scenes = [...document.querySelectorAll(".scene")];
+    const dots = [...document.querySelectorAll(".dots a")];
+
+    function scrollToScene(id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const html = document.documentElement;
+      html.style.scrollSnapType = "none";
+      el.scrollIntoView({ behavior: "auto", block: "start" });
+      requestAnimationFrame(() => {
+        html.style.scrollSnapType = "";
+      });
+    }
+
+    dots.forEach((dot) => {
+      dot.addEventListener("click", (event) => {
+        event.preventDefault();
+        scrollToScene(dot.dataset.scene);
+        history.replaceState(null, "", "#" + dot.dataset.scene);
+      });
+    });
+
+    if (location.hash) {
+      scrollToScene(location.hash.slice(1));
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const id = entry.target.id;
+          dots.forEach((dot) => {
+            dot.classList.toggle("is-active", dot.dataset.scene === id);
+          });
+        });
+      },
+      { threshold: 0.55 }
+    );
+
+    scenes.forEach((scene) => observer.observe(scene));
+  </script>
+</body>
+</html>
