@@ -1,0 +1,250 @@
+country_code,iso3,numeric_id,country_name,facilities,networks,exchanges,carriers,region,population,pop_missing,fac_per_million
+AF,AFG,4,Afghanistan,0,0,0,0,No facilities listed,42647492.0,False,0.0
+AX,ALA,248,Åland Islands,0,0,0,0,No facilities listed,,True,
+AL,ALB,8,Albania,6,22,1,1,Europe,2377128.0,False,2.524054236877442
+DZ,DZA,12,Algeria,0,0,0,0,No facilities listed,46814308.0,False,0.0
+AS,ASM,16,American Samoa,0,0,0,0,No facilities listed,46765.0,False,0.0
+AD,AND,20,Andorra,0,0,0,0,No facilities listed,81938.0,False,0.0
+AO,AGO,24,Angola,8,27,5,0,Africa,37885849.0,False,0.21116063678551852
+AI,AIA,660,Anguilla,0,0,0,0,No facilities listed,,True,
+AQ,ATA,10,Antarctica,2,0,2,2,Other,,True,
+AG,ATG,28,Antigua and Barbuda,1,0,0,0,North America,93772.0,False,10.664164142814487
+AR,ARG,32,Argentina,70,593,36,44,South America,45696159.0,False,1.5318574149744182
+AM,ARM,51,Armenia,9,9,0,1,Asia Pacific,3033500.0,False,2.9668699522004287
+AW,ABW,533,Aruba,0,0,0,0,No facilities listed,107995.0,False,0.0
+AU,AUS,36,Australia,158,2204,138,167,Australia,27194286.0,False,5.810044065874721
+AT,AUT,40,Austria,58,514,28,68,Europe,9177982.0,False,6.3194719710716365
+AZ,AZE,31,Azerbaijan,7,15,0,0,Asia Pacific,10202830.0,False,0.6860841550824625
+BS,BHS,44,Bahamas,1,2,0,0,North America,401283.0,False,2.492006887907038
+BH,BHR,48,Bahrain,8,8,1,0,Middle East,1588670.0,False,5.0356587585842245
+BD,BGD,50,Bangladesh,36,109,6,0,Asia Pacific,173562364.0,False,0.20741823959023745
+BB,BRB,52,Barbados,0,0,0,0,No facilities listed,282467.0,False,0.0
+BY,BLR,112,Belarus,2,7,0,0,Europe,9132629.0,False,0.21899499038009757
+BE,BEL,56,Belgium,42,364,27,45,Europe,11858610.0,False,3.5417304388962956
+BZ,BLZ,84,Belize,0,0,0,0,No facilities listed,417072.0,False,0.0
+BJ,BEN,204,Benin,1,1,0,0,Africa,14462724.0,False,0.06914326789337888
+BM,BMU,60,Bermuda,0,0,0,0,No facilities listed,64636.0,False,0.0
+BT,BTN,64,Bhutan,3,2,1,0,Asia Pacific,791524.0,False,3.790156710346117
+BO,BOL,68,Bolivia,2,3,1,0,South America,12413315.0,False,0.16111731636553167
+BQ,BES,535,"Bonaire, Sint Eustatius and Saba",1,1,1,0,North America,,True,
+BA,BIH,70,Bosnia and Herzegovina,1,2,1,0,Europe,3164253.0,False,0.31603035534769186
+BW,BWA,72,Botswana,1,2,1,0,Africa,2521139.0,False,0.3966461190755448
+BV,BVT,74,Bouvet Island,0,0,0,0,No facilities listed,,True,
+BR,BRA,76,Brazil,370,3728,223,182,South America,211998573.0,False,1.7452947666775096
+IO,IOT,86,British Indian Ocean Territory,0,0,0,0,No facilities listed,,True,
+BN,BRN,96,Brunei,4,3,5,3,Asia Pacific,462721.0,False,8.644517970872297
+BG,BGR,100,Bulgaria,30,489,55,60,Europe,6441421.0,False,4.657357437124511
+BF,BFA,854,Burkina Faso,3,8,3,0,Africa,23548781.0,False,0.12739512928503605
+BI,BDI,108,Burundi,2,0,1,0,Africa,14047786.0,False,0.14237118931054332
+CV,CPV,132,Cabo Verde,1,2,0,0,Africa,524877.0,False,1.9052082678417992
+KH,KHM,116,Cambodia,9,18,5,0,Asia Pacific,17638801.0,False,0.5102387628274734
+CM,CMR,120,Cameroon,7,23,3,0,Africa,29123744.0,False,0.24035371276440284
+CA,CAN,124,Canada,166,1309,100,33,North America,41262329.0,False,4.0230399985420116
+KY,CYM,136,Cayman Islands,0,0,0,0,No facilities listed,74457.0,False,0.0
+CF,CAF,140,Central African Republic,0,0,0,0,No facilities listed,5330690.0,False,0.0
+TD,TCD,148,Chad,1,0,1,0,Africa,20299123.0,False,0.04926321201167164
+CL,CHL,152,Chile,49,287,25,14,South America,19764771.0,False,2.479158498724827
+CN,CHN,156,China,39,83,8,0,Asia Pacific,1408975000.0,False,0.027679696233077238
+CX,CXR,162,Christmas Island,0,0,0,0,No facilities listed,,True,
+CC,CCK,166,Cocos (Keeling) Islands,0,0,0,0,No facilities listed,,True,
+CO,COL,170,Colombia,24,273,14,13,South America,52886363.0,False,0.45380318552062276
+KM,COM,174,Comoros,0,0,0,0,No facilities listed,866628.0,False,0.0
+CG,COG,178,Republic of the Congo,3,3,1,0,Africa,6332961.0,False,0.47371205980898984
+CD,COD,180,DR Congo,5,19,4,0,Africa,109276265.0,False,0.045755590200671666
+CK,COK,184,Cook Islands,0,0,0,0,No facilities listed,,True,
+CR,CRI,188,Costa Rica,8,6,1,0,North America,5129910.0,False,1.5594815503585833
+CI,CIV,384,Côte d'Ivoire,5,11,0,1,Africa,31934230.0,False,0.15657180398587972
+HR,HRV,191,Croatia,12,67,4,13,Europe,3866200.0,False,3.1038228751745898
+CU,CUB,192,Cuba,0,0,0,0,No facilities listed,10979783.0,False,0.0
+CW,CUW,531,Curaçao,2,8,1,0,North America,155967.0,False,12.823225425891374
+CY,CYP,196,Cyprus,2,4,2,0,Middle East,1358282.0,False,1.4724482839351474
+CZ,CZE,203,Czechia,33,354,23,15,Europe,10905028.0,False,3.0261270305770878
+DK,DNK,208,Denmark,37,273,21,33,Europe,5976992.0,False,6.190404805627981
+DJ,DJI,262,Djibouti,3,19,1,1,Africa,1168722.0,False,2.5669064157258954
+DM,DMA,212,Dominica,0,0,0,0,No facilities listed,66205.0,False,0.0
+DO,DOM,214,Dominican Republic,4,31,3,1,North America,11427557.0,False,0.35003106963281827
+EC,ECU,218,Ecuador,16,40,3,5,South America,18135478.0,False,0.882248595818649
+EG,EGY,818,Egypt,6,33,3,0,Middle East,116538258.0,False,0.051485238435604555
+SV,SLV,222,El Salvador,1,0,0,0,North America,6338193.0,False,0.15777367461041342
+GQ,GNQ,226,Equatorial Guinea,1,1,0,0,Africa,1892516.0,False,0.52839711791076
+ER,ERI,232,Eritrea,0,0,0,0,No facilities listed,3535603.0,False,0.0
+EE,EST,233,Estonia,8,88,16,4,Europe,1372341.0,False,5.82945492410414
+SZ,SWZ,748,Eswatini,0,0,0,0,No facilities listed,1242822.0,False,0.0
+ET,ETH,231,Ethiopia,2,3,0,0,Africa,132059767.0,False,0.015144657948699848
+FK,FLK,238,Falkland Islands (Malvinas),0,0,0,0,No facilities listed,,True,
+FO,FRO,234,Faroe Islands,0,0,0,0,No facilities listed,54640.0,False,0.0
+FJ,FJI,242,Fiji,0,0,0,0,No facilities listed,928784.0,False,0.0
+FI,FIN,246,Finland,37,296,33,113,Europe,5619911.0,False,6.583734155220608
+FR,FRA,250,France,227,2698,119,447,Europe,68551653.0,False,3.3113716455531716
+GF,GUF,254,French Guiana,1,6,0,0,South America,,True,
+PF,PYF,258,French Polynesia,0,0,0,0,No facilities listed,281807.0,False,0.0
+TF,ATF,260,French Southern Territories,0,0,0,0,No facilities listed,,True,
+GA,GAB,266,Gabon,4,11,2,0,Africa,2538952.0,False,1.5754531791069701
+GM,GMB,270,Gambia,1,1,0,0,Africa,2759988.0,False,0.36232041588586616
+GE,GEO,268,Georgia,5,17,2,2,Asia Pacific,3812518.0,False,1.311469217981397
+DE,DEU,276,Germany,328,4180,305,534,Europe,83516593.0,False,3.9273632725894365
+GH,GHA,288,Ghana,7,78,9,0,Africa,34427414.0,False,0.20332633755181265
+GI,GIB,292,Gibraltar,0,0,0,0,No facilities listed,39329.0,False,0.0
+GR,GRC,300,Greece,11,207,23,24,Europe,10405134.0,False,1.0571704314427859
+GL,GRL,304,Greenland,0,0,0,0,No facilities listed,56836.0,False,0.0
+GD,GRD,308,Grenada,0,0,0,0,No facilities listed,117207.0,False,0.0
+GP,GLP,312,Guadeloupe,1,4,0,0,North America,,True,
+GU,GUM,316,Guam,6,28,8,5,Asia Pacific,167777.0,False,35.761755186944576
+GT,GTM,320,Guatemala,6,17,2,1,North America,18406359.0,False,0.32597430051212195
+GG,GGY,831,Guernsey,0,0,0,0,No facilities listed,,True,
+GN,GIN,324,Guinea,1,5,1,0,Africa,14754785.0,False,0.06777462362209954
+GW,GNB,624,Guinea-Bissau,0,0,0,0,No facilities listed,2201352.0,False,0.0
+GY,GUY,328,Guyana,0,0,0,0,No facilities listed,831087.0,False,0.0
+HT,HTI,332,Haiti,0,0,0,0,No facilities listed,11772557.0,False,0.0
+HM,HMD,334,Heard Island and McDonald Islands,0,0,0,0,No facilities listed,,True,
+VA,VAT,336,Holy See,0,0,0,0,No facilities listed,,True,
+HN,HND,340,Honduras,1,0,0,0,North America,10825703.0,False,0.09237275399112649
+HK,HKG,344,Hong Kong,57,1108,46,27,Asia Pacific,7524100.0,False,7.57565688919605
+HU,HUN,348,Hungary,7,147,5,16,Europe,9562065.0,False,0.7320594453185583
+IS,ISL,352,Iceland,20,56,4,1,Europe,386506.0,False,51.745639136261794
+IN,IND,356,India,246,2619,207,66,Asia Pacific,1450935791.0,False,0.16954575214555445
+ID,IDN,360,Indonesia,206,4261,217,46,Asia Pacific,283487931.0,False,0.7266623283514669
+IR,IRN,364,Iran,3,2,0,0,Middle East,91567738.0,False,0.03276263087333226
+IQ,IRQ,368,Iraq,3,2,0,0,Middle East,46042015.0,False,0.06515787808157397
+IE,IRL,372,Ireland,24,297,23,23,Europe,5395790.0,False,4.447912168561045
+IM,IMN,833,Isle of Man,1,0,0,0,Europe,84160.0,False,11.88212927756654
+IL,ISR,376,Israel,21,99,4,2,Middle East,10002200.0,False,2.099538101617644
+IT,ITA,380,Italy,105,1262,71,92,Europe,58952704.0,False,1.7810887860207396
+JM,JAM,388,Jamaica,0,0,0,0,No facilities listed,2839175.0,False,0.0
+JP,JPN,392,Japan,114,1228,143,134,Asia Pacific,123975371.0,False,0.9195374781334593
+JE,JEY,832,Jersey,0,0,0,0,No facilities listed,,True,
+JO,JOR,400,Jordan,4,11,1,0,Middle East,11552876.0,False,0.3462341325224992
+KZ,KAZ,398,Kazakhstan,7,17,2,2,Asia Pacific,20592571.0,False,0.33992841398968593
+KE,KEN,404,Kenya,14,465,21,8,Africa,56432944.0,False,0.2480820422907584
+KI,KIR,296,Kiribati,0,0,0,0,No facilities listed,134518.0,False,0.0
+KP,PRK,408,North Korea,0,0,0,0,No facilities listed,26498823.0,False,0.0
+KR,KOR,410,South Korea,47,218,23,21,Asia Pacific,51751065.0,False,0.9081938700198731
+KW,KWT,414,Kuwait,3,2,2,0,Middle East,4897263.0,False,0.6125870715948888
+KG,KGZ,417,Kyrgyzstan,2,3,1,0,Asia Pacific,7221868.0,False,0.2769366596010894
+LA,LAO,418,Laos,3,1,0,0,Asia Pacific,7769819.0,False,0.3861093804115643
+LV,LVA,428,Latvia,11,64,14,5,Europe,1866124.0,False,5.894570778790691
+LB,LBN,422,Lebanon,2,1,1,0,Middle East,5805962.0,False,0.3444734912147203
+LS,LSO,426,Lesotho,0,0,0,0,No facilities listed,2337423.0,False,0.0
+LR,LBR,430,Liberia,1,2,1,0,Africa,5612817.0,False,0.17816365650260824
+LY,LBY,434,Libya,0,0,0,0,No facilities listed,7381023.0,False,0.0
+LI,LIE,438,Liechtenstein,4,7,2,0,Europe,40450.0,False,98.88751545117428
+LT,LTU,440,Lithuania,11,52,7,4,Europe,2888278.0,False,3.8084976584663943
+LU,LUX,442,Luxembourg,16,172,14,18,Europe,677012.0,False,23.63325908551104
+MO,MAC,446,Macao,1,2,0,0,Asia Pacific,687000.0,False,1.455604075691412
+MG,MDG,450,Madagascar,1,0,1,0,Africa,31964956.0,False,0.031284260175424614
+MW,MWI,454,Malawi,1,0,1,0,Africa,21655286.0,False,0.04617810173460651
+MY,MYS,458,Malaysia,43,318,37,11,Asia Pacific,35557673.0,False,1.2093029822283363
+MV,MDV,462,Maldives,1,2,1,0,Asia Pacific,527799.0,False,1.8946606568030633
+ML,MLI,466,Mali,2,2,1,0,Africa,24478595.0,False,0.08170403570956584
+MT,MLT,470,Malta,0,0,0,0,No facilities listed,568847.0,False,0.0
+MH,MHL,584,Marshall Islands,0,0,0,0,No facilities listed,37548.0,False,0.0
+MQ,MTQ,474,Martinique,1,5,0,0,North America,,True,
+MR,MRT,478,Mauritania,0,0,0,0,No facilities listed,5169395.0,False,0.0
+MU,MUS,480,Mauritius,7,8,2,0,Africa,1245779.0,False,5.61897415191619
+YT,MYT,175,Mayotte,0,0,0,0,No facilities listed,,True,
+MX,MEX,484,Mexico,54,320,13,26,North America,130861007.0,False,0.41265157007388764
+FM,FSM,583,Micronesia,1,0,0,0,Asia Pacific,113160.0,False,8.837044892188052
+MD,MDA,498,Moldova,7,13,4,1,Europe,2402306.0,False,2.9138669261950807
+MC,MCO,492,Monaco,0,0,0,0,No facilities listed,38631.0,False,0.0
+MN,MNG,496,Mongolia,0,0,0,0,No facilities listed,3524788.0,False,0.0
+ME,MNE,499,Montenegro,0,0,0,0,No facilities listed,623525.0,False,0.0
+MS,MSR,500,Montserrat,0,0,0,0,No facilities listed,,True,
+MA,MAR,504,Morocco,5,6,2,0,Africa,38081173.0,False,0.13129847654640261
+MZ,MOZ,508,Mozambique,7,20,0,0,Africa,34631766.0,False,0.20212656784525515
+MM,MMR,104,Myanmar,9,13,3,0,Asia Pacific,54500091.0,False,0.1651373389449937
+NA,NAM,516,Namibia,1,2,0,0,Africa,3030131.0,False,0.33001873516359526
+NR,NRU,520,Nauru,0,0,0,0,No facilities listed,11947.0,False,0.0
+NP,NPL,524,Nepal,8,4,2,0,Asia Pacific,29651054.0,False,0.269804911488138
+NL,NLD,528,"Netherlands, Kingdom of the",162,3608,289,653,Europe,17993485.0,False,9.003258679460927
+NC,NCL,540,New Caledonia,2,2,1,0,Asia Pacific,292639.0,False,6.8343590567217625
+NZ,NZL,554,New Zealand,93,720,43,13,Asia Pacific,5290000.0,False,17.58034026465028
+NI,NIC,558,Nicaragua,1,0,0,0,North America,6916140.0,False,0.14458932294603638
+NE,NER,562,Niger,0,0,0,0,No facilities listed,27032412.0,False,0.0
+NG,NGA,566,Nigeria,18,302,11,7,Africa,232679478.0,False,0.07735963719155327
+NU,NIU,570,Niue,0,0,0,0,No facilities listed,,True,
+NF,NFK,574,Norfolk Island,0,0,0,0,No facilities listed,,True,
+MK,MKD,807,North Macedonia,5,9,3,0,Europe,1824359.0,False,2.7406886473550434
+MP,MNP,580,Northern Mariana Islands,2,2,2,0,Asia Pacific,44278.0,False,45.169158498577175
+NO,NOR,578,Norway,49,273,16,30,Europe,5572279.0,False,8.793529541503574
+OM,OMN,512,Oman,5,36,2,1,Middle East,5281538.0,False,0.9466939365010721
+PK,PAK,586,Pakistan,19,26,3,0,Asia Pacific,251269164.0,False,0.07561612295570021
+PW,PLW,585,Palau,0,0,0,0,No facilities listed,17695.0,False,0.0
+PS,PSE,275,Palestine,3,18,1,0,Middle East,5289152.0,False,0.5671986738138741
+PA,PAN,591,Panama,9,34,0,0,North America,4515577.0,False,1.9931007709535238
+PG,PNG,598,Papua New Guinea,2,0,0,0,Asia Pacific,10576502.0,False,0.18909843727160455
+PY,PRY,600,Paraguay,10,34,4,0,South America,6929153.0,False,1.4431778314030588
+PE,PER,604,Peru,15,158,12,5,South America,34217848.0,False,0.43836771967658517
+PH,PHL,608,Philippines,23,384,45,13,Asia Pacific,115843670.0,False,0.19854343357733745
+PN,PCN,612,Pitcairn,0,0,0,0,No facilities listed,,True,
+PL,POL,616,Poland,81,1468,98,51,Europe,36559233.0,False,2.215582586210165
+PT,PRT,620,Portugal,14,138,17,17,Europe,10694681.0,False,1.3090619533205339
+PR,PRI,630,Puerto Rico,11,58,3,7,North America,3202521.0,False,3.4347940263311307
+QA,QAT,634,Qatar,6,29,4,0,Middle East,2857822.0,False,2.0995009486245118
+RE,REU,638,Réunion,0,0,0,0,No facilities listed,,True,
+RO,ROU,642,Romania,45,315,38,34,Europe,19051804.0,False,2.3619810491436923
+RU,RUS,643,Russia,103,1081,117,42,Europe,143669648.0,False,0.7169224775994439
+RW,RWA,646,Rwanda,5,14,2,0,Africa,14256567.0,False,0.3507155684815286
+BL,BLM,652,Saint Barthélemy,1,4,1,0,North America,,True,
+SH,SHN,654,"Saint Helena, Ascension and Tristan da Cunha",0,0,0,0,No facilities listed,,True,
+KN,KNA,659,Saint Kitts and Nevis,0,0,0,0,No facilities listed,46843.0,False,0.0
+LC,LCA,662,Saint Lucia,0,0,0,0,No facilities listed,179744.0,False,0.0
+MF,MAF,663,Saint Martin (French part),1,4,1,0,North America,26129.0,False,38.27165218722492
+PM,SPM,666,Saint Pierre and Miquelon,0,0,0,0,No facilities listed,,True,
+VC,VCT,670,Saint Vincent and the Grenadines,0,0,0,0,No facilities listed,100616.0,False,0.0
+WS,WSM,882,Samoa,0,0,0,0,No facilities listed,218019.0,False,0.0
+SM,SMR,674,San Marino,0,0,0,0,No facilities listed,33977.0,False,0.0
+ST,STP,678,Sao Tome and Principe,0,0,0,0,No facilities listed,235536.0,False,0.0
+SA,SAU,682,Saudi Arabia,22,69,5,0,Middle East,35300280.0,False,0.6232245183324325
+SN,SEN,686,Senegal,2,4,1,0,Africa,18501984.0,False,0.10809651548720396
+RS,SRB,688,Serbia,10,59,9,6,Europe,6586476.0,False,1.5182625731878474
+SC,SYC,690,Seychelles,0,0,0,0,No facilities listed,121354.0,False,0.0
+SL,SLE,694,Sierra Leone,2,10,3,0,Africa,8642022.0,False,0.23142732105981678
+SG,SGP,702,Singapore,46,1138,68,58,Asia Pacific,6036860.0,False,7.6198553552674735
+SX,SXM,534,Sint Maarten (Dutch part),1,2,1,0,North America,43350.0,False,23.06805074971165
+SK,SVK,703,Slovakia,6,100,15,7,Europe,5422069.0,False,1.106588647248864
+SI,SVN,705,Slovenia,11,36,6,2,Europe,2127400.0,False,5.170630816959669
+SB,SLB,90,Solomon Islands,1,0,0,0,Asia Pacific,819198.0,False,1.2207061052395147
+SO,SOM,706,Somalia,2,1,0,0,Africa,19009151.0,False,0.10521248423982744
+ZA,ZAF,710,South Africa,28,975,34,18,Africa,64007187.0,False,0.43745087563370033
+GS,SGS,239,South Georgia and the South Sandwich Islands,0,0,0,0,No facilities listed,,True,
+SS,SSD,728,South Sudan,1,0,0,0,Africa,11943408.0,False,0.08372819550332702
+ES,ESP,724,Spain,72,846,68,89,Europe,48848840.0,False,1.4739346932291535
+LK,LKA,144,Sri Lanka,1,0,0,0,Asia Pacific,21916000.0,False,0.04562876437306077
+SD,SDN,729,Sudan,3,2,0,0,Africa,50448963.0,False,0.05946603897487447
+SR,SUR,740,Suriname,2,0,0,0,South America,634431.0,False,3.1524310760350613
+SJ,SJM,744,Svalbard and Jan Mayen,0,0,0,0,No facilities listed,,True,
+SE,SWE,752,Sweden,57,650,116,103,Europe,10569709.0,False,5.392769091372336
+CH,CHE,756,Switzerland,78,778,66,61,Europe,9005582.0,False,8.6612947391962
+SY,SYR,760,Syria,0,0,0,0,No facilities listed,24672760.0,False,0.0
+TW,TWN,158,Taiwan,21,287,14,5,Asia Pacific,,True,
+TJ,TJK,762,Tajikistan,1,3,0,0,Asia Pacific,10590927.0,False,0.09442044119461876
+TZ,TZA,834,Tanzania,15,84,5,12,Africa,68560157.0,False,0.21878596339853773
+TH,THA,764,Thailand,41,454,60,1,Asia Pacific,71668011.0,False,0.5720822920563541
+TL,TLS,626,Timor-Leste,0,0,0,0,No facilities listed,1400638.0,False,0.0
+TG,TGO,768,Togo,1,4,1,0,Africa,8406558.0,False,0.11895474937542808
+TK,TKL,772,Tokelau,0,0,0,0,No facilities listed,,True,
+TO,TON,776,Tonga,0,0,0,0,No facilities listed,104175.0,False,0.0
+TT,TTO,780,Trinidad and Tobago,5,10,2,0,North America,1368333.0,False,3.6540812799223583
+TN,TUN,788,Tunisia,2,0,0,0,Africa,12277109.0,False,0.16290480112215344
+TR,TUR,792,Turkey,50,421,55,23,Middle East,85518661.0,False,0.5846677136350393
+TM,TKM,795,Turkmenistan,0,0,0,0,No facilities listed,7494498.0,False,0.0
+TC,TCA,796,Turks and Caicos Islands,0,0,0,0,No facilities listed,46535.0,False,0.0
+TV,TUV,798,Tuvalu,0,0,0,0,No facilities listed,9646.0,False,0.0
+UG,UGA,800,Uganda,2,18,2,0,Africa,50015092.0,False,0.03998793004319576
+UA,UKR,804,Ukraine,55,626,77,8,Europe,37860221.0,False,1.4527120694831654
+AE,ARE,784,United Arab Emirates,15,184,12,8,Middle East,10986400.0,False,1.365324401077696
+GB,GBR,826,United Kingdom,248,3376,156,203,Europe,69281000.0,False,3.579625005412739
+US,USA,840,United States,1381,12501,893,967,North America,340003797.0,False,4.061719346034245
+UM,UMI,581,United States Minor Outlying Islands,0,0,0,0,No facilities listed,,True,
+UY,URY,858,Uruguay,1,2,0,1,South America,3386588.0,False,0.29528244947422005
+UZ,UZB,860,Uzbekistan,7,3,3,0,Asia Pacific,36361859.0,False,0.1925094093786569
+VU,VUT,548,Vanuatu,1,2,1,0,Asia Pacific,327777.0,False,3.0508546969433485
+VE,VEN,862,Venezuela,8,34,3,4,South America,28405543.0,False,0.28163517240279473
+VN,VNM,704,Vietnam,15,59,1,0,Asia Pacific,100987686.0,False,0.14853296074137198
+VG,VGB,92,Virgin Islands (British),0,0,0,0,No facilities listed,39471.0,False,0.0
+VI,VIR,850,Virgin Islands (U.S.),0,0,0,0,No facilities listed,104377.0,False,0.0
+WF,WLF,876,Wallis and Futuna,0,0,0,0,No facilities listed,,True,
+EH,ESH,732,Western Sahara,0,0,0,0,No facilities listed,,True,
+YE,YEM,887,Yemen,1,0,0,0,Middle East,40583164.0,False,0.024640759897380106
+ZM,ZMB,894,Zambia,5,3,0,0,Africa,21314956.0,False,0.2345770734877426
+ZW,ZWE,716,Zimbabwe,1,0,0,0,Africa,16634373.0,False,0.06011648289959592

@@ -1,0 +1,137 @@
+region,year,new_facilities,cumulative_facilities
+Africa,2010,2,2
+Africa,2011,1,3
+Africa,2012,5,8
+Africa,2013,2,10
+Africa,2014,8,18
+Africa,2015,4,22
+Africa,2016,9,31
+Africa,2017,14,45
+Africa,2018,17,62
+Africa,2019,18,80
+Africa,2020,13,93
+Africa,2021,19,112
+Africa,2022,23,135
+Africa,2023,22,157
+Africa,2024,12,169
+Africa,2025,8,177
+Africa,2026,5,182
+Asia Pacific,2010,45,45
+Asia Pacific,2011,17,62
+Asia Pacific,2012,19,81
+Asia Pacific,2013,13,94
+Asia Pacific,2014,31,125
+Asia Pacific,2015,46,171
+Asia Pacific,2016,51,222
+Asia Pacific,2017,57,279
+Asia Pacific,2018,64,343
+Asia Pacific,2019,117,460
+Asia Pacific,2020,104,564
+Asia Pacific,2021,90,654
+Asia Pacific,2022,182,836
+Asia Pacific,2023,114,950
+Asia Pacific,2024,92,1042
+Asia Pacific,2025,60,1102
+Asia Pacific,2026,36,1138
+Australia,2010,24,24
+Australia,2011,1,25
+Australia,2012,8,33
+Australia,2013,8,41
+Australia,2014,6,47
+Australia,2015,5,52
+Australia,2016,6,58
+Australia,2017,12,70
+Australia,2018,11,81
+Australia,2019,10,91
+Australia,2020,10,101
+Australia,2021,7,108
+Australia,2022,30,138
+Australia,2023,3,141
+Australia,2024,11,152
+Australia,2025,4,156
+Australia,2026,2,158
+Europe,2010,383,383
+Europe,2011,61,444
+Europe,2012,58,502
+Europe,2013,79,581
+Europe,2014,96,677
+Europe,2015,74,751
+Europe,2016,122,873
+Europe,2017,143,1016
+Europe,2018,126,1142
+Europe,2019,144,1286
+Europe,2020,135,1421
+Europe,2021,133,1554
+Europe,2022,148,1702
+Europe,2023,113,1815
+Europe,2024,107,1922
+Europe,2025,74,1996
+Europe,2026,38,2034
+Middle East,2010,2,2
+Middle East,2011,2,4
+Middle East,2012,4,8
+Middle East,2013,4,12
+Middle East,2014,1,13
+Middle East,2015,4,17
+Middle East,2016,9,26
+Middle East,2017,3,29
+Middle East,2018,4,33
+Middle East,2019,10,43
+Middle East,2020,22,65
+Middle East,2021,9,74
+Middle East,2022,22,96
+Middle East,2023,18,114
+Middle East,2024,29,143
+Middle East,2025,5,148
+Middle East,2026,6,154
+North America,2010,180,180
+North America,2011,30,210
+North America,2012,26,236
+North America,2013,61,297
+North America,2014,85,382
+North America,2015,104,486
+North America,2016,190,676
+North America,2017,129,805
+North America,2018,115,920
+North America,2019,120,1040
+North America,2020,159,1199
+North America,2021,113,1312
+North America,2022,95,1407
+North America,2023,85,1492
+North America,2024,73,1565
+North America,2025,72,1637
+North America,2026,20,1657
+Other,2010,0,0
+Other,2011,0,0
+Other,2012,0,0
+Other,2013,0,0
+Other,2014,0,0
+Other,2015,0,0
+Other,2016,0,0
+Other,2017,0,0
+Other,2018,0,0
+Other,2019,0,0
+Other,2020,0,0
+Other,2021,0,0
+Other,2022,0,0
+Other,2023,2,2
+Other,2024,0,2
+Other,2025,0,2
+Other,2026,0,2
+South America,2010,2,2
+South America,2011,5,7
+South America,2012,6,13
+South America,2013,11,24
+South America,2014,12,36
+South America,2015,19,55
+South America,2016,21,76
+South America,2017,29,105
+South America,2018,72,177
+South America,2019,56,233
+South America,2020,50,283
+South America,2021,34,317
+South America,2022,110,427
+South America,2023,40,467
+South America,2024,48,515
+South America,2025,26,541
+South America,2026,27,568
