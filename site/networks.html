@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Networks and carriers at PeeringDB facilities</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+  <header class="page-bar">
+    <a href="index.html#growth">← Back to the story</a>
+    <span>PeeringDB facilities</span>
+  </header>
+
+  <main class="page-main">
+    <h1>Most facilities are small. A few are the internet’s living rooms.</h1>
+    <p class="lede">
+      Each point is one PeeringDB facility. Axes use a symmetric log scale
+      because a handful of carrier hotels dwarf everyone else.
+    </p>
+
+    <figure>
+      <img
+        src="img/networks_vs_carriers.png"
+        alt="Scatter plot of networks versus carriers at PeeringDB facilities, colored by continent, on symmetric log scales.">
+      <figcaption>
+        Networks connected to a facility versus carriers available there.
+        Color is continent. Both axes are symlog with a linear threshold at 1.
+      </figcaption>
+    </figure>
+
+    <div class="prose">
+      <p>
+        While the facility directory tells us where infrastructure exists, 
+        this chart provides a better understanding of what exists within 
+        each facility. <em>Networks</em> represent autonomous systems that 
+        have listed themselves at a given site, while <em>carriers</em> 
+        represent transport providers accessible through that site. Both 
+        metrics are self-reported, meaning that a facility may have a 
+        number of listed networks but no listed carriers, or vice versa.
+      </p>
+      <p>
+        Across all continents, the majority of facilities are concentrated 
+        around the origin, with the median facility housing two or three 
+        networks and zero listed carriers. What's particularly interesting 
+        is the distribution of facilities outside of this cluster. A 
+        relatively small subset of facilities house tens or even hundreds 
+        of networks, with some also having a considerable number of 
+        carriers. These tend to be larger colocation facilities and carrier 
+        hotels, such as those operated by Equinix and Digital Realty, where 
+        much of the world's interconnection activity is concentrated.
+      </p>
+      <p>
+        Europe generally sees higher carrier counts than other regions, 
+        which is consistent with its density of internet exchanges and 
+        established colocation market. North America and Asia Pacific, 
+        comparatively, have a greater presence of facilities with high 
+        network counts but relatively few listed carriers. Africa, the 
+        Middle East, and South America follow a similar overall distribution 
+        to the other regions. The primary difference is not necessarily 
+        the composition of their average facility, but rather the number 
+        of larger facilities that exist within each region.
+      </p>
+      <p>
+        The use of logarithmic scales here is particularly important, as 
+        the presence of a handful of disproportionately large facilities 
+        would otherwise make it difficult to distinguish between the 
+        majority of smaller sites. Much like what we saw in the
+        <a href="index.html#countries">country ranking</a>, the distribution 
+        of internet infrastructure is far from uniform. At the facility 
+        level, we can see that this concentration exists not only between 
+        countries, but between individual buildings within them.
+      </p>
+    </div>
+  </main>
+</body>
+</html>
