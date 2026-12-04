@@ -41,6 +41,38 @@ a:hover {
   color: var(--accent);
 }
 
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 1.5rem;
+  padding: 0.8rem 1.75rem;
+}
+
+.site-nav a {
+  font-size: 0.88rem;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.scene,
+.project-details {
+  scroll-margin-top: 5rem;
+}
+
 .story {
   background: var(--bg);
 }
@@ -196,35 +228,6 @@ h2 {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-}
-
-.page-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.9rem 1.75rem;
-  border-bottom: 1px solid var(--line);
-  background: var(--bg);
-  position: sticky;
-  top: 0;
-  z-index: 5;
-}
-
-.page-bar a {
-  font-size: 0.88rem;
-  text-decoration: none;
-}
-
-.page-bar a:hover {
-  text-decoration: underline;
-}
-
-.page-bar span {
-  font-size: 0.75rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--muted);
 }
 
 .page-main {

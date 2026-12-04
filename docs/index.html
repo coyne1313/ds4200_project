@@ -10,6 +10,14 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="project.html">Project introduction</a>
+      <a href="index.html" aria-current="page">Overview</a>
+      <a href="networks.html">Networks and carriers</a>
+      <a href="continents.html">Networks by continent</a>
+    </nav>
+  </header>
   <nav class="dots" aria-label="Story sections">
     <a href="#density" class="is-active" data-scene="density" aria-label="Facility density map"></a>
     <a href="#growth" data-scene="growth" aria-label="Growth by region"></a>
@@ -30,23 +38,10 @@
         <p class="kicker">Internet infrastructure</p>
         <h1>Where the internet actually lives</h1>
         <p>
-          Physical infrastructure defines access to the internet. Traffic between two networks must
-          cross in at least one point of interconnection: a colocation facility, a carrier hotel, or an
-          internet exchange. Those rooms are the integral and physical layer of connectivity.
-        </p>
-        <p>
-          <a href="https://www.peeringdb.com/" target="_blank" rel="noopener">PeeringDB</a>
-          is an industry directory of these connection points. Operators list which
-          facilities they occupy, which exchanges they join, and which carriers
-          they can reach. This project maps <strong>5,893 listed facilities</strong>
-          in 169 countries, using population rates from the 2024 World Bank report to contextualize the
-          data per capita.
-        </p>
-        <p>
           The map shows facilities per million people, where a darker hue indicates a higher density.
           Color is capped at 9.5 (the 95th percentile) such that some
-          microstates do not wash out everyone else. Gray indicates that no population
-          figure was available. Hover over a country for a closer look.
+          microstates do not wash out everyone else. Gray marks countries or geographic areas without
+          a matched population estimate. Hover over a country for a closer look.
         </p>
         <p class="note">
           Even after adjusting for population, Europe and North America stay
@@ -84,7 +79,7 @@
           terms. <strong>Click a region in the legend to isolate it.</strong>
         </p>
         <p>
-          But a listing is only indicates the presence of abuilding. How many networks actually
+          But a listing only indicates the presence of a building. How many networks actually
           sit inside each facility is a different question, and the
           distribution is heavily skewed:
           <a href="networks.html" target="_blank" rel="noopener">networks versus carriers at each site</a>.
@@ -98,17 +93,18 @@
     <section class="scene panel-left" id="countries">
       <aside class="panel">
         <p class="kicker">Concentration</p>
-        <h2>Ten countries host about 60% of the infra</h2>
+        <h2>Ten countries host about 60% of the infrastructure</h2>
         <p>
           The top ten countries hold 59% of listed facilities, with the top twenty
           holding 73%. The United States alone has 1,381 sites, more than
           Brazil, Germany, and the United Kingdom combined.
         </p>
+        <p>The figures above refer to the facilities view.</p>
         <p>
           Count and density also diverge. India is fifth by facility count, having 246 sites, but only
-          has 0.17 sites per million people. Conversely, the Netherlands has 162 facilities, equaiting to
-          9.0 per million. <strong>Click a region in the legend to highlight those
-          countries.</strong>
+          has 0.17 sites per million people. Conversely, the Netherlands has 162 facilities, equating to
+          9.0 per million. <strong>Use the dropdown to choose facilities, network connections, or exchanges;
+          click a region in the legend to highlight those countries.</strong>
         </p>
         <p>
           This ranking is about how many buildings exist. However, the interconnectedness of
