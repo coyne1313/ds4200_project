@@ -1,4 +1,15 @@
+"""
+charts_ksenia.py  --  3 Altair charts for "The Geography of the Internet".
 
+Run from the repo root AFTER clean_data.py:
+    pip install altair pandas
+    python charts_ksenia.py
+
+Writes 3 standalone HTML files to charts/ (open them in a browser):
+    chart1_top_countries.html   bar chart, colored by region      (interactive: dropdown + legend click + tooltip)
+    chart2_density_map.html     choropleth, facilities per million (tooltip)
+    chart3_growth_by_region.html line chart over time              (interactive: legend click + tooltip)
+"""
 
 from pathlib import Path
 
@@ -35,47 +46,74 @@ countries = pd.read_csv(CLEAN / "country_table.csv", keep_default_na=False, na_v
 ts = pd.read_csv(CLEAN / "facilities_by_year.csv")
 
 # ================================================================ CHART 1
-# Top 20 countries by number of facilities, colored by region.
-top = countries.nlargest(20, "facilities")
-
+# Top 20 countries, colored by region. A dropdown switches what is being counted:
+# facilities, network connections, or exchanges. The ranking re-sorts itself.
+metric_param = alt.param(
+    name="metric",
+    value="facilities",
+    bind=alt.binding_select(
+        options=["facilities", "networks", "exchanges"],
+        labels=["Facilities", "Network connections", "Exchanges"],
+        name="Show: ",
+    ),
+)
 pick_region = alt.selection_point(fields=["region"], bind="legend")
 
-bars = (
-    alt.Chart(top)
-    .mark_bar()
-    .encode(
-        y=alt.Y("country_name:N", sort="-x", title=None),
-        x=alt.X("facilities:Q", title="Number of facilities"),
-        color=alt.Color("region:N", scale=region_scale,
-                        legend=alt.Legend(title="Region (click to highlight)")),
-        opacity=alt.condition(pick_region, alt.value(1), alt.value(0.25)),
-        tooltip=[
-            alt.Tooltip("country_name:N", title="Country"),
-            alt.Tooltip("region:N", title="Region"),
-            alt.Tooltip("facilities:Q", title="Facilities"),
-            alt.Tooltip("networks:Q", title="Network connections", format=","),
-            alt.Tooltip("fac_per_million:Q", title="Facilities per million people", format=".2f"),
-        ],
+with_fac = countries[countries["facilities"] > 0][
+    ["country_name", "region", "facilities", "networks", "exchanges", "fac_per_million"]
+]
+
+base = (
+    alt.Chart(with_fac)
+    .transform_fold(["facilities", "networks", "exchanges"], as_=["metric", "value"])
+    .transform_filter(alt.datum.metric == metric_param)
+    .transform_window(
+        row="row_number()",
+        sort=[alt.SortField("value", order="descending")],
     )
-    .add_params(pick_region)
+    .transform_filter("datum.row <= 20")
 )
 
-labels = (
-    alt.Chart(top)
-    .mark_text(align="left", dx=4, fontSize=11)
-    .encode(
-        y=alt.Y("country_name:N", sort="-x"),
-        x="facilities:Q",
-        text="facilities:Q",
-    )
+# same y definition for bars and labels; bars are ordered by the value being shown
+y_enc = alt.Y(
+    "country_name:N",
+    sort=alt.EncodingSortField(field="value", op="max", order="descending"),
+    title=None,
 )
 
-chart1 = (bars + labels).properties(
-    width=620, height=480,
-    title=alt.TitleParams(
-        "Ten countries host about 60% of the world's interconnection facilities",
-        subtitle="Top 20 countries by number of PeeringDB facilities, colored by region",
-    ),
+bars = base.mark_bar().encode(
+    y=y_enc,
+    x=alt.X("value:Q", title="Count (change with the dropdown)"),
+    color=alt.Color("region:N", scale=region_scale,
+                    legend=alt.Legend(title="Region (click to highlight)")),
+    opacity=alt.condition(pick_region, alt.value(1), alt.value(0.25)),
+    tooltip=[
+        alt.Tooltip("country_name:N", title="Country"),
+        alt.Tooltip("region:N", title="Region"),
+        alt.Tooltip("facilities:Q", title="Facilities", format=","),
+        alt.Tooltip("networks:Q", title="Network connections", format=","),
+        alt.Tooltip("exchanges:Q", title="Exchanges", format=","),
+        alt.Tooltip("fac_per_million:Q", title="Facilities per million people", format=".2f"),
+    ],
+)
+
+labels = base.mark_text(align="left", dx=4, fontSize=11).encode(
+    y=y_enc,
+    x="value:Q",
+    text=alt.Text("value:Q", format=","),
+)
+
+chart1 = (
+    alt.layer(bars, labels)
+    .add_params(metric_param, pick_region)
+    .properties(
+        width=620, height=480,
+        title=alt.TitleParams(
+            "Where the world's interconnection infrastructure is concentrated",
+            subtitle="Top 20 countries for the measure chosen in the dropdown, colored by region. "
+                     "By facilities, the top 10 countries hold about 60% of the world total.",
+        ),
+    )
 )
 style(chart1).save(OUT / "chart1_top_countries.html")
 

@@ -12,7 +12,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 12,Equinix TR1 - Toronto,"Equinix, Inc.",Toronto,CA,Canada,North America,43.644672,-79.384128,True,45,5,1,2010
 15,"Equinix MI1 - Miami, NOTA","Equinix, Inc.",Miami,US,United States,North America,25.782648,-80.193157,True,334,10,16,2010
 16,Digital Realty NYC (111 8th Ave),Digital Realty,New York,US,United States,North America,40.741469,-74.003387,True,131,6,3,2010
-18,NIKHEF Amsterdam,Nikhef,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.356394,4.950837,True,509,29,43,2010
+18,NIKHEF Amsterdam,Nikhef,Amsterdam,NL,Netherlands,Europe,52.356394,4.950837,True,509,29,43,2010
 19,CoreSite - Los Angeles (LA1) One Wilshire,CoreSite,Los Angeles,US,United States,North America,34.047942,-118.255564,True,335,5,9,2010
 20,CoreSite - San Jose (SV1),CoreSite,San Jose,US,United States,North America,37.334147,-121.891649,True,56,3,4,2010
 21,FedConnect San Francisco,60 Fed LLC,San Francisco,US,United States,North America,37.783322,-122.392048,True,0,0,0,2010
@@ -41,10 +41,10 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 58,Digital Realty Frankfurt FRA1-27,Digital Realty,Frankfurt,DE,Germany,Europe,50.11925,8.735199,True,620,30,37,2010
 59,ITENOS Frankfurt (FRA1),ITENOS GmbH,Frankfurt,DE,Germany,Europe,50.099697,8.631763,True,65,5,7,2010
 60,"Equinix FR5 - Frankfurt, KleyerStrasse","Equinix, Inc.",Frankfurt,DE,Germany,Europe,50.09885,8.632004,True,559,35,43,2010
-61,Digital Realty AMS17 - Amsterdam,Digital Realty,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.356353,4.951609,True,152,9,16,2010
-62,"Equinix AM7 - Amsterdam, Kuiperberweg","Equinix, Inc.",Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.303078,4.938009,True,220,12,26,2010
-63,Global Switch Amsterdam,Global Switch,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.343984,4.828711,True,99,5,12,2010
-64,Digital Realty AMS3/5/7/8/10 - Amsterdam,Digital Realty,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.28415,4.770855,True,121,4,13,2010
+61,Digital Realty AMS17 - Amsterdam,Digital Realty,Amsterdam,NL,Netherlands,Europe,52.356353,4.951609,True,152,9,16,2010
+62,"Equinix AM7 - Amsterdam, Kuiperberweg","Equinix, Inc.",Amsterdam,NL,Netherlands,Europe,52.303078,4.938009,True,220,12,26,2010
+63,Global Switch Amsterdam,Global Switch,Amsterdam,NL,Netherlands,Europe,52.343984,4.828711,True,99,5,12,2010
+64,Digital Realty AMS3/5/7/8/10 - Amsterdam,Digital Realty,Amsterdam,NL,Netherlands,Europe,52.28415,4.770855,True,121,4,13,2010
 66,Vienna University Computer Center (Wien),University of Vienna,Vienna,AT,Austria,Europe,48.214151,16.357784,True,27,1,3,2010
 67,Digital Realty VIE1/2 - Vienna,Digital Realty,Vienna,AT,Austria,Europe,48.269027,16.410613,True,192,13,15,2010
 68,Digital Realty BRU1 - Brussels,Digital Realty,Brussels,BE,Belgium,Europe,50.870502,4.476941,True,103,5,8,2010
@@ -57,7 +57,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 76,"Equinix MA1 - Manchester, Williams/Kilburn","Equinix, Inc.",Manchester,GB,United Kingdom,Europe,53.463112,-2.236869,True,108,2,5,2010
 78,Volta Manchester,Volta,Manchester,GB,United Kingdom,Europe,53.464393,-2.247633,True,41,1,4,2010
 79,Digital Realty London LHR21 (closed),Digital Realty,London,GB,United Kingdom,Europe,51.500621,-0.011758,True,25,2,1,2010
-80,"Equinix AM8 - Amsterdam, Gyroscoopweg","Equinix, Inc.",Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.396814,4.838579,True,28,7,7,2010
+80,"Equinix AM8 - Amsterdam, Gyroscoopweg","Equinix, Inc.",Amsterdam,NL,Netherlands,Europe,52.396814,4.838579,True,28,7,7,2010
 81,Digital Realty Zurich ZUR1,Digital Realty,Glattbrugg,CH,Switzerland,Europe,47.432702,8.557273,True,129,6,11,2010
 83,Equinix ZH2 - Zurich,"Equinix, Inc.",Zurich,CH,Switzerland,Europe,47.387749,8.520255,True,50,6,5,2010
 84,KDWEB San Jose,KDWEB,San Jose,US,United States,North America,37.333885,-121.889302,True,0,0,0,2010
@@ -69,15 +69,15 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 101,LAN Services AG - Communication Center cc.ch,LAN Services AG,Biel/Bienne,CH,Switzerland,Europe,47.130774,7.241053,True,0,0,0,2010
 102,Equinix LA2 - Los Angeles,"Equinix, Inc.",Los Angeles,US,United States,North America,34.048897,-118.259585,True,15,5,1,2010
 103,Equinix LA5 - Los Angeles,"Equinix, Inc.",Los Angeles,US,United States,North America,,,False,4,1,0,2010
-104,Digital Realty AMS9 - Amsterdam,Digital Realty,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.356671,4.952501,True,152,12,22,2010
+104,Digital Realty AMS9 - Amsterdam,Digital Realty,Amsterdam,NL,Netherlands,Europe,52.356671,4.952501,True,152,12,22,2010
 106,Digital Realty Dusseldorf DUS1-3,Digital Realty,Düsseldorf,DE,Germany,Europe,51.186111,6.869937,True,143,4,13,2010
 108,Telehouse - Frankfurt,Telehouse - Global Data Centers,Frankfurt,DE,Germany,Europe,50.096962,8.630057,True,80,5,7,2010
 109,EdgeConneX Munich (EDCMUC01),EdgeConneX Inc.,Munich,DE,Germany,Europe,48.139859,11.526173,True,37,3,6,2010
-110,BIT-1,BIT BV,Ede,NL,"Netherlands, Kingdom of the",Europe,52.030762,5.624974,True,14,1,7,2010
+110,BIT-1,BIT BV,Ede,NL,Netherlands,Europe,52.030762,5.624974,True,14,1,7,2010
 111,ColoCenter Frankfurt,ColoCenter FrankfurtRheinMain GmbH,Frankfurt,DE,Germany,Europe,50.103483,8.636254,True,0,0,0,2010
 112,Level(3) Paris (Le Capitole),Colt Technology Services Group,Paris,FR,France,Europe,48.887694,2.21513,True,11,0,3,2010
 117,TAS Sophia,TAS France,Antibes,FR,France,Europe,43.628052,7.038047,True,1,0,0,2010
-118,Equinix EN1 - Enschede,"Equinix, Inc.",Enschede,NL,"Netherlands, Kingdom of the",Europe,52.236979,6.84964,True,27,3,4,2010
+118,Equinix EN1 - Enschede,"Equinix, Inc.",Enschede,NL,Netherlands,Europe,52.236979,6.84964,True,27,3,4,2010
 119,Digital Realty Frankfurt FRA28 (Closed),Digital Realty,Frankfurt,DE,Germany,Europe,50.081709,8.623156,True,20,2,4,2010
 120,Digital Realty NYC (32 AofA),Digital Realty,New York,US,United States,North America,40.72,-74.004561,True,40,3,1,2010
 121,Espanix Datacenter,Asociación ESpanix,Madrid,ES,Spain,Europe,40.466022,-3.660963,True,46,6,4,2010
@@ -144,8 +144,8 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 208,Digital Realty Stockholm STO1-6,Digital Realty,Stockholm,SE,Sweden,Europe,59.422226,17.916696,True,132,13,16,2010
 209,Level(3) Weehawken,Lumen Technologies Inc,Weehawken,US,United States,North America,40.761825,-74.025031,True,2,0,0,2010
 211,Singapore Open Exchange (SOX),Singapore Open Exchange,Singapore,SG,Singapore,Asia Pacific,1.297541,103.772471,True,2,1,0,2010
-212,Spaanse Kubus Rotterdam,TCNPP,Rotterdam,NL,"Netherlands, Kingdom of the",Europe,51.930359,4.414322,True,16,2,1,2010
-213,Unilogic Networks Datacenter Sittard,Unilogic Networks B.V.,Sittard,NL,"Netherlands, Kingdom of the",Europe,50.995925,5.845593,True,1,1,2,2010
+212,Spaanse Kubus Rotterdam,TCNPP,Rotterdam,NL,Netherlands,Europe,51.930359,4.414322,True,16,2,1,2010
+213,Unilogic Networks Datacenter Sittard,Unilogic Networks B.V.,Sittard,NL,Netherlands,Europe,50.995925,5.845593,True,1,1,2,2010
 214,CE Colo Prague,CE Colo Czech s.r.o.,Prague,CZ,Czechia,Europe,50.060164,14.482978,True,152,8,9,2010
 215,DC Tower Zizkov CRa,"Radiokomunikace, a.s.",Prague,CZ,Czechia,Europe,50.08103,14.451122,True,16,2,1,2010
 216,GTS Telehouse Prague,"GTS Novera, a.s.",Prague,CZ,Czechia,Europe,50.078094,14.475889,True,17,2,0,2010
@@ -162,13 +162,13 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 232,UltraEdge Bordeaux,UltraEdge,Bordeaux,FR,France,Europe,44.889171,-0.557446,True,29,1,6,2010
 233,UltraEdge Strasbourg,UltraEdge,Strasbourg,FR,France,Europe,48.569149,7.781145,True,43,1,4,2010
 234,Peace Communications KNX1,Peace Communications (Formerly Nexus Group),Knoxville,US,United States,North America,35.965586,-83.921438,True,5,0,1,2010
-235,Mediagateway,Ericsson Broadcast Services Netherlands,Hilversum,NL,"Netherlands, Kingdom of the",Europe,52.241526,5.169722,True,26,1,6,2010
-238,NorthC Oude Meer,NorthC Datacenters,Oude Meer,NL,"Netherlands, Kingdom of the",Europe,52.29257,4.788162,True,29,2,9,2010
-239,NorthC Aalsmeer,NorthC Datacenters,Aalsmeer,NL,"Netherlands, Kingdom of the",Europe,52.259795,4.774186,True,7,1,5,2010
+235,Mediagateway,Ericsson Broadcast Services Netherlands,Hilversum,NL,Netherlands,Europe,52.241526,5.169722,True,26,1,6,2010
+238,NorthC Oude Meer,NorthC Datacenters,Oude Meer,NL,Netherlands,Europe,52.29257,4.788162,True,29,2,9,2010
+239,NorthC Aalsmeer,NorthC Datacenters,Aalsmeer,NL,Netherlands,Europe,52.259795,4.774186,True,7,1,5,2010
 241,UNITED COLO GmbH / NGZ-Server.de Coburg,UNITED COLO GmbH / NGZ-Server.de,Coburg,DE,Germany,Europe,50.254995,10.95877,True,0,0,0,2010
 243,Pulsant Newcastle NE-1 (Central),Pulsant,Newcastle upon Tyne,GB,United Kingdom,Europe,54.972886,-1.603213,True,6,0,0,2010
 244,Wavenet Manchester,Wavenet Limited,Manchester,GB,United Kingdom,Europe,,,False,1,0,0,2010
-245,InterDC Doetinchem,InterRacks,Doetinchem,NL,"Netherlands, Kingdom of the",Europe,51.954184,6.300252,True,23,2,4,2010
+245,InterDC Doetinchem,InterRacks,Doetinchem,NL,Netherlands,Europe,51.954184,6.300252,True,23,2,4,2010
 246,Looking Glass Networks NYC Node,Looking Glass Networks,New York,US,United States,North America,40.726019,-74.00536,True,0,0,0,2010
 248,Level(3) London (Braham Street),Lumen Technologies Inc,London,GB,United Kingdom,Europe,51.513915,-0.0725,True,6,0,0,2010
 249,Level(3) Atlanta (Courtland),Lumen Technologies Inc,Atlanta,US,United States,North America,33.765138,-84.383731,True,3,0,1,2010
@@ -180,7 +180,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 259,MCI Stockholm (Kista),"Verizon Communications, Inc.",Stockholm,SE,Sweden,Europe,59.406342,17.953487,True,0,0,0,2010
 260,VIVI Vienna (Wien),KAPPER NETWORK-COMMUNICATIONS GmbH,Vienna,AT,Austria,Europe,48.213465,16.356475,True,8,0,0,2010
 261,Lumen Duesseldorf,Colt Technology Services Group,Düsseldorf,DE,Germany,Europe,51.18875,6.86597,True,0,0,2,2010
-262,NorthC Amsterdam 2,NorthC Datacenters,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.29643,4.94859,True,9,0,2,2010
+262,NorthC Amsterdam 2,NorthC Datacenters,Amsterdam,NL,Netherlands,Europe,52.29643,4.94859,True,9,0,2,2010
 264,Cogent Nice,"Cogent Communications, Inc.",Nice,FR,France,Europe,43.70338,7.259722,True,7,0,4,2010
 265,Cogent Antibes,"Cogent Communications, Inc.",Antibes,FR,France,Europe,43.609448,7.073109,True,5,0,1,2010
 266,Cogent Toulouse,"Cogent Communications, Inc.",Toulouse,FR,France,Europe,43.620447,1.423103,True,18,1,6,2010
@@ -206,7 +206,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 293,Evocative SJC3,VPLS,Santa Clara,US,United States,North America,37.378042,-121.954136,True,14,0,0,2010
 294,ITGate PdF (TRN1/TRN2),IT.Gate,Turin,IT,Italy,Europe,45.090688,7.660825,True,25,2,1,2010
 295,AtlasEdge DC Brussels BRU001,AtlasEdge,Brussels,BE,Belgium,Europe,50.872026,4.503629,True,6,0,1,2010
-299,Global Crossing Joop,Colt Technology Services Group,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.33538,4.933657,True,3,0,3,2010
+299,Global Crossing Joop,Colt Technology Services Group,Amsterdam,NL,Netherlands,Europe,52.33538,4.933657,True,3,0,3,2010
 300,BIX Building (Victor Hugo street),Budapesti Ingatlan Hasznosítási és Fejlesztési Nyrt.,Budapest,HU,Hungary,Europe,47.51796,19.055712,True,61,1,4,2010
 301,Dataplex Budapest,T-Systems Magyarország Zrt.,Budapest,HU,Hungary,Europe,47.448989,19.107458,True,67,3,9,2010
 305,iomart DC1 Glasgow,iomart Hosting Limited,Glasgow,GB,United Kingdom,Europe,55.851165,-4.283217,True,8,0,0,2010
@@ -243,9 +243,9 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 367,INTERNIC Frankfurt,INTERNET AG Global Network,Frankfurt,DE,Germany,Europe,50.105084,8.666501,True,7,1,0,2010
 368,XO Nashville,XO,Nashville,US,United States,North America,36.158837,-86.772516,True,2,0,0,2010
 372,Network 222,Fiore Companies,Madison,US,United States,North America,43.073336,-89.386996,True,13,1,1,2010
-374,Iron Mountain Data Center - Amsterdam (AMS-1),Iron Mountain Data Centers,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.391165,4.665267,True,175,10,18,2010
-375,"Equinix AM1/AM2 - Amsterdam, Luttenbergweg","Equinix, Inc.",Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.299929,4.943121,True,146,13,18,2010
-376,Equinix ZW1 - Zwolle,"Equinix, Inc.",Zwolle,NL,"Netherlands, Kingdom of the",Europe,52.488492,6.142697,True,14,2,4,2010
+374,Iron Mountain Data Center - Amsterdam (AMS-1),Iron Mountain Data Centers,Amsterdam,NL,Netherlands,Europe,52.391165,4.665267,True,175,10,18,2010
+375,"Equinix AM1/AM2 - Amsterdam, Luttenbergweg","Equinix, Inc.",Amsterdam,NL,Netherlands,Europe,52.299929,4.943121,True,146,13,18,2010
+376,Equinix ZW1 - Zwolle,"Equinix, Inc.",Zwolle,NL,Netherlands,Europe,52.488492,6.142697,True,14,2,4,2010
 377,DTS DataCenter Herford,DTS Service GmbH,Herford,DE,Germany,Europe,52.12009,8.64637,True,1,0,0,2010
 378,OCDC Orange County Datacenter Santa Ana,VPLS,Santa Ana,US,United States,North America,33.729872,-117.851779,True,0,0,0,2010
 379,iConnect Helena,iConnect Montana,Helena,US,United States,North America,,,False,5,0,0,2010
@@ -266,7 +266,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 402,Digital Realty DFW (2323 Bryan St),Digital Realty,Dallas,US,United States,North America,32.787212,-96.794219,True,68,4,3,2010
 403,Digital Realty LAX (600 W 7th),Digital Realty,Los Angeles,US,United States,North America,34.047335,-118.25745,True,50,1,1,2010
 405,Axione Lotim Telecom,Axione Lotim Telecom,Saint-Etienne,FR,France,Europe,,,False,5,0,0,2010
-406,euNetworks Amsterdam,euNetworks Group,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.333407,4.919422,True,54,3,7,2010
+406,euNetworks Amsterdam,euNetworks Group,Amsterdam,NL,Netherlands,Europe,52.333407,4.919422,True,54,3,7,2010
 408,Digital Realty IAD (44480 Hastings),Digital Realty,Ashburn,US,United States,North America,39.017808,-77.462489,True,9,2,1,2010
 409,Netrality Houston - 1301 Fannin,Netrality Data Centers,Houston,US,United States,North America,29.753242,-95.365882,True,30,6,2,2010
 410,KOMO Plaza Seattle (Formerly Fisher Plaza),GI Property Management,Seattle,US,United States,North America,47.619238,-122.348278,True,23,2,1,2010
@@ -278,10 +278,10 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 418,TATA Communications Stratford,TATA Communications Ltd,London,GB,United Kingdom,Europe,51.542392,0.002415,True,2,0,1,2010
 419,Malmö/B,National Post and Telecom Agency,Malmö,SE,Sweden,Europe,55.571236,12.935775,True,3,2,0,2010
 420,The Franklin Exchange Tampa,The Wilson Company,Tampa,US,United States,North America,27.949606,-82.458393,True,4,1,3,2010
-421,BIT-2,BIT BV,Ede,NL,"Netherlands, Kingdom of the",Europe,52.027212,5.623903,True,41,3,10,2010
+421,BIT-2,BIT BV,Ede,NL,Netherlands,Europe,52.027212,5.623903,True,41,3,10,2010
 424,TTC TELEPORT DC1,TTC Teleport s.r.o.,Prague,CZ,Czechia,Europe,50.082018,14.53335,True,80,3,2,2010
 425,Academia Sinica Department of Information Technology Services (ITS) Taipei,Academia Sinica Department of Information Technology Services (ITS),Taipei,TW,Taiwan,Asia Pacific,25.042185,121.614548,True,3,1,0,2010
-426,QTS Groningen (GRO1),"QTS Realty Trust, Inc.",Groningen,NL,"Netherlands, Kingdom of the",Europe,53.246048,6.52852,True,29,3,6,2010
+426,QTS Groningen (GRO1),"QTS Realty Trust, Inc.",Groningen,NL,Netherlands,Europe,53.246048,6.52852,True,29,3,6,2010
 427,NorthC Hamburg,NorthC Deutschland GmbH,Hamburg,DE,Germany,Europe,53.54799,10.04365,True,18,1,2,2010
 428,iomart DC2 London,iomart Hosting Limited,London,GB,United Kingdom,Europe,,,False,5,0,1,2010
 429,Pixelpark GmbH Colo II Berlin,Digitas Pixelpark GmbH,Berlin,DE,Germany,Europe,52.50192,13.36945,True,1,0,0,2010
@@ -293,8 +293,8 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 438,Synergy House Manchester,The UK Grid Network LTD,Manchester,GB,United Kingdom,Europe,,,False,3,0,0,2010
 439,NXDATA-1 Bucharest (BUH1),NXDATA,Bucharest,RO,Romania,Europe,44.481916,26.120789,True,117,10,13,2010
 440,CoreSite - Chicago (CH1),CoreSite,Chicago,US,United States,North America,41.876212,-87.631453,True,75,6,3,2010
-441,Databarn Amsterdam,Databarn,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.396443,4.851132,True,21,0,6,2010
-442,GrafiX Internet B.V. - Capelle,GrafiX Internet B.V.,Capelle aan den IJssel,NL,"Netherlands, Kingdom of the",Europe,51.953828,4.585041,True,0,0,0,2010
+441,Databarn Amsterdam,Databarn,Amsterdam,NL,Netherlands,Europe,52.396443,4.851132,True,21,0,6,2010
+442,GrafiX Internet B.V. - Capelle,GrafiX Internet B.V.,Capelle aan den IJssel,NL,Netherlands,Europe,51.953828,4.585041,True,0,0,0,2010
 444,noris network datacenter.de NBG3 / NBG4,noris network AG,Nuremberg,DE,Germany,Europe,49.45341,11.06364,True,18,2,7,2010
 445,CarrierColo Berlin Luetzow (I/P/B/ site B),IPB Internet Provider in Berlin GmbH,Berlin,DE,Germany,Europe,52.50192,13.36945,True,106,5,12,2010
 448,CSSNW Bellingham,CSS Communications,Bellingham,US,United States,North America,48.757306,-122.4805,True,6,0,0,2010
@@ -328,10 +328,10 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 489,Moscow M10,ROSTELECOM,Moscow,RU,Russia,Europe,55.792351,37.607766,True,36,1,1,2010
 490,Moscow CSS MPS,OAO Russian Railways,Moscow,RU,Russia,Europe,55.771098,37.652226,True,8,1,0,2010
 493,Datagroup Kiev,Datagroup JSC,Kyiv,UA,Ukraine,Europe,50.45131,30.44867,True,13,1,0,2010
-494,Digital Realty AMS18 - Amsterdam,Digital Realty,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.332165,4.923265,True,38,2,6,2010
+494,Digital Realty AMS18 - Amsterdam,Digital Realty,Amsterdam,NL,Netherlands,Europe,52.332165,4.923265,True,38,2,6,2010
 495,euNetworks (Global Voice),euNetworks Group,Dublin,IE,Ireland,Europe,53.291549,-6.416232,True,4,0,0,2010
 496,SOCO Datacenter,SOCO Network Solutions GmbH,Dueren,DE,Germany,Europe,50.82885,6.457331,True,2,0,0,2010
-497,GrafiX Internet B.V. - Alphen,GrafiX Internet B.V.,Alphen aan den Rijn,NL,"Netherlands, Kingdom of the",Europe,52.131092,4.640164,True,1,0,1,2010
+497,GrafiX Internet B.V. - Alphen,GrafiX Internet B.V.,Alphen aan den Rijn,NL,Netherlands,Europe,52.131092,4.640164,True,1,0,1,2010
 498,Digital Realty Paris PAR3,Digital Realty,Paris,FR,France,Europe,48.914726,2.362398,True,18,0,3,2010
 499,Digital Realty Paris PAR4,Digital Realty,Paris,FR,France,Europe,,,False,5,0,1,2010
 500,TierPoint Spokane,"TierPoint, LLC",Liberty Lake,US,United States,North America,47.671879,-117.09123,True,13,2,1,2010
@@ -347,23 +347,23 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 518,Core-Backbone NBG3,Core-Backbone GmbH,Nuremberg,DE,Germany,Europe,49.45341,11.06364,True,7,1,2,2010
 519,Lumen Boston,Lumen Technologies Inc,Cambridge,US,United States,North America,42.367691,-71.086779,True,20,1,2,2010
 520,"1101 Stewart Ave, Garden City","1101 Stewart Ave, Garden City",Garden City,US,United States,North America,40.73616,-73.594195,True,0,0,0,2010
-524,Eurofiber Datacenter NL Zuid-West 2,Eurofiber,Steenbergen,NL,"Netherlands, Kingdom of the",Europe,51.587535,4.305055,True,18,2,5,2010
+524,Eurofiber Datacenter NL Zuid-West 2,Eurofiber,Steenbergen,NL,Netherlands,Europe,51.587535,4.305055,True,18,2,5,2010
 525,180 E Broad St.,Hexion Building,Columbus,US,United States,North America,39.963183,-82.995994,True,5,1,0,2010
 527,"TCC Technology Data Center - Bangkok,Thailand (TCC ETDC , TCCtech)","TCC Technology Co., Ltd","Sathorn, Bangkok",TH,Thailand,Asia Pacific,13.720794,100.53019,True,8,0,0,2010
 529,UPL TELECOM s.r.o.,UPL TELECOM,Prague,CZ,Czechia,Europe,50.078067,14.472131,True,0,0,0,2010
 531,Iron Mountain Data Center - Scottsdale (AZS-1),Iron Mountain Data Centers,Scottsdale,US,United States,North America,33.64465,-111.895495,True,9,1,0,2010
-532,QTS Eemshaven (EEM1),"QTS Realty Trust, Inc.",Eemshaven,NL,"Netherlands, Kingdom of the",Europe,53.437293,6.858243,True,7,0,2,2010
+532,QTS Eemshaven (EEM1),"QTS Realty Trust, Inc.",Eemshaven,NL,Netherlands,Europe,53.437293,6.858243,True,7,0,2,2010
 534,"Equinix LD9 - London, Powergate","Equinix, Inc.",London,GB,United Kingdom,Europe,51.530547,-0.257425,True,32,4,1,2010
 535,Arelion Oslo OKR/C,Arelion,Oslo,NO,Norway,Europe,59.928212,10.812054,True,9,0,2,2010
 536,UNI-C,Styrelsen for It og Læring,Lyngby,DK,Denmark,Europe,55.784385,12.519543,True,8,0,1,2010
 537,Cogent Strasbourg,"Cogent Communications, Inc.",Schiltigheim,FR,France,Europe,48.60056,7.744168,True,11,2,2,2010
-538,Databarn Rivium,Databarn,Capelle aan den IJssel,NL,"Netherlands, Kingdom of the",Europe,51.91038,4.546787,True,2,0,2,2010
+538,Databarn Rivium,Databarn,Capelle aan den IJssel,NL,Netherlands,Europe,51.91038,4.546787,True,2,0,2,2010
 539,Equinix DA4 - Dallas,"Equinix, Inc.",Dallas,US,United States,North America,32.787212,-96.794219,True,26,3,4,2010
 540,QTD - 60 Hudson,QTD Systems,New York,US,United States,North America,40.717723,-74.008299,True,15,1,2,2010
 541,SBTC,SBTC,Seattle,US,United States,North America,47.612139,-122.340036,True,3,0,0,2010
 542,"Equinix NY7 - New York, North Bergen","Equinix, Inc.",North Bergen,US,United States,North America,40.796857,-74.031129,True,18,2,1,2010
 543,Associated Engineering Plaza (10909 Jasper Avenue),Colliers International,Edmonton,CA,Canada,North America,53.540593,-113.508986,True,1,0,0,2010
-544,Intermax Schouwburgplein Rotterdam,Intermax Cloudsourcing B.V.,Rotterdam,NL,"Netherlands, Kingdom of the",Europe,51.92025,4.474623,True,1,0,0,2010
+544,Intermax Schouwburgplein Rotterdam,Intermax Cloudsourcing B.V.,Rotterdam,NL,Netherlands,Europe,51.92025,4.474623,True,1,0,0,2010
 545,WIIT Milano,WIIT S.p.a.,Milan,IT,Italy,Europe,45.465492,9.187323,True,3,0,0,2010
 547,Hurricane Electric Fremont 2,Hurricane Electric,Fremont,US,United States,North America,37.471809,-121.920111,True,303,13,3,2010
 548,3500 Garrott,"JCCH, Ltd",Houston,US,United States,North America,29.741436,-95.385784,True,0,0,0,2010
@@ -378,8 +378,8 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 561,H5 Data Centers Nashville,H5 Data Centers,Nashville,US,United States,North America,36.162626,-86.778674,True,24,2,2,2010
 564,PSN Networks,PT. Pasifik Satelit Nusantara,Jakarta,ID,Indonesia,Asia Pacific,-6.2325,106.828946,True,0,0,0,2010
 565,Kent Science Park,Sota Solutions Ltd,Kent,GB,United Kingdom,Europe,51.312671,0.725281,True,2,1,0,2010
-566,Digital Residence,Digital Residence B.V.,Nijmegen,NL,"Netherlands, Kingdom of the",Europe,,,False,0,0,0,2010
-567,Solcon Datacenter Dronten,Solcon Internetdiensten  B.V.,Dronten,NL,"Netherlands, Kingdom of the",Europe,52.53901,5.702234,True,2,0,2,2010
+566,Digital Residence,Digital Residence B.V.,Nijmegen,NL,Netherlands,Europe,,,False,0,0,0,2010
+567,Solcon Datacenter Dronten,Solcon Internetdiensten  B.V.,Dronten,NL,Netherlands,Europe,52.53901,5.702234,True,2,0,2,2010
 568,Vocus Perth PER01,Vocus Group,Perth,AU,Australia,Australia,-31.955572,115.855457,True,27,3,2,2010
 569,Epsilon Global Hubs New York (60 Hudson),Epsilon,New York,US,United States,North America,40.717664,-74.008333,True,7,3,0,2010
 570,Hibernia Atlantic Halifax International Exchange Center,Hibernia Atlantic,Herring Cove,CA,Canada,North America,44.561793,-63.561509,True,2,0,0,2010
@@ -406,7 +406,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 593,274 Brannan Street,The Swig Company,San Francisco,US,United States,North America,37.782582,-122.391764,True,2,0,0,2010
 594,TMR Telehouse Bochum,Glasfaser Ruhr GmbH & Co. KG,Bochum,DE,Germany,Europe,51.488704,7.219452,True,1,0,0,2010
 595,Webplus24 GmbH,Webplus24 GmbH,Mahlow,DE,Germany,Europe,52.35737,13.40806,True,0,0,0,2010
-596,WideXS - G54,GTT (former KPN International / KPN Eurorings),Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.400002,4.841993,True,2,0,2,2010
+596,WideXS - G54,GTT (former KPN International / KPN Eurorings),Amsterdam,NL,Netherlands,Europe,52.400002,4.841993,True,2,0,2,2010
 598,NTT DATA Otemachi Bldg,NTT DATA CORPORATION,Tokyo,JP,Japan,Asia Pacific,35.686087,139.76791,True,47,6,2,2010
 599,Digital Edge TYO2 (ComSpace 1) - Tokyo,Digital Edge DC,Tokyo,JP,Japan,Asia Pacific,35.687467,139.779481,True,26,3,2,2010
 600,Shin Nikko Bldg,UCOM,Tokyo,JP,Japan,Asia Pacific,,,False,2,0,0,2010
@@ -432,7 +432,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 636,Telehouse - Paris 3 (Magny),Telehouse - Global Data Centers,Magny-les-Hameaux,FR,France,Europe,48.726927,2.081473,True,50,4,5,2010
 639,ColoBâle,ColoBâle AG,Pratteln,CH,Switzerland,Europe,47.135052,7.247146,True,9,1,1,2010
 640,zugernet,acdalis ag,Baar,CH,Switzerland,Europe,47.186808,8.515613,True,2,1,1,2010
-641,"3 Habour View, Philipsburg","3 Habour View, Philipsburg",Sint Maarten,SX,Sint Maarten (Dutch part),North America,,,False,2,1,0,2010
+641,"3 Habour View, Philipsburg","3 Habour View, Philipsburg",Sint Maarten,SX,Sint Maarten,North America,,,False,2,1,0,2010
 642,Telecom Center LA,Morlin Management,Los Angeles,US,United States,North America,34.048428,-118.255186,True,8,1,0,2010
 643,Colo4Dallas,Colo4Dallas,Dallas,US,United States,North America,32.807888,-96.857296,True,6,0,1,2010
 644,nLighten Gent BRU1,nLighten HQ BV,Merelbeke,BE,Belgium,Europe,50.987659,3.767603,True,8,1,2,2010
@@ -442,7 +442,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 655,OPCORE - DC2 / PAR2,OPCORE,Vitry-sur-Seine,FR,France,Europe,48.794768,2.411851,True,44,4,6,2010
 656,The Bunker (Newbury),The Bunker Secure Hosting Ltd,Thatcham,GB,United Kingdom,Europe,51.373297,-1.277122,True,6,0,0,2010
 657,Bolshaya Morskaya 18,SPBIX,St. Petersburg,RU,Russia,Europe,59.934573,30.316618,True,61,9,0,2010
-659,nLighten Amsterdam AMS1,nLighten HQ BV,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.400495,4.842911,True,30,1,4,2010
+659,nLighten Amsterdam AMS1,nLighten HQ BV,Amsterdam,NL,Netherlands,Europe,52.400495,4.842911,True,30,1,4,2010
 660,Host Networks BNE1,Host Networks,Brisbane,AU,Australia,Australia,-27.57976,153.100165,True,8,1,0,2010
 661,Optus Ultimo,Singtel Optus,Sydney,AU,Australia,Australia,-33.878688,151.19879,True,1,0,0,2010
 662,WDC,WDC,Villers-le-Bouillet,BE,Belgium,Europe,50.580621,5.262687,True,11,0,2,2010
@@ -460,7 +460,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 675,Plovdiv Teleport Center,Neterra Ltd.,Plovdiv,BG,Bulgaria,Europe,42.13603,24.753688,True,3,1,1,2010
 676,iomart DC3 Nottingham,iomart Hosting Limited,Nottingham,GB,United Kingdom,Europe,52.950916,-1.138982,True,3,0,0,2010
 677,iomart DC4 Leicester,iomart Hosting Limited,Leicester,GB,United Kingdom,Europe,,,False,3,0,0,2010
-678,Luna.nl Rotterdam Puntegale,Ekco B.V.,Rotterdam,NL,"Netherlands, Kingdom of the",Europe,51.917088,4.473742,True,1,0,0,2010
+678,Luna.nl Rotterdam Puntegale,Ekco B.V.,Rotterdam,NL,Netherlands,Europe,51.917088,4.473742,True,1,0,0,2010
 679,ColoHouse Miami,ColoHouse Premier Datacenter,Miami,US,United States,North America,25.775811,-80.192959,True,40,3,1,2010
 683,"Equinix FR4 - Frankfurt, West","Equinix, Inc.",Frankfurt,DE,Germany,Europe,50.097939,8.587964,True,117,10,16,2010
 684,"Equinix SK2 - Stockholm, Sköndal","Equinix, Inc.",Stockholm,SE,Sweden,Europe,59.263521,18.105656,True,36,10,9,2010
@@ -483,7 +483,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 704,TOPNET/UA/Krivonosa27,TOPNET,Kyiv,UA,Ukraine,Europe,,,False,4,1,0,2010
 705,Equinix SG2 - Singapore,"Equinix, Inc.",Singapore,SG,Singapore,Asia Pacific,1.321502,103.695359,True,69,7,3,2010
 706,Arelion Moscow MSK/O1,Arelion,Moscow,RU,Russia,Europe,55.785162,37.613257,True,3,0,1,2010
-707,Global-e Datacenter NLRI1,Global-e Datacenter BV,Rijen,NL,"Netherlands, Kingdom of the",Europe,51.579078,4.929288,True,13,2,3,2010
+707,Global-e Datacenter NLRI1,Global-e Datacenter BV,Rijen,NL,Netherlands,Europe,51.579078,4.929288,True,13,2,3,2010
 708,BBBell Torino,B.B.Bell S.p.A.,Turin,IT,Italy,Europe,45.090615,7.658883,True,1,0,0,2010
 710,Equinix CU1/CU2/CU3/CU4 - Culpeper,"Equinix, Inc.",Culpeper,US,United States,North America,38.454881,-77.978325,True,10,1,2,2010
 713,Viva Kochar,Viva Armenia,Yerevan,AM,Armenia,Asia Pacific,40.198451,44.493908,True,1,0,0,2010
@@ -566,10 +566,10 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 824,Neuf Reims,Neuf Cegetel SA.,Reims,FR,France,Europe,49.258209,4.017703,True,1,0,0,2010
 826,"Equinix GV2 - Geneva, West","Equinix, Inc.",Geneva,CH,Switzerland,Europe,46.207429,6.097904,True,27,1,2,2010
 829,Oak Tower,Cassidy/Turley,Kansas City,US,United States,North America,39.101138,-94.578927,True,0,0,0,2010
-831,Serverfarm AMS1 Amsterdam,Serverfarm,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.395902,4.870918,True,4,0,3,2010
+831,Serverfarm AMS1 Amsterdam,Serverfarm,Amsterdam,NL,Netherlands,Europe,52.395902,4.870918,True,4,0,3,2010
 832,"Equinix LD5 - London, Slough","Equinix, Inc.",Slough,GB,United Kingdom,Europe,51.522463,-0.62905,True,166,7,8,2010
 833,Equinix ZH4 - Zurich,"Equinix, Inc.",Zurich,CH,Switzerland,Europe,47.38774,8.520195,True,85,8,8,2010
-834,Datacenter Noord-Holland,Datacenter Noord-Holland B.V.,Alkmaar,NL,"Netherlands, Kingdom of the",Europe,52.625663,4.770622,True,4,0,2,2010
+834,Datacenter Noord-Holland,Datacenter Noord-Holland B.V.,Alkmaar,NL,Netherlands,Europe,52.625663,4.770622,True,4,0,2,2010
 835,Telehouse - London (Docklands West),Telehouse - Global Data Centers,London,GB,United Kingdom,Europe,,,False,199,9,13,2010
 837,IVC ORW Saint-Petersburg,"JSC ""Russian Railways"", ""October Railway""",St. Petersburg,RU,Russia,Europe,59.91069,30.339978,True,39,10,1,2010
 838,CityNet Host,CityNet Telecom,Tenth of Ramadan,EG,Egypt,Middle East,30.091435,31.25435,True,1,0,0,2010
@@ -581,12 +581,12 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 844,Fuzion Skanderborg,Fuzion A/S,Skanderborg,DK,Denmark,Europe,56.070062,9.992591,True,4,2,1,2010
 845,Fuzion Aarhus,Fuzion A/S,Aarhus,DK,Denmark,Europe,56.155695,10.177281,True,2,1,1,2010
 846,Fiber Direkt B15,Fiber Direkt i Sverige AB,Stockholm,SE,Sweden,Europe,,,False,1,0,0,2010
-848,Smartdc Rotterdam,Smartdc,Rotterdam,NL,"Netherlands, Kingdom of the",Europe,51.923689,4.432138,True,32,5,10,2010
+848,Smartdc Rotterdam,Smartdc,Rotterdam,NL,Netherlands,Europe,51.923689,4.432138,True,32,5,10,2010
 850,"Teraco Johannesburg Campus, South Africa",Teraco Data Environments Pty Ltd,Johannesburg,ZA,South Africa,Africa,-26.137957,28.197517,True,391,6,3,2010
 854,Level(3) Salt Lake City,Lumen Technologies Inc,Salt Lake City,US,United States,North America,40.756316,-111.955031,True,10,2,1,2010
 855,XO Salt Lake City IP PoP,"Verizon Communications, Inc.",Salt Lake City,US,United States,North America,40.750975,-111.979876,True,1,0,0,2010
 856,Ad Valem Technologies - France (Saint-Denis),Ad Valem Technologies,Saint-Denis,FR,France,Europe,48.927915,2.341221,True,2,0,0,2010
-857,KoloDC NL1,KoloDC,Dronten,NL,"Netherlands, Kingdom of the",Europe,52.543666,5.705215,True,51,4,6,2010
+857,KoloDC NL1,KoloDC,Dronten,NL,Netherlands,Europe,52.543666,5.705215,True,51,4,6,2010
 861,KielNET Telehouse,1&1 Versatel GmbH,Kiel,DE,Germany,Europe,,,False,0,0,0,2010
 862,SpaceNet (LA),SpaceNet,Munich,DE,Germany,Europe,48.139859,11.526173,True,3,1,1,2010
 864,MIX DC CALDERA,MIX s.r.l.,Milan,IT,Italy,Europe,45.476394,9.103571,True,265,6,12,2010
@@ -651,7 +651,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 975,Master DC Brno,Master Internet s.r.o.,Brno,CZ,Czechia,Europe,49.196817,16.618764,True,7,1,1,2011
 978,NXDATA-2 Bucharest (BUH2),NXDATA,Bucharest,RO,Romania,Europe,44.479796,26.11423,True,83,9,9,2011
 979,SunnyVision Data Center(SVDC),SunnyVision,Hong Kong,HK,Hong Kong,Asia Pacific,22.336668,114.19888,True,0,0,0,2011
-980,Previder PDC2,Previder B.V.,Hengelo,NL,"Netherlands, Kingdom of the",Europe,52.243834,6.767264,True,17,3,4,2011
+980,Previder PDC2,Previder B.V.,Hengelo,NL,Netherlands,Europe,52.243834,6.767264,True,17,3,4,2011
 981,QuadraNet DTLA,QuadraNet Enterprises LLC,Los Angeles,US,United States,North America,34.048428,-118.255186,True,16,1,0,2011
 982,DCENTER.PL - FT21,DCENTER.PL,Warsaw,PL,Poland,Europe,,,False,22,0,0,2011
 986,RZZH,NETBONE DIGITAL AG,Zurich,CH,Switzerland,Europe,,,False,0,0,0,2011
@@ -663,7 +663,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 993,Digital Realty Lagos (LOS1-2),Digital Realty Lagos,Lagos,NG,Nigeria,Africa,6.426645,3.417531,True,67,1,2,2011
 997,PSE Jordana,PSE Poludnie S.A.,Katowice,PL,Poland,Europe,50.272696,18.841378,True,5,0,0,2011
 998,"ATMAN Data Center Katowice-1 (KTW-1, Altus)",Atman Sp. z o.o.,Katowice,PL,Poland,Europe,50.261637,19.024715,True,6,2,0,2011
-1000,WickedWay Utrecht,WickedWay,Utrecht,NL,"Netherlands, Kingdom of the",Europe,,,False,0,0,0,2011
+1000,WickedWay Utrecht,WickedWay,Utrecht,NL,Netherlands,Europe,,,False,0,0,0,2011
 1001,Tonaquint Data Center - Saint George,"Tonaquint Data Center, Inc.",Saint George,US,United States,North America,37.081472,-113.607242,True,9,2,0,2011
 1002,NTT DOCOMO BUSINESS OS2 - Osaka (Telepark Dojima Building 2),NTT DOCOMO BUSINESS (Data Centers),Osaka,JP,Japan,Asia Pacific,,,False,10,3,0,2011
 1003,XO 818 West 7th,"Verizon Communications, Inc.",Los Angeles,US,United States,North America,34.04881,-118.259457,True,0,0,0,2011
@@ -682,7 +682,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1019,LKW Kollokation TZ Eschen,Liechtensteinische Kraftwerke,Eschen,LI,Liechtenstein,Europe,47.210015,9.529839,True,6,1,0,2011
 1020,Digital Fortress (PTL),Digital Fortress,Portland,US,United States,North America,45.521223,-122.681823,True,5,0,0,2011
 1021,Level(3) Dallas,Lumen Technologies Inc,Dallas,US,United States,North America,32.807584,-96.86816,True,8,0,1,2011
-1022,KPN DC2,KPN Wholesale,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.336612,4.886848,True,12,2,4,2011
+1022,KPN DC2,KPN Wholesale,Amsterdam,NL,Netherlands,Europe,52.336612,4.886848,True,12,2,4,2011
 1023,Vocus Sydney SYD01,Vocus Group,Sydney,AU,Australia,Australia,-33.915371,151.193883,True,15,0,3,2011
 1025,Moebius Datacenter,Moebius Tecnologia,Rio de Janeiro,BR,Brazil,South America,-22.964262,-43.218326,True,2,0,0,2011
 1027,VIRTUS LONDON1 (Enfield),VIRTUS Data Centres,London,GB,United Kingdom,Europe,,,False,13,0,1,2011
@@ -710,7 +710,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1056,Moscow TehnoGorod,TehnoGorod,Moscow,RU,Russia,Europe,,,False,35,3,1,2011
 1057,Cirion Sao Paulo - SAO1,Cirion,Cotia,BR,Brazil,South America,-23.597933,-46.848808,True,145,2,3,2011
 1060,SBA Edge - Jacksonville (JAX),SBA Edge - Jacksonville (JAX),Jacksonville,US,United States,North America,30.331375,-81.662322,True,15,1,0,2011
-1062,InterDC Enschede,InterRacks,Enschede,NL,"Netherlands, Kingdom of the",Europe,52.2203,6.864338,True,12,2,3,2011
+1062,InterDC Enschede,InterRacks,Enschede,NL,Netherlands,Europe,52.2203,6.864338,True,12,2,3,2011
 1065,"Equinix DB3 - Dublin, Ballycoolin","Equinix, Inc.",Dublin,IE,Ireland,Europe,53.411166,-6.347409,True,31,5,2,2011
 1066,Hotel des Telecoms,Etix Everywhere,Labege Innopole,FR,France,Europe,43.542557,1.509438,True,4,0,1,2011
 1067,PIO-NET,PIO-NET,Mogilno,PL,Poland,Europe,52.651023,17.961311,True,0,1,0,2011
@@ -719,7 +719,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1074,Options IT - Park Royal Datacenter (PRDC),Options Technology Ltd.,London,GB,United Kingdom,Europe,51.534768,-0.26086,True,4,0,1,2011
 1078,801 Tenth Street Modesto (Ayera),"Ayera Technologies, Inc.",Modesto,US,United States,North America,37.638551,-120.998503,True,2,0,0,2011
 1080,500 Green (AKA VOLICO 2.0),"Biznesshosting, Inc. DBA VOLICO",Deerfield,US,United States,North America,26.289687,-80.130014,True,3,1,0,2011
-1083,NorthC Amsterdam 1,NorthC Datacenters,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.392977,4.849211,True,66,7,14,2011
+1083,NorthC Amsterdam 1,NorthC Datacenters,Amsterdam,NL,Netherlands,Europe,52.392977,4.849211,True,66,7,14,2011
 1085,Green Datacenter ZRH4 (fka: Green Glattbrugg),Green Datacenter AG,Glattbrugg,CH,Switzerland,Europe,47.433359,8.559163,True,7,1,0,2011
 1086,Green Datacenter ZRH1 (fka: Green Lupfig),Green Datacenter AG,Lupfig,CH,Switzerland,Europe,47.446496,8.211035,True,26,4,2,2011
 1090,DEEP Resilience Centre Luxembourg South,POST Telecom S.A.,Kayl,LU,Luxembourg,Europe,49.49842,6.051976,True,13,1,1,2011
@@ -740,7 +740,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1115,"232 20th St NW, East Grand Forks","Wikstrom Telephone Company, Inc.",East Grand Forks,US,United States,North America,47.945477,-97.022654,True,1,0,2,2011
 1118,Equinix HK2 - Hong Kong,"Equinix, Inc.",Kwai Chung,HK,Hong Kong,Asia Pacific,22.362284,114.119218,True,205,8,4,2011
 1119,Citycom Datacenter Graz,Citycom Telekommunikation GmbH,Graz,AT,Austria,Europe,47.043339,15.465817,True,6,0,1,2011
-1120,Datahouse Spijkenisse,Datacenter Noord-Holland B.V.,Spijkenisse,NL,"Netherlands, Kingdom of the",Europe,51.855567,4.301731,True,0,0,0,2011
+1120,Datahouse Spijkenisse,Datacenter Noord-Holland B.V.,Spijkenisse,NL,Netherlands,Europe,51.855567,4.301731,True,0,0,0,2011
 1121,Bezeq International Shacham Data Center,Bezeq International Ltd,Petah Tikva,IL,Israel,Middle East,32.084691,34.858475,True,12,0,0,2011
 1124,T-Mobile Piękna,T-Mobile Czech Republic a.s.,Warsaw,PL,Poland,Europe,52.223552,21.018092,True,2,0,0,2011
 1128,Centrinuity Toulouse,Centrinuity Toulouse,Toulouse Balma,FR,France,Europe,43.625503,1.487055,True,0,0,0,2011
@@ -792,7 +792,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1211,Datacheap.ru,Delta CJSC,Moscow,RU,Russia,Europe,,,False,3,0,0,2012
 1216,Orange Business Services Rostov-na-Donu,Orange Business Services,Rostov-na-Donu,RU,Russia,Europe,47.232945,39.71459,True,3,0,0,2012
 1221,Level(3) Denver,Lumen Technologies Inc,Denver,US,United States,North America,39.745119,-104.979669,True,9,0,1,2012
-1222,"Equinix AM11 - Amsterdam, Lemelerbergweg","Equinix, Inc.",Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.303846,4.93928,True,49,8,15,2012
+1222,"Equinix AM11 - Amsterdam, Lemelerbergweg","Equinix, Inc.",Amsterdam,NL,Netherlands,Europe,52.303846,4.93928,True,49,8,15,2012
 1223,DataBank Ashburn (IAD1),"DataBank, Ltd.",Ashburn,US,United States,North America,39.015966,-77.48158,True,38,2,2,2012
 1224,Critical Colocation,Critical Colocation,San Jose,CR,Costa Rica,North America,,,False,0,0,0,2012
 1225,"Teraco CT1 Cape Town, South Africa",Teraco Data Environments Pty Ltd,Cape Town,ZA,South Africa,Africa,-33.970872,18.465223,True,199,4,3,2012
@@ -800,10 +800,10 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1227,Fireline Data Center,"Fireline Network Solutions, Inc",Los Angeles,US,United States,North America,34.062122,-118.358612,True,1,0,0,2012
 1228,Axione ADTIM,Axione Adtim,Alixan,FR,France,Europe,44.989004,4.976087,True,5,0,0,2012
 1229,CoreSite - Denver (DE2),CoreSite,Denver,US,United States,North America,39.744922,-104.97913,True,14,1,2,2012
-1230,Eurofiber Datacenter Rotterdam 1,Eurofiber,Alblasserdam,NL,"Netherlands, Kingdom of the",Europe,51.845913,4.679147,True,27,3,6,2012
+1230,Eurofiber Datacenter Rotterdam 1,Eurofiber,Alblasserdam,NL,Netherlands,Europe,51.845913,4.679147,True,27,3,6,2012
 1231,TierPoint Tulsa-Archer,"TierPoint, LLC",Tulsa,US,United States,North America,36.158798,-95.988577,True,11,0,1,2012
 1233,Linxdatacenter (Saint-Petersburg),Linxdatacenter,St. Petersburg,RU,Russia,Europe,60.031949,30.284951,True,13,1,0,2012
-1236,"Equinix AM5 - Amsterdam, Schepenbergweg","Equinix, Inc.",Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.293351,4.945054,True,181,14,22,2012
+1236,"Equinix AM5 - Amsterdam, Schepenbergweg","Equinix, Inc.",Amsterdam,NL,Netherlands,Europe,52.293351,4.945054,True,181,14,22,2012
 1237,LuxConnect DC2 - Bissen,LuxConnect S.A.,Bissen,LU,Luxembourg,Europe,49.788326,6.086779,True,31,2,1,2012
 1238,321 S Boston Ave,OCOSA,Tulsa,US,United States,North America,36.153266,-95.989196,True,1,0,0,2012
 1243,iomart DC6 Turing House,Melbourne Server Hosting,Manchester,GB,United Kingdom,Europe,53.464408,-2.246272,True,3,0,0,2012
@@ -849,11 +849,11 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1309,Hivelocity,Hivelocity LLC,Tampa,US,United States,North America,28.01989,-82.52466,True,4,0,0,2012
 1311,Six Degrees Studley South,Six Degrees,Studley,GB,United Kingdom,Europe,,,False,2,0,0,2012
 1312,Six Degrees Studley North,Six Degrees,Studley,GB,United Kingdom,Europe,,,False,3,0,0,2012
-1313,Data Facilities Spijkenisse,Data Facilities,Spijkenisse,NL,"Netherlands, Kingdom of the",Europe,51.855278,4.301992,True,2,1,2,2012
-1314,"IPTP, Matrix 4, Amsterdam, The Netherlands",IPTP Networks,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.356626,4.958019,True,9,1,2,2012
+1313,Data Facilities Spijkenisse,Data Facilities,Spijkenisse,NL,Netherlands,Europe,51.855278,4.301992,True,2,1,2,2012
+1314,"IPTP, Matrix 4, Amsterdam, The Netherlands",IPTP Networks,Amsterdam,NL,Netherlands,Europe,52.356626,4.958019,True,9,1,2,2012
 1315,COLT in Asia Tokyo Data Center 1 (TDC1),Colt Technology Services Group,Tokyo,JP,Japan,Asia Pacific,,,False,15,3,1,2012
 1318,5GN Melbourne Data Centre (MDC),5G Networks,Melbourne,AU,Australia,Australia,-37.817684,144.956817,True,16,3,3,2012
-1320,"Equinix AM3 - Amsterdam, Science Park","Equinix, Inc.",Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.354686,4.958827,True,131,10,19,2012
+1320,"Equinix AM3 - Amsterdam, Science Park","Equinix, Inc.",Amsterdam,NL,Netherlands,Europe,52.354686,4.958827,True,131,10,19,2012
 1322,firstcolo - FRA4,firstcolo GmbH,Frankfurt,DE,Germany,Europe,50.1399,8.74346,True,68,6,1,2012
 1325,TIVIT Sao Paulo,TIVIT,São Paulo,BR,Brazil,South America,-23.65071,-46.720519,True,27,2,1,2012
 1326,Internode DC,Vocus Group,Adelaide,AU,Australia,Australia,-34.927275,138.589137,True,2,0,0,2012
@@ -868,10 +868,10 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1338,IXcellerate MOS1,IXcellerate LLC,Moscow,RU,Russia,Europe,55.862351,37.577399,True,41,6,2,2012
 1339,NEXTDC M1,NEXTDC,Melbourne,AU,Australia,Australia,-37.821705,144.931061,True,142,3,5,2012
 1340,NEXTDC B1,NEXTDC,Brisbane,AU,Australia,Australia,-27.465523,153.029645,True,97,3,6,2012
-1341,NorthC Delft,NorthC Datacenters,Delft,NL,"Netherlands, Kingdom of the",Europe,51.987103,4.377522,True,29,3,10,2012
+1341,NorthC Delft,NorthC Datacenters,Delft,NL,Netherlands,Europe,51.987103,4.377522,True,29,3,10,2012
 1345,PIX ALGAR-VRAO,Vogel Soluções em Telecom e Informática S/A,São Paulo,BR,Brazil,South America,-23.610224,-46.696424,True,1,1,0,2012
 1348,EvoSwitch WDC1,EvoSwitch,Manassas,US,United States,North America,38.747494,-77.531749,True,8,0,1,2012
-1350,Alticom - IJsselstein,Alticom Facility Management,IJsselstein,NL,"Netherlands, Kingdom of the",Europe,52.002407,5.050569,True,6,0,3,2012
+1350,Alticom - IJsselstein,Alticom Facility Management,IJsselstein,NL,Netherlands,Europe,52.002407,5.050569,True,6,0,3,2012
 1351,IP-Only Espoo,GlobalConnect Group,Espoo,FI,Finland,Europe,60.185744,24.811988,True,8,0,4,2012
 1353,2degrees Auckland - Albany,2degrees,Auckland,NZ,New Zealand,Asia Pacific,-36.750234,174.696364,True,46,3,2,2012
 1354,Equinix BG1 - Bogota,"Equinix, Inc.",Bogota,CO,Colombia,South America,4.671384,-74.156026,True,81,3,3,2012
@@ -879,7 +879,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1356,Equinix DX2 - Dubai,"Equinix, Inc.",Dubai,AE,United Arab Emirates,Middle East,25.030113,55.186405,True,7,1,0,2012
 1358,datamena DXA - Dubai,datamena,Dubai,AE,United Arab Emirates,Middle East,25.028007,55.186815,True,35,3,3,2012
 1362,GlobalConnect Nydalen,GlobalConnect Group,Oslo,NO,Norway,Europe,59.949751,10.769448,True,2,0,1,2012
-1364,Infostrada/NEP Datacenter,NEP Connect BV,Hilversum,NL,"Netherlands, Kingdom of the",Europe,52.237216,5.172769,True,2,0,1,2012
+1364,Infostrada/NEP Datacenter,NEP Connect BV,Hilversum,NL,Netherlands,Europe,52.237216,5.172769,True,2,0,1,2012
 1365,Datahive,Datahive,Calgary,CA,Canada,North America,51.047284,-114.080105,True,27,1,0,2013
 1368,Digital Realty Zagreb (ZAG1),Digital Realty,Zagreb,HR,Croatia,Europe,45.803311,15.943893,True,35,2,6,2013
 1370,ETIX Lille #2,Etix Everywhere,Sainghin-en-Mélantois,FR,France,Europe,50.584099,3.136511,True,49,4,6,2013
@@ -897,7 +897,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1392,GlobalConnect Malmö,GlobalConnect Group,Malmö,SE,Sweden,Europe,55.574518,12.927828,True,11,0,3,2013
 1393,"Krossverksgatan 13a, Malmö",TDC A/S,Malmö,SE,Sweden,Europe,55.5748,12.928058,True,5,0,2,2013
 1395,Novocom,Novocom Limited,Dhaka,BD,Bangladesh,Asia Pacific,,,False,2,0,0,2013
-1397,DELTA ZDC Goes,DELTA Fiber Nederland BV,Goes,NL,"Netherlands, Kingdom of the",Europe,,,False,1,0,0,2013
+1397,DELTA ZDC Goes,DELTA Fiber Nederland BV,Goes,NL,Netherlands,Europe,,,False,1,0,0,2013
 1398,Vaultica Data Centers | GEN01,Vaultica Data Centers - Switzerland,Plan-les-Ouates,CH,Switzerland,Europe,46.16541,6.107186,True,14,1,1,2013
 1400,PoP Faraday (Rouen),Quantic Telecom SAS,Rouen,FR,France,Europe,49.442992,1.079135,True,2,0,1,2013
 1402,OPCORE - DC3 / PAR3,OPCORE,Vitry-sur-Seine,FR,France,Europe,48.775278,2.379971,True,27,4,6,2013
@@ -916,7 +916,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1425,Trabia,Trabia,Chisinau,MD,Moldova,Europe,47.021552,28.834332,True,11,2,1,2013
 1426,EVRY AS Gjøvik,EVRY Datacenter Gjøvik,Gjøvik,NO,Norway,Europe,60.792146,10.681565,True,2,0,0,2013
 1427,Maxcom,Macom Telecomunicaciones,Mexico,MX,Mexico,North America,19.368396,-99.261085,True,1,0,0,2013
-1429,EFX,Eindhoven Fiber eXchange B.V.,Eindhoven,NL,"Netherlands, Kingdom of the",Europe,51.445601,5.494271,True,26,1,7,2013
+1429,EFX,Eindhoven Fiber eXchange B.V.,Eindhoven,NL,Netherlands,Europe,51.445601,5.494271,True,26,1,7,2013
 1432,Netelligent-1,Netelligent,Montreal,CA,Canada,North America,45.500484,-73.562048,True,2,0,0,2013
 1439,Nessus NDC1,NESSUS,Vienna,AT,Austria,Europe,48.179683,16.363922,True,13,0,2,2013
 1440,1500 Champa,"IPI Partners, LLC",Denver,US,United States,North America,39.745765,-104.994399,True,10,0,0,2013
@@ -930,7 +930,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1458,"Equinix HE4 - Helsinki, Hansa","Equinix, Inc.",Vantaa,FI,Finland,Europe,60.284212,24.841203,True,1,0,3,2013
 1459,"Equinix HE5 - Helsinki, Viikinmäki","Equinix, Inc.",Helsinki,FI,Finland,Europe,60.220067,24.985015,True,9,0,5,2013
 1460,IPR Wilmington CCC,IPR International,Wilmington,US,United States,North America,39.747859,-75.546753,True,2,0,0,2013
-1461,ColoCenter Zoetermeer,ColoCenter b.v.,Zoetermeer,NL,"Netherlands, Kingdom of the",Europe,52.033382,4.496007,True,17,1,2,2013
+1461,ColoCenter Zoetermeer,ColoCenter b.v.,Zoetermeer,NL,Netherlands,Europe,52.033382,4.496007,True,17,1,2,2013
 1462,University of Calgary,University of Calgary,Calgary,CA,Canada,North America,51.075546,-114.129754,True,1,0,0,2013
 1463,University of Alberta,University of Alberta,Edmonton,CA,Canada,North America,,,False,1,0,0,2013
 1467,CyrusOne Cincinnati 7th St,CyrusOne Inc.,Cincinnati,US,United States,North America,39.102771,-84.517262,True,8,1,1,2013
@@ -1030,8 +1030,8 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1660,NEXTDC S1,NEXTDC,Sydney,AU,Australia,Australia,-33.785263,151.13149,True,105,3,7,2013
 1661,Vocus Melbourne MEL03,Vocus Group,Melbourne,AU,Australia,Australia,-37.817525,144.956795,True,24,3,3,2013
 1663,Parsec,"Parsec Data Management, Inc",Billings,US,United States,North America,45.742945,-108.602984,True,1,0,0,2013
-1665,Datacenter Groningen,Datacenter Groningen B.V.,Zuidbroek,NL,"Netherlands, Kingdom of the",Europe,,,False,6,1,3,2013
-1666,Rekenhal,Rekencentrum Rijksuniversiteit Groningen,Groningen,NL,"Netherlands, Kingdom of the",Europe,53.238044,6.536082,True,1,1,1,2013
+1665,Datacenter Groningen,Datacenter Groningen B.V.,Zuidbroek,NL,Netherlands,Europe,,,False,6,1,3,2013
+1666,Rekenhal,Rekencentrum Rijksuniversiteit Groningen,Groningen,NL,Netherlands,Europe,53.238044,6.536082,True,1,1,1,2013
 1668,OneNet OSU Tulsa,Oklahoma State Regents for Higher Education,Tulsa,US,United States,North America,36.163393,-95.987612,True,2,0,0,2013
 1669,ARE-ON Hope,Arkansas Research and Education Optical Network (AREON),Hope,US,United States,North America,33.664742,-93.600378,True,2,0,0,2013
 1670,ARE-ON Forrest City,Arkansas Research and Education Optical Network (AREON),Forrest City,US,United States,North America,35.040103,-90.768064,True,1,0,0,2013
@@ -1039,7 +1039,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1672,Orange Polska / Warsaw św. Barbary 10,Orange Polska Spolka Akcyjna,Warsaw,PL,Poland,Europe,52.227433,21.008976,True,19,0,0,2013
 1673,RAX,Rax.bg Ltd.,Sofia,BG,Bulgaria,Europe,42.956073,23.359572,True,0,1,0,2013
 1674,LWLcom Bremen BRE01,LWLcom GmbH,Bremen,DE,Germany,Europe,53.110922,8.764988,True,6,1,1,2013
-1675,Datacenter Arnhem KLW,Datacenter Arnhem,Arnhem,NL,"Netherlands, Kingdom of the",Europe,51.970159,5.941177,True,2,0,0,2013
+1675,Datacenter Arnhem KLW,Datacenter Arnhem,Arnhem,NL,Netherlands,Europe,51.970159,5.941177,True,2,0,0,2013
 1677,PLUTEX Bremen,PLUTEX GmbH,Bremen,DE,Germany,Europe,53.075841,8.770335,True,5,1,1,2013
 1680,Brightsolid Dundee Data Centre,Brightsolid,Dundee,GB,United Kingdom,Europe,56.463963,-3.054848,True,4,0,0,2013
 1683,ANS - MAN5,ANS Group Limited,Manchester,GB,United Kingdom,Europe,53.46052,-2.32326,True,3,0,0,2013
@@ -1136,7 +1136,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1818,IPLAN (NSS) - RINGO DCI,IPLAN (NSS),Buenos Aires,AR,Argentina,South America,-34.640792,-58.403794,True,5,0,0,2014
 1819,DataBank New York (LGA2),"DataBank, Ltd.",New York,US,United States,North America,40.741469,-74.003387,True,11,1,0,2014
 1820,DataBank Newark (EWR1),"DataBank, Ltd.",Newark,US,United States,North America,40.736844,-74.173402,True,13,1,0,2014
-1826,KoloDC NL2,KoloDC,Meppel,NL,"Netherlands, Kingdom of the",Europe,52.717249,6.19872,True,52,2,2,2014
+1826,KoloDC NL2,KoloDC,Meppel,NL,Netherlands,Europe,52.717249,6.19872,True,52,2,2,2014
 1827,Legend Bradford,Legend Telecom Ltd,Bradford,GB,United Kingdom,Europe,53.79512,-1.762407,True,4,2,0,2014
 1828,WOW! Business (Columbus Datacenter),WideOpenWest Finance,Columbus,US,United States,North America,39.967631,-82.995434,True,10,3,3,2014
 1830,Ullevål Stadion,DNB NÃ¦ringseiendom AS,Oslo,NO,Norway,Europe,59.949648,10.735267,True,1,0,0,2014
@@ -1171,7 +1171,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 1869,NeoCenter Paris,Zayo Group,Paris,FR,France,Europe,48.869629,2.347732,True,0,0,1,2014
 1870,Templus DC Málaga MAL01,TEMPLUS DATACENTERS,Málaga,ES,Spain,Europe,36.694764,-4.474589,True,13,1,1,2014
 1872,Colocker,Data Centre Investments Ltd,Milton Keynes,GB,United Kingdom,Europe,,,False,0,0,0,2014
-1873,DFDC The Hague,Data Facilities,The Hague,NL,"Netherlands, Kingdom of the",Europe,52.064706,4.387171,True,27,5,4,2014
+1873,DFDC The Hague,Data Facilities,The Hague,NL,Netherlands,Europe,52.064706,4.387171,True,27,5,4,2014
 1875,EdgeConneX Denver (EDCDEN01),EdgeConneX Inc.,Englewood,US,United States,North America,39.561073,-104.826671,True,8,2,0,2014
 1877,Eurofiber DC - TLS00,Etix Everywhere,Toulouse,FR,France,Europe,43.619897,1.421353,True,25,1,8,2014
 1878,Digital Realty IAD (43940 Digital Loudoun),Digital Realty,Ashburn,US,United States,North America,39.000821,-77.479198,True,4,1,1,2014
@@ -1265,7 +1265,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 2022,AZRT Datacenter Baku,Azerfon Ltd.,Baku,AZ,Azerbaijan,Asia Pacific,40.416749,49.909371,True,1,0,0,2014
 2024,Datacom - Orbit Data Centre (Auckland),Datacom Data Centres Ltd,Auckland,NZ,New Zealand,Asia Pacific,-36.740554,174.728988,True,23,3,0,2014
 2025,ROILCOM Ltd,Roilcom,Moscow,RU,Russia,Europe,,,False,0,0,0,2014
-2026,Qonnected I (HDB01) - aka Ecostora,Qonnected B.V.,Hardenberg,NL,"Netherlands, Kingdom of the",Europe,52.567834,6.621991,True,3,0,1,2014
+2026,Qonnected I (HDB01) - aka Ecostora,Qonnected B.V.,Hardenberg,NL,Netherlands,Europe,52.567834,6.621991,True,3,0,1,2014
 2027,9 Leontovicha,NetAssist LLC,Kyiv,UA,Ukraine,Europe,50.445102,30.510193,True,42,2,0,2014
 2028,FLAG London,FLAG London,London,GB,United Kingdom,Europe,,,False,0,0,0,2014
 2031,SEACOM Mtunzini CLS,SEACOM Limited,Mtunzini,ZA,South Africa,Africa,-28.960238,31.758384,True,2,0,1,2014
@@ -1292,7 +1292,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 2063,Orange Polska // Rzeszów,Orange Polska Spolka Akcyjna,Rzeszów,PL,Poland,Europe,,,False,5,1,0,2014
 2064,Orange Polska // Szczecin,Orange Polska Spolka Akcyjna,Szczecin,PL,Poland,Europe,,,False,4,1,0,2014
 2065,Orange Polska // Wrocław,Orange Polska Spolka Akcyjna,Wroclaw,PL,Poland,Europe,51.110238,17.04044,True,9,1,0,2014
-2066,NorthC Groningen 1,NorthC Datacenters,Groningen,NL,"Netherlands, Kingdom of the",Europe,53.207462,6.473715,True,9,1,2,2014
+2066,NorthC Groningen 1,NorthC Datacenters,Groningen,NL,Netherlands,Europe,53.207462,6.473715,True,9,1,2,2014
 2068,DataBank Philadelphia (PHL1),"DataBank, Ltd.",Philadelphia,US,United States,North America,39.959612,-75.161014,True,5,0,0,2014
 2069,Datacom - Kapua Data Centre (Hamilton),Datacom Data Centres Ltd,Hamilton,NZ,New Zealand,Asia Pacific,-37.736322,175.221186,True,22,0,0,2014
 2071,Pixel Factory Data Center,Pixel Factory Data Center,Ashland,US,United States,North America,37.698641,-77.436436,True,12,1,0,2014
@@ -1409,7 +1409,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 2242,Earth Station Usingen,MEDIA BROADCAST GmbH,Usingen/Neu-Anspach,DE,Germany,Europe,50.333485,8.480151,True,1,0,0,2015
 2243,IIX-Riau,Asosiasi Penyelenggara Jasa Internet Indonesia,Kota Pekanbaru,ID,Indonesia,Asia Pacific,0.514108,101.433812,True,17,2,0,2015
 2244,Stream Networks - Newbury,Stream Networks Ltd,Newbury,GB,United Kingdom,Europe,51.401257,-1.314798,True,0,0,0,2015
-2248,Interconnect Services DC2 Eindhoven,Interconnect Services BV,Eindhoven,NL,"Netherlands, Kingdom of the",Europe,51.442133,5.387401,True,8,1,5,2015
+2248,Interconnect Services DC2 Eindhoven,Interconnect Services BV,Eindhoven,NL,Netherlands,Europe,51.442133,5.387401,True,8,1,5,2015
 2249,Simply Bits DC1,"Simply Bits, LLC",Tucson,US,United States,North America,32.205098,-110.956748,True,2,0,0,2015
 2250,DataBank Boston (BOS1),"DataBank, Ltd.",Boston,US,United States,North America,42.354699,-71.060271,True,4,0,0,2015
 2251,Digital Realty BOS14 - Boston,Digital Realty,Needham,US,United States,North America,42.301316,-71.219029,True,8,1,2,2015
@@ -1443,7 +1443,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 2310,Equinix MB1 - Mumbai (GPX Mumbai 1),"Equinix, Inc.",Mumbai,IN,India,Asia Pacific,19.113908,72.892742,True,262,7,3,2015
 2311,Stream Data Centers - San Antonio II,Stream Data Centers,San Antonio,US,United States,North America,29.471741,-98.671576,True,2,0,1,2015
 2313,RSA Dexter Avenue Datacenter,Retirement Systems of Alabama (RSA),Montgomery,US,United States,North America,32.37803,-86.303007,True,11,1,1,2015
-2314,Smartdc Heerlen,Smartdc,Heerlen,NL,"Netherlands, Kingdom of the",Europe,50.892834,5.972544,True,3,0,3,2015
+2314,Smartdc Heerlen,Smartdc,Heerlen,NL,Netherlands,Europe,50.892834,5.972544,True,3,0,3,2015
 2315,iseek Gore Hill Business Park,DigiCo,Artamon,AU,Australia,Australia,,,False,2,1,0,2015
 2316,Colocity DC1,Colocity,Adelaide,AU,Australia,Australia,-34.928703,138.605516,True,5,0,1,2015
 2317,Access Digital Networks ADL1,Interactive Gateway Australia Pty. Ltd.,Adelaide,AU,Australia,Australia,,,False,0,0,0,2015
@@ -1520,7 +1520,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 2433,Lunavi - Westin1809,"Lunavi, Inc.",Seattle,US,United States,North America,47.614347,-122.338883,True,3,0,0,2015
 2434,Lunavi - Westin1969,"Lunavi, Inc.",Seattle,US,United States,North America,47.614347,-122.338883,True,1,0,0,2015
 2435,Lunavi - Westin3205,"Lunavi, Inc.",Seattle,US,United States,North America,47.614347,-122.338883,True,1,0,0,2015
-2437,Eurofiber Datacenter Rotterdam 2,Eurofiber,Rotterdam,NL,"Netherlands, Kingdom of the",Europe,51.930144,4.414046,True,40,6,10,2015
+2437,Eurofiber Datacenter Rotterdam 2,Eurofiber,Rotterdam,NL,Netherlands,Europe,51.930144,4.414046,True,40,6,10,2015
 2438,Flexential - Denver/Aurora (DEN03),Flexential Corp.,Aurora,US,United States,North America,39.66107,-104.849813,True,15,2,2,2015
 2439,Flexential - Denver/Englewood (DEN11),Flexential Corp.,Englewood,US,United States,North America,39.559047,-104.8386,True,8,1,1,2015
 2440,Flexential - Minneapolis/Chaska (MSP01),Flexential Corp.,Chaska,US,United States,North America,44.851292,-93.599549,True,6,0,1,2015
@@ -1619,7 +1619,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 2596,Centersquare Northern Virginia (IAD1-A/F),Centersquare,Sterling,US,United States,North America,39.023339,-77.413194,True,10,0,1,2016
 2600,EdgeConneX Madison (EDCMAD01),EdgeConneX Inc.,Madison,US,United States,North America,43.04802,-89.297331,True,4,0,2,2016
 2601,EdgeConneX Minneapolis (EDCMSP01),EdgeConneX Inc.,Eden Prairie,US,United States,North America,44.878844,-93.404156,True,5,0,1,2016
-2602,EdgeConneX Amsterdam (EDCAMS01),EdgeConneX Inc.,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.286093,4.768444,True,7,1,5,2016
+2602,EdgeConneX Amsterdam (EDCAMS01),EdgeConneX Inc.,Amsterdam,NL,Netherlands,Europe,52.286093,4.768444,True,7,1,5,2016
 2604,Firstheberg,Firstheberg,Valenciennes,FR,France,Europe,50.370134,3.521853,True,0,0,0,2016
 2609,COLT DC Tokyo I,Colt Technology Services Group,Tokyo,JP,Japan,Asia Pacific,,,False,5,0,1,2016
 2615,Centersquare Northern Virginia (IAD1-C/E),Centersquare,Sterling,US,United States,North America,39.025283,-77.413213,True,3,0,2,2016
@@ -1726,7 +1726,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 2897,Hostline Vilnius HSTL-DG42A,"HOSTLINE, UAB",Vilnius,LT,Lithuania,Europe,54.648357,25.273844,True,2,0,0,2016
 2904,GFR DataCenter Herne,Glasfaser Ruhr GmbH & Co. KG,Herne,DE,Germany,Europe,51.540276,7.207961,True,4,1,0,2016
 2905,"Equinix ML4 - Milan, Cascia","Equinix, Inc.",Milan,IT,Italy,Europe,45.511047,9.243875,True,0,0,0,2016
-2906,"Equinix AM6 - Amsterdam, Duivendrechtsekade","Equinix, Inc.",Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.3377,4.934929,True,72,11,13,2016
+2906,"Equinix AM6 - Amsterdam, Duivendrechtsekade","Equinix, Inc.",Amsterdam,NL,Netherlands,Europe,52.3377,4.934929,True,72,11,13,2016
 2907,"Equinix MA4 - Manchester, Synergy House","Equinix, Inc.",Manchester,GB,United Kingdom,Europe,53.461506,-2.238131,True,33,1,5,2016
 2908,Equinix WA2 - Warsaw,"Equinix, Inc.",Warsaw,PL,Poland,Europe,52.15476,21.002384,True,41,4,6,2016
 2909,CRIX,CRIX,San Jose,CR,Costa Rica,North America,9.929676,-84.066155,True,5,0,0,2016
@@ -1768,7 +1768,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 2993,Bâtiment Sirius,Madagascar Global Internet eXchange,Antananarivo,MG,Madagascar,Africa,-18.880804,47.508453,True,0,1,0,2016
 2995,Cybertechtonic Pratama Jakarta,PT. Cybertechtonic Pratama,South Jakarta,ID,Indonesia,Asia Pacific,-6.235004,106.820428,True,7,0,0,2016
 2997,LG CNS Sangam,LG CNS,Seoul,KR,South Korea,Asia Pacific,37.581049,126.886856,True,4,0,1,2016
-3001,EcoRacks,EcoRacks,Eindhoven,NL,"Netherlands, Kingdom of the",Europe,51.478509,5.440275,True,3,0,2,2016
+3001,EcoRacks,EcoRacks,Eindhoven,NL,Netherlands,Europe,51.478509,5.440275,True,3,0,2,2016
 3011,Long Lines Data Center,"Long Lines, LLC",Sioux City,US,United States,North America,42.483287,-96.348107,True,2,0,0,2016
 3012,UnitedLayer Los Angeles,UnitedLayer LLC,Los Angeles,US,United States,North America,34.048428,-118.255186,True,0,0,0,2016
 3013,TierPoint Philadelphia,"TierPoint, LLC",Philadelphia,US,United States,North America,39.892465,-75.165482,True,2,0,1,2016
@@ -1816,7 +1816,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 3175,Scientific Computing Center - KIT CS,Karlsruhe Institute of Technology (KIT),Karlsruhe,DE,Germany,Europe,49.012126,8.408124,True,8,2,0,2016
 3186,Optic Fusion - Perkins Building,Optic Fusion,Tacoma,US,United States,North America,47.253338,-122.436709,True,2,0,0,2016
 3187,Optic Fusion - Westin Building 2505,Optic Fusion,Seattle,US,United States,North America,47.614358,-122.338864,True,1,0,0,2016
-3188,e-Quest Datacenter,e-Quest IT Diensten b.v.,Helmond,NL,"Netherlands, Kingdom of the",Europe,51.477024,5.619535,True,0,0,0,2016
+3188,e-Quest Datacenter,e-Quest IT Diensten b.v.,Helmond,NL,Netherlands,Europe,51.477024,5.619535,True,0,0,0,2016
 3189,Datacenter Immeuble du Faso,Burkina Faso Internet eXchange,Ouagadougou,BF,Burkina Faso,Africa,12.37367,-1.511823,True,1,1,0,2016
 3190,Siège de l'ARPCE,ARPCE,Brazzaville,CG,Republic of the Congo,Africa,-4.275768,15.272854,True,0,1,0,2016
 3193,"Equinix SK3 - Stockholm, Spånga","Equinix, Inc.",Stockholm,SE,Sweden,Europe,59.390932,17.875185,True,22,3,3,2016
@@ -1889,8 +1889,8 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 3398,Netrality Chicago - 717 S Wells,Netrality Data Centers,Chicago,US,United States,North America,41.872911,-87.63327,True,22,4,2,2016
 3399,Digital Realty London LHR18,Digital Realty,London,GB,United Kingdom,Europe,51.524422,-0.086892,True,8,2,1,2016
 3407,TPnets.com DC Łódź,TPnets.com sp. z o.o.,Łódź,PL,Poland,Europe,51.76039,19.45924,True,5,0,0,2016
-3410,Den Bosch,Acknowledge Benelux B.V.,Den Bosch,NL,"Netherlands, Kingdom of the",Europe,51.686946,5.358962,True,1,0,0,2016
-3411,Eindhoven,Acknowledge Benelux B.V.,Eindhoven,NL,"Netherlands, Kingdom of the",Europe,51.442134,5.387441,True,1,0,0,2016
+3410,Den Bosch,Acknowledge Benelux B.V.,Den Bosch,NL,Netherlands,Europe,51.686946,5.358962,True,1,0,0,2016
+3411,Eindhoven,Acknowledge Benelux B.V.,Eindhoven,NL,Netherlands,Europe,51.442134,5.387441,True,1,0,0,2016
 3413,1YongeColo,Amanah Tech Inc.,Toronto,CA,Canada,North America,43.64272,-79.374125,True,0,0,0,2016
 3416,Servicios Informaticos Hostname,Servicios Informáticos Hostname Limitada,Santiago,CL,Chile,South America,-33.45013,-70.627851,True,0,0,0,2016
 3417,Beonline 24/7,BEONLINE TWENTY FOUR SEVEN INTERNET GROUP,Groot Drakenstein,ZA,South Africa,Africa,-33.839236,18.972623,True,0,0,0,2016
@@ -2025,18 +2025,18 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 3810,NIC-JD (João Dias),NIC.br,São Paulo,BR,Brazil,South America,-23.645149,-46.730636,True,14,2,0,2017
 3812,Lytzen-IT AAL-DC1,Lytzen IT A/S,Aalborg,DK,Denmark,Europe,57.021448,9.973775,True,1,0,0,2017
 3819,ETICE COLOC,EMPRESA DE TECNOLOGIA DA INFORMACAO DO CEARA-ETICE,Fortaleza,BR,Brazil,South America,-3.753445,-38.518646,True,14,1,1,2017
-3820,XS4ALL DC2,XS4ALL Internet B.V.,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,,,False,2,0,0,2017
-3821,XS4ALL Oude Meer,XS4ALL Internet B.V.,Schiphol Rijk,NL,"Netherlands, Kingdom of the",Europe,52.302018,4.796767,True,2,0,1,2017
+3820,XS4ALL DC2,XS4ALL Internet B.V.,Amsterdam,NL,Netherlands,Europe,,,False,2,0,0,2017
+3821,XS4ALL Oude Meer,XS4ALL Internet B.V.,Schiphol Rijk,NL,Netherlands,Europe,52.302018,4.796767,True,2,0,1,2017
 3823,CMET,CMET SACI,Santiago,CL,Chile,South America,-33.522731,-70.587299,True,0,0,0,2017
 3824,TASCOM TELECOMUNICAÇÕES LTDA,Mowry,Salvador,BR,Brazil,South America,-12.979278,-38.460821,True,2,1,0,2017
 3825,QuadraNet LAX,QuadraNet Enterprises LLC,Los Angeles,US,United States,North America,33.945894,-118.393553,True,6,0,0,2017
 3826,CHTP,Chaika Telecom Petersburg Limited Company,St. Petersburg,RU,Russia,Europe,59.878017,30.338062,True,0,0,0,2017
 3829,Sejong IX Center,"Sejong Networks Co., Ltd.",Seoul,KR,South Korea,Asia Pacific,,,False,10,1,0,2017
-3839,Dataone AMS1,Dataone BV,Wormer,NL,"Netherlands, Kingdom of the",Europe,52.494985,4.797368,True,7,0,0,2017
+3839,Dataone AMS1,Dataone BV,Wormer,NL,Netherlands,Europe,52.494985,4.797368,True,7,0,0,2017
 3840,NAV Communications - Data Center,NAV COMMUNICATIONS SRL,Bucharest,RO,Romania,Europe,44.470942,26.133118,True,0,1,0,2017
 3843,GTS Telecom DC Bucharest,GTS Telecom,Bucharest,RO,Romania,Europe,44.415543,26.075437,True,3,1,0,2017
 3844,GTS Telecom DC Cluj-Napoca,GTS Telecom,Cluj Napoca,RO,Romania,Europe,46.787806,23.592801,True,1,0,0,2017
-3849,nLighten Amsterdam AMS2,nLighten HQ BV,Schiphol Rijk,NL,"Netherlands, Kingdom of the",Europe,52.279455,4.756262,True,8,0,4,2017
+3849,nLighten Amsterdam AMS2,nLighten HQ BV,Schiphol Rijk,NL,Netherlands,Europe,52.279455,4.756262,True,8,0,4,2017
 3850,PAIX Accra,PAIX Data Centres,Accra,GH,Ghana,Africa,5.572623,-0.202902,True,34,3,0,2017
 3853,DataBank Atlanta (ATL2),"DataBank, Ltd.",Atlanta,US,United States,North America,33.733895,-84.425712,True,5,0,1,2017
 3860,FirstLight Regen Hut,NNENIX,Portland,US,United States,North America,43.658074,-70.29982,True,5,1,0,2017
@@ -2123,8 +2123,8 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 4076,COLT DC Paris III,Colt Technology Services Group,Paris,FR,France,Europe,48.834809,2.397882,True,1,0,1,2017
 4077,COLT DC Frankfurt,Colt Technology Services Group,Frankfurt,DE,Germany,Europe,50.12162,8.74006,True,5,1,2,2017
 4078,AtlasEdge DC Hamburg HAM001,AtlasEdge,Hamburg,DE,Germany,Europe,53.6197,10.00141,True,5,1,3,2017
-4081,Templus DC Amsterdam AMS01,TEMPLUS DATACENTERS,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.328278,4.926198,True,4,0,3,2017
-4083,COLT DC Roosendaal,Colt Technology Services Group,Rosendaal,NL,"Netherlands, Kingdom of the",Europe,,,False,7,0,4,2017
+4081,Templus DC Amsterdam AMS01,TEMPLUS DATACENTERS,Amsterdam,NL,Netherlands,Europe,52.328278,4.926198,True,4,0,3,2017
+4083,COLT DC Roosendaal,Colt Technology Services Group,Rosendaal,NL,Netherlands,Europe,,,False,7,0,4,2017
 4084,Templus DC Barcelona BCN02,TEMPLUS DATACENTERS,Barcelona,ES,Spain,Europe,41.349513,2.13885,True,4,0,1,2017
 4085,Templus DC Madrid MAD02,TEMPLUS DATACENTERS,Madrid,ES,Spain,Europe,40.48699,-3.664977,True,8,4,2,2017
 4086,Templus DC Zurich ZRH01,TEMPLUS DATACENTERS,Zurich,CH,Switzerland,Europe,47.393793,8.473368,True,4,0,0,2017
@@ -2185,7 +2185,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 4276,Keppel Data Centres | Keppel DC Singapore 4,Keppel Data Centres Holding Pte Ltd,Singapore,SG,Singapore,Asia Pacific,1.342214,103.944212,True,1,0,0,2017
 4277,Keppel Data Centres | Keppel DC Singapore 1,Keppel Data Centres Holding Pte Ltd,Singapore,SG,Singapore,Asia Pacific,1.375301,103.874521,True,6,2,1,2017
 4279,Verus Corportation,"Verus Corporation, Inc.",Coon Rapids,US,United States,North America,45.124986,-93.2728,True,0,0,0,2017
-4280,NorthC Almere,NorthC Datacenters,Almere,NL,"Netherlands, Kingdom of the",Europe,52.364353,5.268793,True,14,2,9,2017
+4280,NorthC Almere,NorthC Datacenters,Almere,NL,Netherlands,Europe,52.364353,5.268793,True,14,2,9,2017
 4284,DataBank Dallas (DFW1),"DataBank, Ltd.",Dallas,US,United States,North America,32.778287,-96.7984,True,45,4,3,2017
 4285,DataBank Dallas (DFW2),"DataBank, Ltd.",Richardson,US,United States,North America,32.966683,-96.711345,True,7,1,2,2017
 4286,DataBank Dallas (DFW3),"DataBank, Ltd.",Plano,US,United States,North America,33.08846,-96.813905,True,8,1,2,2017
@@ -2232,7 +2232,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 4411,Rack Centre Lagos,Rack Centre Limited,Ikeja,NG,Nigeria,Africa,6.597527,3.373062,True,81,2,2,2017
 4420,KIO México 1 (MEX1),KIO,Cuajimalpa de Morelos,MX,Mexico,North America,,,False,12,0,1,2017
 4421,KIO México 2 (MEX2),KIO,Cuajimalpa de Morelos,MX,Mexico,North America,19.378255,-99.255181,True,24,2,2,2017
-4425,Previder PDC1,Previder B.V.,Hengelo,NL,"Netherlands, Kingdom of the",Europe,52.285117,6.767891,True,11,0,4,2017
+4425,Previder PDC1,Previder B.V.,Hengelo,NL,Netherlands,Europe,52.285117,6.767891,True,11,0,4,2017
 4431,BICOS COMPUTER GmbH,Bicos Computer GmbH,Bielefeld,DE,Germany,Europe,51.989883,8.622383,True,0,0,0,2017
 4432,DC Coolhousing - Prague,Coolhousing s.r.o.,Prague,CZ,Czechia,Europe,50.0782,14.473867,True,6,0,0,2017
 4438,"Las Toninas, Argentina Cable landing station",Telefonica de Argentina,Las Toninas,AR,Argentina,South America,,,False,3,0,1,2017
@@ -2247,11 +2247,11 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 4467,Ufinet Paraguay,Ufinet Paraguay S.A.,Asuncion,PY,Paraguay,South America,,,False,4,0,0,2017
 4472,UltraEdge Rezé,UltraEdge,Rezé,FR,France,Europe,47.196473,-1.561053,True,3,0,2,2017
 4475,TELEPOINT Montana,Telepoint EOOD,Montana,BG,Bulgaria,Europe,43.406185,23.225133,True,5,0,2,2017
-4478,Switch Datacenters AMS2,Switch Datacenter Group,Woerden,NL,"Netherlands, Kingdom of the",Europe,52.0818,4.892822,True,3,0,4,2017
+4478,Switch Datacenters AMS2,Switch Datacenter Group,Woerden,NL,Netherlands,Europe,52.0818,4.892822,True,3,0,4,2017
 4483,Keppel Data Centres | Keppel DC Frankfurt 1,Keppel Data Centres Holding Pte Ltd,Frankfurt,DE,Germany,Europe,50.195395,8.639651,True,3,1,0,2017
 4484,Keppel Data Centres | Keppel DC Dublin 1,Keppel Data Centres Holding Pte Ltd,Dublin,IE,Ireland,Europe,53.291529,-6.416334,True,9,0,1,2017
-4485,Keppel Data Centres | Keppel DC Almere 2,Keppel Data Centres Holding Pte Ltd,Almere,NL,"Netherlands, Kingdom of the",Europe,52.364554,5.268639,True,0,0,0,2017
-4486,Keppel Data Centres | Keppel DC Almere 1,Keppel Data Centres Holding Pte Ltd,Almere,NL,"Netherlands, Kingdom of the",Europe,52.364554,5.268639,True,3,0,1,2017
+4485,Keppel Data Centres | Keppel DC Almere 2,Keppel Data Centres Holding Pte Ltd,Almere,NL,Netherlands,Europe,52.364554,5.268639,True,0,0,0,2017
+4486,Keppel Data Centres | Keppel DC Almere 1,Keppel Data Centres Holding Pte Ltd,Almere,NL,Netherlands,Europe,52.364554,5.268639,True,3,0,1,2017
 4487,Keppel Data Centres | GV7 Data Centre,Keppel Data Centres Holding Pte Ltd,London,GB,United Kingdom,Europe,51.494644,-0.018318,True,0,0,0,2017
 4500,Talklink Telecom,Talklink Informática EIRELI ME,Rio Claro,BR,Brazil,South America,-22.399747,-47.561748,True,1,0,0,2017
 4502,TIX - Tanzania - Posta House,TISPA - Tanzania Internet Service Providers Association,Dar es Salaam,TZ,Tanzania,Africa,-6.813258,39.288795,True,14,1,0,2017
@@ -2262,7 +2262,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 4508,RASH - ANIX,Qendra Nderuniversitare e Sherbimeve dhe Rrjeti Telematik,Tirana,AL,Albania,Europe,41.332467,19.806942,True,15,1,1,2017
 4511,OADC - Parklands,Open Access Data Centres,Johannesburg,ZA,South Africa,Africa,-26.146144,28.036968,True,21,2,1,2017
 4514,Fireline Broadband,"Fireline Network Solutions, Inc dba: Fireline Broadband",Santa Fe Springs,US,United States,North America,33.948356,-118.073256,True,0,0,0,2017
-4521,CITIC Telecom CPC Netherlands B.V.,CITIC Telecom CPC Netherlands B.V.,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.305474,4.949249,True,0,0,0,2017
+4521,CITIC Telecom CPC Netherlands B.V.,CITIC Telecom CPC Netherlands B.V.,Amsterdam,NL,Netherlands,Europe,52.305474,4.949249,True,0,0,0,2017
 4529,Canada15Edge Data Center,Canada15Edge Data Centers,Toronto,CA,Canada,North America,43.613146,-79.51565,True,3,0,0,2017
 4533,SimbaNET Nairobi,SimbaNET Comm Limited,Gateway Business Park,KE,Kenya,Africa,-1.325805,36.849609,True,2,0,0,2017
 4545,ServerHouse F2,ServerHouse,Fareham,GB,United Kingdom,Europe,50.867745,-1.24561,True,2,0,0,2017
@@ -2296,7 +2296,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 4604,Coloblox Data Centers ATL2,Coloblox Data Centers Inc,Atlanta,US,United States,North America,33.755851,-84.391243,True,4,0,1,2017
 4615,Baltneta TIER3 Datacenter,"UAB ""Baltnetos komunikacijos""",Vilnius,LT,Lithuania,Europe,54.63746,25.306727,True,8,1,1,2017
 4623,Baltneta TIER2 Datacenter,"UAB ""Baltnetos komunikacijos""",Vilnius,LT,Lithuania,Europe,54.669364,25.270851,True,1,0,0,2017
-4627,"Equinix AM4 - Amsterdam, Science Park","Equinix, Inc.",Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.354686,4.958827,True,66,10,14,2017
+4627,"Equinix AM4 - Amsterdam, Science Park","Equinix, Inc.",Amsterdam,NL,Netherlands,Europe,52.354686,4.958827,True,66,10,14,2017
 4639,PLTPRO Data Centre,PLTPRO Data Centre Sdn Bhd,Cyberjaya,MY,Malaysia,Asia Pacific,2.917314,101.66188,True,5,3,0,2017
 4642,"Dat, s.r.o","Dat, s.r.o.",Uherske Hradiste,CZ,Czechia,Europe,49.065023,17.459679,True,0,0,0,2017
 4663,INTRED-DC-CRETA,Intred SpA,Brescia,IT,Italy,Europe,45.528561,10.214249,True,0,0,0,2017
@@ -2311,7 +2311,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 4680,Digital Realty SJC (1525 Comstock St),Digital Realty,Santa Clara,US,United States,North America,37.37493,-121.956008,True,2,0,1,2017
 4681,Digital Realty SJC (1500 Space Park Dr),Digital Realty,Santa Clara,US,United States,North America,37.375801,-121.955182,True,0,0,1,2017
 4682,Digital Realty SJC (1201 Comstock St),Digital Realty,Santa Clara,US,United States,North America,37.37498,-121.954079,True,3,2,1,2017
-4687,Datacenter.com AMS1,Datacenter.com Netherlands B.V.,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.309485,4.935572,True,14,0,3,2017
+4687,Datacenter.com AMS1,Datacenter.com Netherlands B.V.,Amsterdam,NL,Netherlands,Europe,52.309485,4.935572,True,14,0,3,2017
 4688,NEXTDC B2,NEXTDC,Fortitude Valley,AU,Australia,Australia,-27.453902,153.0332,True,88,3,7,2017
 4701,Netmagic Chennai,NTTCINS,Chennai,IN,India,Asia Pacific,13.060871,80.133915,True,11,2,0,2017
 4703,Omega Telecom Dnipro,Omega Telecom LLC,Dnipro,UA,Ukraine,Europe,,,False,5,1,0,2017
@@ -2341,7 +2341,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 4762,DC02 - The Tapestry,IX Liverpool Limited,Liverpool,GB,United Kingdom,Europe,53.410527,-2.971513,True,0,4,0,2017
 4765,"Cambodian SingMeng Telemedia Co., Ltd.",SingMeng Telemedia,Phnom Penh,KH,Cambodia,Asia Pacific,11.574949,104.893261,True,2,0,0,2017
 4770,Digital Realty CLT (113 N Myers St),Digital Realty,Charlotte,US,United States,North America,35.221885,-80.835538,True,14,1,2,2017
-4772,Digital Realty AMS15 - Amsterdam,Digital Realty,Hoofddorp,NL,"Netherlands, Kingdom of the",Europe,52.289965,4.678661,True,1,0,3,2017
+4772,Digital Realty AMS15 - Amsterdam,Digital Realty,Hoofddorp,NL,Netherlands,Europe,52.289965,4.678661,True,1,0,3,2017
 4773,Digital Realty EWR (2 Peekay),Digital Realty,Clifton,US,United States,North America,40.830886,-74.125188,True,11,3,1,2017
 4774,Digital Realty YYZ10 Toronto (371 Gough),Digital Realty,Markham,CA,Canada,North America,43.838346,-79.323485,True,3,0,0,2017
 4775,Digital Realty YYZ11 Toronto (1 Century),Digital Realty,Vaughan,CA,Canada,North America,43.777355,-79.543963,True,0,0,0,2017
@@ -2364,8 +2364,8 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 4844,NANO Datacentre,NANO,Thimphu,BT,Bhutan,Asia Pacific,27.470902,89.639997,True,0,0,0,2018
 4849,RedIT Queretaro,ATC HOLDING FIBRA MEXICO,Queretaro,MX,Mexico,North America,20.558668,-100.362761,True,0,0,0,2018
 4852,JasTel Data Center (Thailand),Jastel Network (Thailand),Nonthaburi,TH,Thailand,Asia Pacific,13.905154,100.521613,True,24,1,0,2018
-4856,NorthC Eindhoven 1,NorthC Datacenters,Eindhoven,NL,"Netherlands, Kingdom of the",Europe,51.407417,5.458918,True,22,1,4,2018
-4857,NorthC Rotterdam Waalhaven,NorthC Datacenters,Rotterdam,NL,"Netherlands, Kingdom of the",Europe,51.875343,4.449031,True,8,2,6,2018
+4856,NorthC Eindhoven 1,NorthC Datacenters,Eindhoven,NL,Netherlands,Europe,51.407417,5.458918,True,22,1,4,2018
+4857,NorthC Rotterdam Waalhaven,NorthC Datacenters,Rotterdam,NL,Netherlands,Europe,51.875343,4.449031,True,8,2,6,2018
 4865,Digital Realty Hong Kong HKG10,Digital Realty,Hong Kong,HK,Hong Kong,Asia Pacific,22.282065,114.273938,True,4,0,0,2018
 4867,UNITEL-AO-LAD-DC-LUANDASUL,Unitel SA,Luanda,AO,Angola,Africa,-8.914417,13.175889,True,2,0,0,2018
 4868,UNITEL-AO-LAD-DC-FILDA,Unitel SA,Luanda,AO,Angola,Africa,-8.852825,13.294281,True,1,0,0,2018
@@ -2502,7 +2502,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 5270,TierPoint St. Louis - Walnut,"TierPoint, LLC",St. Louis,US,United States,North America,38.625536,-90.195238,True,3,1,0,2018
 5273,LVT Novo Hamburgo (Brasil TecPar),Brasil TecPar,Novo Hamburgo,BR,Brazil,South America,-29.686585,-51.129226,True,2,1,0,2018
 5274,Grupo ZGH - La Florida,Grupo ZGH SpA,La Florida,CL,Chile,South America,-33.559008,-70.57492,True,14,1,0,2018
-5276,ENGIE Cofely (Maastricht-Airport),Groupe ENGIE SA,Maastricht,NL,"Netherlands, Kingdom of the",Europe,50.928065,5.781152,True,11,1,5,2018
+5276,ENGIE Cofely (Maastricht-Airport),Groupe ENGIE SA,Maastricht,NL,Netherlands,Europe,50.928065,5.781152,True,11,1,5,2018
 5277,Desktop Campinas,FasterNet,Campinas,BR,Brazil,South America,-22.904245,-47.057493,True,3,1,0,2018
 5279,Internet For Business Limited,Internet For Business Ltd,Aberdeen,GB,United Kingdom,Europe,57.115441,-2.078678,True,0,0,0,2018
 5280,ETIX Paris #1,Etix Everywhere,Paris,FR,France,Europe,48.869599,2.347689,True,6,0,1,2018
@@ -2515,7 +2515,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 5301,entel - CNT (torre entel),Entel Chile S.A.,Santiago,CL,Chile,South America,-33.444436,-70.655821,True,10,2,0,2018
 5302,NTT DATA Mitaka DataCenter EAST,NTT DATA CORPORATION,Tokyo,JP,Japan,Asia Pacific,,,False,1,1,0,2018
 5304,Tecto TFOR1/2 (ex Globenet CLS & Big Lobster),Tecto Data Centers,Fortaleza,BR,Brazil,South America,-3.734787,-38.458008,True,119,2,12,2018
-5322,Zayo Amsterdam,Zayo Group,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.356817,4.840278,True,1,0,3,2018
+5322,Zayo Amsterdam,Zayo Group,Amsterdam,NL,Netherlands,Europe,52.356817,4.840278,True,1,0,3,2018
 5326,Wave Data Centers San Francisco,Wave Division Holdings,San Francisco,US,United States,North America,37.723698,-122.398056,True,0,0,0,2018
 5327,RNP/POP-SC,PoP-SC/RNP,Florianópolis,BR,Brazil,South America,-27.600595,-48.519641,True,4,1,0,2018
 5332,KIEVLINE Kyiv,KIEVLINE LLC,Kyiv,UA,Ukraine,Europe,50.419671,30.552941,True,1,0,0,2018
@@ -2552,7 +2552,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 5419,GIGALINE Parbhani,Gigaline Teleservices Opc Private Limited,Parbhani,IN,India,Asia Pacific,19.269457,76.789069,True,0,0,0,2018
 5420,entel - Data Center Amunategui,Entel Chile S.A.,Santiago,CL,Chile,South America,-33.444275,-70.656075,True,1,0,0,2018
 5422,PIX G8 Aracaju,G8,Aracaju,BR,Brazil,South America,-10.916334,-37.049252,True,1,0,0,2018
-5426,maincubes AMS01,Maincubes B.V.,Schiphol Rijk,NL,"Netherlands, Kingdom of the",Europe,52.282192,4.772861,True,37,4,10,2018
+5426,maincubes AMS01,Maincubes B.V.,Schiphol Rijk,NL,Netherlands,Europe,52.282192,4.772861,True,37,4,10,2018
 5427,maincubes FRA01,maincubes one GmbH,Offenbach,DE,Germany,Europe,50.1093,8.74229,True,39,6,3,2018
 5434,Serverfarm CH1 Chicago,Serverfarm,Chicago,US,United States,North America,41.870905,-87.640153,True,5,2,0,2018
 5435,Serverfarm ATL1 Atlanta,Serverfarm,Suwanee,US,United States,North America,34.036063,-84.063817,True,2,1,2,2018
@@ -2594,7 +2594,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 5554,Netmagic Noida,NTTCINS,Noida,IN,India,Asia Pacific,28.624843,77.376152,True,23,2,0,2018
 5555,PureColo OTT01 (Ottawa DC1),PureColo Inc.,Ottawa,CA,Canada,North America,45.340247,-75.910181,True,19,1,1,2018
 5560,Novácia,NOVACIA TECNOLOGIA E TELECOMUNICACOES LTDA,Brasília,BR,Brazil,South America,-15.708744,-47.914304,True,0,0,0,2018
-5561,HostSlim,HostSlim BV,Woerden,NL,"Netherlands, Kingdom of the",Europe,52.082493,4.892725,True,0,0,0,2018
+5561,HostSlim,HostSlim BV,Woerden,NL,Netherlands,Europe,52.082493,4.892725,True,0,0,0,2018
 5572,RegioNet Schweinfurt GmbH,RegioNet Schweinfurt GmbH,Schweinfurt,DE,Germany,Europe,50.05121,10.21738,True,2,0,1,2018
 5574,Faculty of Computer Science and Engineering,"Faculty of Computer Science and Engineering, Ss. Cyril and Methodius University in Skopje",Skopje,MK,North Macedonia,Europe,42.004837,21.409796,True,2,1,0,2018
 5575,Ss. Cyril and Methodius University - Rectorate,"Faculty of Computer Science and Engineering, Ss. Cyril and Methodius University in Skopje",Skopje,MK,North Macedonia,Europe,41.992641,21.428031,True,1,1,0,2018
@@ -2624,7 +2624,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 5670,TDF Datacenter Rennes Cesson,TDF,Cesson-Sévigné,FR,France,Europe,48.124785,-1.627098,True,10,1,1,2018
 5673,NT Bangrak Tower,NATIONAL TELECOM PLC,Bangkok,TH,Thailand,Asia Pacific,13.725487,100.515704,True,34,4,0,2018
 5674,NT Nonthaburi Telecommunication Center,NATIONAL TELECOM PLC,Nonthaburi,TH,Thailand,Asia Pacific,13.86645,100.516202,True,9,1,0,2018
-5675,GCN Galisbay,Global Caribbean Network,Marigot,MF,Saint Martin (French part),North America,,,False,4,1,0,2018
+5675,GCN Galisbay,Global Caribbean Network,Marigot,MF,Saint Martin,North America,,,False,4,1,0,2018
 5676,GCN Baillif,Global Caribbean Network,Baillif,GP,Guadeloupe,North America,16.01261,-61.744403,True,4,0,0,2018
 5678,Chief HD Building Taipei,Chief Telecom Inc.,Taipei,TW,Taiwan,Asia Pacific,25.074213,121.576784,True,85,4,1,2018
 5681,Vantage Data Centers (QC2),Vantage Data Centers,Quebec,CA,Canada,North America,46.796123,-71.30702,True,7,1,0,2018
@@ -2676,12 +2676,12 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 5836,Bell Toronto,Bell Canada (formally Group Telecom),Toronto,CA,Canada,North America,43.644672,-79.384128,True,6,0,0,2018
 5837,GD Telecomunicações,GD Telecomunicações LTDA - ME,Dourados,BR,Brazil,South America,-22.224723,-54.806084,True,14,0,0,2018
 5839,QX.Net Lexington,QX.Net,Lexington,US,United States,North America,38.047912,-84.499563,True,0,0,0,2018
-5842,Tuxis,Tuxis B.V.,Ede,NL,"Netherlands, Kingdom of the",Europe,52.035024,5.62649,True,1,0,0,2018
+5842,Tuxis,Tuxis B.V.,Ede,NL,Netherlands,Europe,52.035024,5.62649,True,1,0,0,2018
 5847,Datacenter Zona 15,"INTERNET TELECOMUNICATION COMPANY DE GUATEMALA, S.A.",Guatemala City,GT,Guatemala,North America,14.606753,-90.516257,True,0,0,0,2018
 5850,Otemachi Place West Tower (BBTower Shin-Otemachi),"BroadBand Tower, Inc.",Tokyo,JP,Japan,Asia Pacific,35.686676,139.766439,True,28,5,3,2018
 5861,Congo Telecom Carrier Facility PNR1,Congo Telecom,Pointe-Noire,CG,Republic of the Congo,Africa,-4.774753,11.860171,True,2,0,0,2018
 5865,NTT Jakarta 2 Data Center (JKT2),NTT DATA's Global Data Centers division,Jakarta,ID,Indonesia,Asia Pacific,-6.237998,106.823452,True,251,13,4,2018
-5872,SkyLink Data Center BV,SkyLink Data Center BV,Eygelshoven,NL,"Netherlands, Kingdom of the",Europe,50.895608,6.069836,True,36,1,0,2018
+5872,SkyLink Data Center BV,SkyLink Data Center BV,Eygelshoven,NL,Netherlands,Europe,50.895608,6.069836,True,36,1,0,2018
 5873,Qnax Data Center do Brasil,QNAX LTDA,São Paulo,BR,Brazil,South America,-23.560762,-46.657847,True,1,0,0,2018
 5875,TELEPOINT Sofia East,Telepoint EOOD,Sofia,BG,Bulgaria,Europe,42.673082,23.383323,True,50,4,7,2018
 5879,CITIC Telecom CPC Datacenter Tallinn,CITIC Telecom International CPC Limited,Tallinn,EE,Estonia,Europe,59.437102,24.709027,True,8,2,0,2018
@@ -2727,9 +2727,9 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 6018,ModernOne Data Solutions Sdn. Bhd.,ModernOne Data Solutions Sdn. Bhd.,Kajang,MY,Malaysia,Asia Pacific,2.977314,101.796223,True,0,0,0,2018
 6020,aspectra Zürich,Aspectra AG,Zurich,CH,Switzerland,Europe,47.37035,8.528947,True,0,0,0,2018
 6022,Coloblox Data Centers ATL3,Coloblox Data Centers Inc,Atlanta,US,United States,North America,33.887451,-84.467834,True,3,0,0,2018
-6024,Eurofiber Datacenter NL Zuid-West 1,Eurofiber,Waalwijk,NL,"Netherlands, Kingdom of the",Europe,51.695715,5.037861,True,12,1,6,2018
-6025,Eurofiber Datacenter Utrecht 1,Eurofiber,Groenekan,NL,"Netherlands, Kingdom of the",Europe,52.122761,5.143087,True,23,2,8,2018
-6026,Eurofiber Datacenter Arnhem 1,Eurofiber,Arnhem,NL,"Netherlands, Kingdom of the",Europe,51.988021,5.932863,True,21,2,5,2018
+6024,Eurofiber Datacenter NL Zuid-West 1,Eurofiber,Waalwijk,NL,Netherlands,Europe,51.695715,5.037861,True,12,1,6,2018
+6025,Eurofiber Datacenter Utrecht 1,Eurofiber,Groenekan,NL,Netherlands,Europe,52.122761,5.143087,True,23,2,8,2018
+6026,Eurofiber Datacenter Arnhem 1,Eurofiber,Arnhem,NL,Netherlands,Europe,51.988021,5.932863,True,21,2,5,2018
 6031,EdgeConneX Warsaw (EDCWAW01),EdgeConneX Inc.,Warsaw,PL,Poland,Europe,52.226759,20.999259,True,17,2,1,2018
 6044,Conapto Stockholm Syd (Sätra),Conapto AB,Skärholmen,SE,Sweden,Europe,59.283454,17.925825,True,0,4,0,2018
 6045,Conapto Stockholm Nord (Sollentuna),Conapto AB,Sollentuna,SE,Sweden,Europe,59.448549,17.956782,True,1,4,0,2018
@@ -2885,8 +2885,8 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 6585,Fraga Comunicação,FRAGA COMUNICACAO E MANUTENCAO DE EQUIPAMENTOS,Rio de Janeiro,BR,Brazil,South America,-22.932525,-43.690446,True,0,0,0,2019
 6587,Digital Realty CHI (505 N Railroad),Digital Realty,Northlake,US,United States,North America,41.920267,-87.912334,True,0,0,0,2019
 6588,Cyquator - Vashi Datacenter,Cyquator Technologies,Navi Mumbai,IN,India,Asia Pacific,19.063252,72.998855,True,3,0,0,2019
-6592,Greenhouse Datacenters DC1,Greenhouse Datacenters B.V.,Naaldwijk,NL,"Netherlands, Kingdom of the",Europe,52.001194,4.210829,True,24,4,6,2019
-6593,Greenhouse Datacenters DC2,Greenhouse Datacenters B.V.,Naaldwijk,NL,"Netherlands, Kingdom of the",Europe,52.001552,4.209184,True,28,4,6,2019
+6592,Greenhouse Datacenters DC1,Greenhouse Datacenters B.V.,Naaldwijk,NL,Netherlands,Europe,52.001194,4.210829,True,24,4,6,2019
+6593,Greenhouse Datacenters DC2,Greenhouse Datacenters B.V.,Naaldwijk,NL,Netherlands,Europe,52.001552,4.209184,True,28,4,6,2019
 6598,Wnet Telecom USA,WNET Global Network,New York,US,United States,North America,40.59761,-73.995101,True,0,0,0,2019
 6604,BR.Digital Recife (RCE1),BR.Digital,Recife,BR,Brazil,South America,-8.063685,-34.891558,True,17,1,1,2019
 6626,Datec Port Moresby,Datec PNG Ltd,Port Moresby,PG,Papua New Guinea,Asia Pacific,,,False,0,0,0,2019
@@ -2945,7 +2945,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 6791,NEXTDC P2,NEXTDC,Perth,AU,Australia,Australia,-31.95009,115.86819,True,52,3,3,2019
 6792,NEXTDC S2,NEXTDC,Macquarie Park,AU,Australia,Australia,-33.785125,151.125301,True,25,3,5,2019
 6794,Datacenter Mainfranken,DC:MAIN GmbH,Würzburg,DE,Germany,Europe,49.799726,9.943007,True,2,0,0,2019
-6805,High5! Amsterdam,High5! B.V.,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.336277,4.886678,True,0,0,0,2019
+6805,High5! Amsterdam,High5! B.V.,Amsterdam,NL,Netherlands,Europe,52.336277,4.886678,True,0,0,0,2019
 6812,DATAGREX,DATAGREX SAS,Saint-Saturnin,FR,France,Europe,48.054043,0.187639,True,2,0,0,2019
 6815,RACK DIGITAL,BUSAJM MARIANA (RACK DIGITAL),Chos Malal,AR,Argentina,South America,-37.376679,-70.271631,True,1,0,0,2019
 6837,Teraco Johannesburg Bredell Campus,Teraco Data Environments Pty Ltd,Johannesburg,ZA,South Africa,Africa,-26.074142,28.278459,True,22,1,1,2019
@@ -3026,8 +3026,8 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 7141,EMP Secure DC1,EMP Secure AS,Nedre Vats,NO,Norway,Europe,59.476215,5.740356,True,1,0,0,2019
 7142,WēConnect Westerville,City of Westerville,Westerville,US,United States,North America,40.123627,-82.943999,True,2,1,0,2019
 7158,EdgeUno Datacenter San Juan Puerto Rico (SJU1),"EdgeUno, Inc.",San Juan,PR,Puerto Rico,North America,18.43004,-66.05873,True,3,1,1,2019
-7160,Penta Infra Leeuwarden LEE01,Penta C.V.,Leeuwarden,NL,"Netherlands, Kingdom of the",Europe,53.204849,5.765145,True,12,3,3,2019
-7161,Penta Infra Leeuwarden LEE02,Penta C.V.,Leeuwarden,NL,"Netherlands, Kingdom of the",Europe,53.192575,5.760613,True,9,2,2,2019
+7160,Penta Infra Leeuwarden LEE01,Penta C.V.,Leeuwarden,NL,Netherlands,Europe,53.204849,5.765145,True,12,3,3,2019
+7161,Penta Infra Leeuwarden LEE02,Penta C.V.,Leeuwarden,NL,Netherlands,Europe,53.192575,5.760613,True,9,2,2,2019
 7166,Data Zone (Thailand) MOD1,Data Zone Company Limited,Chon Buri,TH,Thailand,Asia Pacific,,,False,7,0,0,2019
 7169,AlohaNAP Datacenter,AlohaNAP,Kapolei,US,United States,North America,21.334443,-158.08691,True,2,0,0,2019
 7173,TSR Solutions Data Center,"TSR Solutions, Inc.",Milwaukee,US,United States,North America,43.03904,-87.907046,True,5,0,2,2019
@@ -3086,7 +3086,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 7406,Agilis Networks,Agilis Networks,Sudbury,CA,Canada,North America,46.481714,-81.006428,True,0,0,0,2019
 7414,Digital Realty Madrid MAD3,Digital Realty,Madrid,ES,Spain,Europe,40.433899,-3.62408,True,49,1,7,2019
 7425,NTT London 1 Data Center (LON1),NTT DATA's Global Data Centers division,Dagenham,GB,United Kingdom,Europe,,,False,3,0,0,2019
-7426,NTT Amsterdam 1 Data Center (AMS 1),NTT DATA's Global Data Centers division,Rozenburg,NL,"Netherlands, Kingdom of the",Europe,52.283746,4.744425,True,4,0,3,2019
+7426,NTT Amsterdam 1 Data Center (AMS 1),NTT DATA's Global Data Centers division,Rozenburg,NL,Netherlands,Europe,52.283746,4.744425,True,4,0,3,2019
 7427,NTT Frankfurt 4 Data Center (FRA4),NTT DATA's Global Data Centers division,Hattersheim am Main,DE,Germany,Europe,50.063868,8.48535,True,3,1,2,2019
 7428,Comnet Tashkent,IPLUS LLC,Tashkent,UZ,Uzbekistan,Asia Pacific,41.29756,69.272965,True,1,1,0,2019
 7432,Internet Group AG Datacenter 1,Internet Group AG,Widnau,CH,Switzerland,Europe,47.416532,9.638591,True,1,0,0,2019
@@ -3102,7 +3102,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 7486,epnox Stadtlohn,epcan GmbH,Stadtlohn,DE,Germany,Europe,51.98577,6.89973,True,0,0,0,2019
 7498,Root Data Center MTL-R2,Root Data Center,Baie-D'Urfe,CA,Canada,North America,45.424138,-73.913932,True,2,0,0,2019
 7500,Sungard AS London Technology Centre,Sungard Availability Services,Hounslow,GB,United Kingdom,Europe,51.467366,-0.399428,True,4,0,1,2019
-7502,InterDC Hengelo,InterRacks,Hengelo,NL,"Netherlands, Kingdom of the",Europe,52.267645,6.791128,True,5,2,1,2019
+7502,InterDC Hengelo,InterRacks,Hengelo,NL,Netherlands,Europe,52.267645,6.791128,True,5,2,1,2019
 7515,Eltodo Sarka,ELTODO a.s.,Prague,CZ,Czechia,Europe,50.100862,14.341096,True,0,0,0,2019
 7522,Global Zone Askar,Global Zone,Askar,BH,Bahrain,Middle East,,,False,4,1,0,2019
 7525,NYI CH1 (800 Jorie Blvd),New York Internet,Oak Brook,US,United States,North America,41.845343,-87.941522,True,6,3,1,2019
@@ -3194,7 +3194,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 7737,"DartPoints Columbus, IN - CLU1","DartPoints, LLC",Columbus,US,United States,North America,39.182544,-85.897349,True,7,0,0,2019
 7740,Citynet Charleston,Citynet,Charleston,US,United States,North America,38.353138,-81.640921,True,2,1,0,2019
 7741,Citynet Bridgeport,Citynet,Bridgeport,US,United States,North America,39.276713,-80.270157,True,1,0,0,2019
-7746,CyrusOne Amsterdam I,CyrusOne Inc.,Halfweg,NL,"Netherlands, Kingdom of the",Europe,52.383057,4.703489,True,2,0,3,2019
+7746,CyrusOne Amsterdam I,CyrusOne Inc.,Halfweg,NL,Netherlands,Europe,52.383057,4.703489,True,2,0,3,2019
 7747,CyrusOne Frankfurt 2,CyrusOne Inc.,Frankfurt,DE,Germany,Europe,50.128105,8.583001,True,1,0,1,2019
 7748,CyrusOne Dublin 1,CyrusOne Inc.,Dublin,IE,Ireland,Europe,53.328573,-6.439542,True,1,0,0,2019
 7755,WNB A/S - TDR,WNB A/S,Tønder,DK,Denmark,Europe,54.951281,8.869761,True,1,0,0,2019
@@ -3332,7 +3332,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 8278,Data Center Light,ungleich glarus ag,Linthal,CH,Switzerland,Europe,46.925531,8.999264,True,0,0,0,2020
 8281,Agile Silver Spring,Agile Data Sites,Silver Spring,US,United States,North America,39.058289,-76.964548,True,0,0,0,2020
 8283,Agile Aurora,Agile Data Sites,Aurora,US,United States,North America,41.772203,-88.217055,True,0,0,0,2020
-8284,KoloDC NL3,KoloDC,Apeldoorn,NL,"Netherlands, Kingdom of the",Europe,52.24703,6.001603,True,13,1,2,2020
+8284,KoloDC NL3,KoloDC,Apeldoorn,NL,Netherlands,Europe,52.24703,6.001603,True,13,1,2,2020
 8285,Cogent Madrid,"Cogent Communications, Inc.",Madrid,ES,Spain,Europe,40.565558,-3.605486,True,11,1,0,2020
 8291,Akquinet HAM01,akquinet outsourcing gGmbH,Hamburg,DE,Germany,Europe,53.611944,10.02545,True,1,0,0,2020
 8292,Akquinet HAM02,akquinet outsourcing gGmbH,Hamburg,DE,Germany,Europe,53.61445,10.027982,True,2,0,2,2020
@@ -3355,7 +3355,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 8338,"ark data centers - Cedar Rapids ,IA",ark data centers,Marion,US,United States,North America,42.052632,-91.554004,True,4,0,2,2020
 8340,PhoenixNAP ASHBURN,PhoenixNAP,Ashburn,US,United States,North America,39.015966,-77.48158,True,2,0,0,2020
 8341,PhoenixNAP ATLANTA,PhoenixNAP,Marietta,US,United States,North America,33.927915,-84.481824,True,1,0,0,2020
-8342,PhoenixNAP AMSTERDAM,PhoenixNAP,Haarlem,NL,"Netherlands, Kingdom of the",Europe,52.392472,4.663749,True,1,0,0,2020
+8342,PhoenixNAP AMSTERDAM,PhoenixNAP,Haarlem,NL,Netherlands,Europe,52.392472,4.663749,True,1,0,0,2020
 8344,PhoenixNAP BELGRADE,PhoenixNAP,Belgrade,RS,Serbia,Europe,44.820506,20.409915,True,0,0,0,2020
 8345,PhoenixNAP SINGAPORE,PhoenixNAP,Singapore,SG,Singapore,Asia Pacific,1.296184,103.790927,True,0,0,0,2020
 8350,Omid Solutions Barueri,OMID SOLUTIONS TECNOLOGIA LTDA,Barueri,BR,Brazil,South America,-23.493228,-46.83566,True,1,0,0,2020
@@ -3374,7 +3374,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 8395,РТКомм-Юг (RTKomm-Yug),RTKomm-Yug,Rostov-on-Don,RU,Russia,Europe,47.295856,39.725644,True,12,1,1,2020
 8401,FREE WAY,Free Way Tecnologia,Campo Grande,BR,Brazil,South America,-20.447784,-54.598336,True,1,1,0,2020
 8406,dc2scale PAR2 (Vélizy-Villacoublay),dc2scale SAS,Vélizy-Villacoublay,FR,France,Europe,48.783672,2.208056,True,21,0,2,2020
-8408,3W-DC01,Serverhosh Internet Service,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.303794,4.939254,True,1,0,0,2020
+8408,3W-DC01,Serverhosh Internet Service,Amsterdam,NL,Netherlands,Europe,52.303794,4.939254,True,1,0,0,2020
 8411,T5@Chicago,T5 Data Centers,Elk Grove Village,US,United States,North America,42.023691,-87.973753,True,0,0,1,2020
 8415,Equinix HK5 - Hong Kong,"Equinix, Inc.",Tseung Kwan O,HK,Hong Kong,Asia Pacific,22.293004,114.274638,True,11,3,0,2020
 8416,Equinix SG4 - Singapore,"Equinix, Inc.",Singapore,SG,Singapore,Asia Pacific,1.339068,103.893284,True,11,3,2,2020
@@ -3461,7 +3461,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 8648,MEVSPACE DC-1,Mevspace sp. z o.o.,Wyszków,PL,Poland,Europe,52.612937,21.427774,True,15,0,0,2020
 8652,AT TOKYO (DC12 NTT DATA Dojima(building #4)),AT TOKYO Corporation,Osaka,JP,Japan,Asia Pacific,,,False,7,2,1,2020
 8653,STACK EMEA - OSL03,Vaultica Data Centers - NORDICS,Fetsund,NO,Norway,Europe,59.920128,11.217922,True,3,0,0,2020
-8655,Eurofiber Datacenter Amsterdam 1,Eurofiber,Hoofddorp,NL,"Netherlands, Kingdom of the",Europe,52.290393,4.686739,True,11,1,4,2020
+8655,Eurofiber Datacenter Amsterdam 1,Eurofiber,Hoofddorp,NL,Netherlands,Europe,52.290393,4.686739,True,11,1,4,2020
 8656,Vaultica Data Centers | COP01,Vaultica Data Centers - NORDICS,Copenhagen,DK,Denmark,Europe,55.668076,12.621626,True,1,0,1,2020
 8657,Fujitsu Noble Park,Fujitsu Australia Limited,Noble Park North,AU,Australia,Australia,-37.948203,145.184961,True,4,1,0,2020
 8660,Asnet Datacenter Sumeru Bogor,PT. Usaha Adisanggoro,Bogor,ID,Indonesia,Asia Pacific,-6.591422,106.786656,True,11,0,0,2020
@@ -3515,7 +3515,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 8895,VDC BlackSun 2 Regina,VDC Virtual Data Corp.,Regina,CA,Canada,North America,50.415184,-104.590244,True,3,0,0,2020
 8898,Tecto TBAQ1/2 (ex Globenet CLS),Tecto Data Centers,Barranquilla,CO,Colombia,South America,11.022992,-74.927631,True,31,1,1,2020
 8908,CapitaLand 9 Tai Seng,CapitaLand Digital Holdings Pte Ltd.,Singapore,SG,Singapore,Asia Pacific,1.338772,103.893828,True,0,0,0,2020
-8913,Global-e Datacenter NLRI2,Global-e Datacenter BV,Rijen,NL,"Netherlands, Kingdom of the",Europe,51.576174,4.936938,True,11,0,3,2020
+8913,Global-e Datacenter NLRI2,Global-e Datacenter BV,Rijen,NL,Netherlands,Europe,51.576174,4.936938,True,11,0,3,2020
 8919,MTIT Building 01,Ministry of Telecom and Information Technology,Ramallah,PS,Palestine,Middle East,31.9176,35.214124,True,16,1,0,2020
 8924,Equinix TY11 - Tokyo,"Equinix, Inc.",Tokyo,JP,Japan,Asia Pacific,35.639737,139.792362,True,8,2,0,2020
 8929,Digital Realty CH2 - Chicago,Digital Realty,Elk Grove,US,United States,North America,41.99418,-87.957678,True,0,0,1,2020
@@ -3621,7 +3621,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 9308,Gothnet DC Backa,Göteborg Energi,Gothenburg,SE,Sweden,Europe,57.745114,11.991916,True,3,1,2,2020
 9309,Aunalytics South Bend Datacenter (AUSB),Aunalytics,South Bend,US,United States,North America,41.661423,-86.257342,True,3,0,0,2020
 9310,Prescient Data Centres Northern Ireland,Prescient Data Centres Northern Ireland,Coleraine,GB,United Kingdom,Europe,55.146682,-6.676148,True,1,0,0,2020
-9312,Datacenter The Factory Roermond,FACTORY B.V.,Roermond,NL,"Netherlands, Kingdom of the",Europe,51.193267,6.01987,True,0,0,0,2020
+9312,Datacenter The Factory Roermond,FACTORY B.V.,Roermond,NL,Netherlands,Europe,51.193267,6.01987,True,0,0,0,2020
 9330,TEKNET Datacenter ANTALYA,Teknet Veri Merkezi Hizmetleri A.Ş,Antalya,TR,Turkey,Middle East,36.889686,30.744205,True,8,3,1,2020
 9338,"Africa Data Centres, Johannesburg JHB2, South Africa",Africa Data Centres,Samrand,ZA,South Africa,Africa,-25.930536,28.138418,True,16,1,0,2020
 9339,Equinix MC1 - Muscat,"Equinix, Inc.",Muscat,OM,Oman,Middle East,,,False,26,2,1,2020
@@ -3744,7 +3744,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 9757,Keppel Data Centres | Huizhou Data Centre,Keppel Data Centres Holding Pte Ltd,Huizhou,CN,China,Asia Pacific,23.114234,114.424548,True,1,0,0,2021
 9758,Keppel Data Centres | Basis Bay Data Centre,Keppel Data Centres Holding Pte Ltd,Cyberjaya,MY,Malaysia,Asia Pacific,2.905236,101.652832,True,0,0,0,2021
 9760,ksiezyc.pl,Aves Sp. z o.o.,Zduńska Wola,PL,Poland,Europe,51.600324,18.942617,True,0,0,0,2021
-9771,GLOBE DataCenter Den Helder,GLOBE DataCenter BV,Den Helder,NL,"Netherlands, Kingdom of the",Europe,52.943255,4.772343,True,0,0,1,2021
+9771,GLOBE DataCenter Den Helder,GLOBE DataCenter BV,Den Helder,NL,Netherlands,Europe,52.943255,4.772343,True,0,0,1,2021
 9773,AISO Data Center,"Affordable Internet Services Online, Inc.",Romoland,US,United States,North America,33.74821,-117.152165,True,1,0,0,2021
 9774,GGEW-POP-SHS Bensheim,GGEW net GmbH,Bensheim,DE,Germany,Europe,49.671976,8.602558,True,0,0,0,2021
 9775,GGEW-POP-SHM Bensheim,GGEW net GmbH,Bensheim,DE,Germany,Europe,49.688727,8.605489,True,0,0,0,2021
@@ -3774,7 +3774,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 9865,Berzarina Data Center,Selectel Ltd.,Moscow,RU,Russia,Europe,55.790652,37.466504,True,8,0,1,2021
 9868,Netmagic Chandivali - MUM DC06,NTTCINS,Mumbai,IN,India,Asia Pacific,19.114685,72.890391,True,6,1,0,2021
 9869,Netmagic Chandivali - MUM DC07,NTTCINS,Mumbai,IN,India,Asia Pacific,19.114685,72.890391,True,7,1,0,2021
-9878,Cogent Amsterdam,"Cogent Communications, Inc.",Halfweg,NL,"Netherlands, Kingdom of the",Europe,52.384502,4.7167,True,15,1,1,2021
+9878,Cogent Amsterdam,"Cogent Communications, Inc.",Halfweg,NL,Netherlands,Europe,52.384502,4.7167,True,15,1,1,2021
 9879,GDMS LAO DC,Global Digital Management Solutions Co Ltd,Vientiane,LA,Laos,Asia Pacific,18.076639,102.674194,True,0,0,0,2021
 9882,Cloud9 Dinamo Arena,Cloud9 LTD,Tbilisi,GE,Georgia,Asia Pacific,41.723259,44.787114,True,7,1,1,2021
 9887,Golden Myanmar Business Exchange,Golden TMH Telecom Co. Ltd,Yangon,MM,Myanmar,Asia Pacific,16.905335,96.245995,True,0,0,0,2021
@@ -3873,7 +3873,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 10557,EdgeUno Datacenter Queretaro Mexico (QRO1),"EdgeUno, Inc.",Queretaro,MX,Mexico,North America,,,False,7,0,1,2021
 10564,Lincoln Data Centers,"Binary Net, LLC",Lincoln,US,United States,North America,40.812034,-96.702272,True,8,0,2,2021
 10565,Binary Net Vault,"Binary Net, LLC",Lincoln,US,United States,North America,40.812702,-96.70235,True,4,0,2,2021
-10579,InterDC Enschede Marssteden,InterRacks,Enschede,NL,"Netherlands, Kingdom of the",Europe,52.216301,6.820988,True,13,2,1,2021
+10579,InterDC Enschede Marssteden,InterRacks,Enschede,NL,Netherlands,Europe,52.216301,6.820988,True,13,2,1,2021
 10585,Camtel Bepanda,CAMTEL,Douala,CM,Cameroon,Africa,4.059685,9.726006,True,5,1,0,2021
 10586,CAMPOST Data Center Yaoundé,Cameroon Postal Services,Yaounde,CM,Cameroon,Africa,3.86758,11.512948,True,3,1,0,2021
 10587,DNA Oulu Torikatu,DNA Oyj,Oulu,FI,Finland,Europe,65.012644,25.468253,True,11,2,4,2021
@@ -3905,8 +3905,8 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 10725,Equinix SG5 - Singapore,"Equinix, Inc.",Singapore,SG,Singapore,Asia Pacific,1.31683,103.702268,True,20,4,1,2021
 10728,Rackbank DC Central India,RackBank Datacenters Private Ltd,Indore,IN,India,Asia Pacific,22.685824,75.872266,True,1,0,0,2021
 10739,Advanced MedioMatrix,Advanced MedioMatrix,Peltre,FR,France,Europe,49.085508,6.243873,True,3,0,0,2021
-10740,NorthC Rotterdam Zestienhoven 1,NorthC Datacenters,Rotterdam,NL,"Netherlands, Kingdom of the",Europe,51.953104,4.448025,True,11,1,9,2021
-10741,NorthC Nieuwegein,NorthC Datacenters,Nieuwegein,NL,"Netherlands, Kingdom of the",Europe,52.018332,5.104366,True,9,0,6,2021
+10740,NorthC Rotterdam Zestienhoven 1,NorthC Datacenters,Rotterdam,NL,Netherlands,Europe,51.953104,4.448025,True,11,1,9,2021
+10741,NorthC Nieuwegein,NorthC Datacenters,Nieuwegein,NL,Netherlands,Europe,52.018332,5.104366,True,9,0,6,2021
 10766,ColoHouse New York,ColoHouse Premier Datacenter,Orangeburg,US,United States,North America,41.034512,-73.97584,True,2,0,0,2021
 10774,Alpes Networks DataCenter,Alpes Networks SAS,Chavanod,FR,France,Europe,45.891181,6.079682,True,1,0,0,2021
 10782,DTP GSD Alpha,DTP,Jakarta Selatan,ID,Indonesia,Asia Pacific,-6.238456,106.824227,True,26,1,0,2021
@@ -3915,7 +3915,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 10792,DataCenter Siptelchile,SERVICIOS INGENIERIA Y PRODUCTOS EN TELECOMUNICACIONES SpA (SIPTEL CHILE),Las Condes,CL,Chile,South America,-33.407347,-70.570041,True,0,0,0,2021
 10798,ZT-DC-01,ZoneTech Networks Inc.,Sherbrooke,CA,Canada,North America,45.369574,-71.857441,True,0,0,0,2021
 10805,Secure Shore Data Center,Bahamas Logistic Center Ltd.,Nassau,BS,Bahamas,North America,25.049935,-77.40446,True,2,0,0,2021
-10813,Cellnex Datacenter Den Haag,Cellnex Netherlands B.V.,The Hague,NL,"Netherlands, Kingdom of the",Europe,52.080714,4.335857,True,3,0,4,2021
+10813,Cellnex Datacenter Den Haag,Cellnex Netherlands B.V.,The Hague,NL,Netherlands,Europe,52.080714,4.335857,True,3,0,4,2021
 10816,Vocus Mitcham MEL04,Vocus Group,Mitcham,AU,Australia,Australia,,,False,2,0,1,2021
 10823,Equinix ML5 - Milan,"Equinix, Inc.",5 Settimo Milanese,IT,Italy,Europe,45.475395,9.038363,True,25,1,5,2021
 10827,Vetta CH01,Vetta Trading Ltd,Christchurch,NZ,New Zealand,Asia Pacific,-43.525206,172.641212,True,3,0,0,2021
@@ -4127,7 +4127,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 11547,efectRO DC2,efectRO SRL,Cluj Napoca,RO,Romania,Europe,,,False,1,0,0,2021
 11551,The Portal Data Centre (Flexiscale DC 1),Flexiscale Technologies Limited,Nottingham,GB,United Kingdom,Europe,52.943818,-1.15762,True,0,0,0,2021
 11556,Dalkom CLS,Dalkom Somalia,Mogadishu,SO,Somalia,Africa,,,False,0,0,0,2021
-11566,Datacenter Breda,Datacenter Breda BV,Breda,NL,"Netherlands, Kingdom of the",Europe,51.593391,4.803511,True,0,0,0,2021
+11566,Datacenter Breda,Datacenter Breda BV,Breda,NL,Netherlands,Europe,51.593391,4.803511,True,0,0,0,2021
 11568,Civicos Networking DCARRECIFE,"Civicos Networking, S.L.U.",Arrecife,ES,Spain,Europe,28.963987,-13.550746,True,1,0,0,2021
 11571,Rechenzentrum Luttum,Marco Bungalski GmbH,Kirchlinteln,DE,Germany,Europe,52.909553,9.306143,True,2,0,0,2021
 11595,NTT Jakarta 3 Data Center (JKT3),NTT DATA's Global Data Centers division,Jakarta,ID,Indonesia,Asia Pacific,,,False,13,2,0,2022
@@ -4298,8 +4298,8 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 11932,T5@Colorado Springs,T5 Data Centers,Colorado Springs,US,United States,North America,38.785862,-104.788567,True,0,0,0,2022
 11942,Dtech Online Dhaka,Dtech Online Limited,Dhaka,BD,Bangladesh,Asia Pacific,23.76227,90.430422,True,0,0,0,2022
 11952,DC Host Sheridan,DC HOST INC,Sheridan,US,United States,North America,44.784169,-106.940957,True,0,0,0,2022
-11953,EXA Edge DC Rotterdam,EXA Infrastructure,Rotterdam,NL,"Netherlands, Kingdom of the",Europe,51.930252,4.414322,True,1,0,1,2022
-11954,EXA Edge DC Utrecht,EXA Infrastructure,Soesterberg,NL,"Netherlands, Kingdom of the",Europe,52.123373,5.277846,True,0,0,1,2022
+11953,EXA Edge DC Rotterdam,EXA Infrastructure,Rotterdam,NL,Netherlands,Europe,51.930252,4.414322,True,1,0,1,2022
+11954,EXA Edge DC Utrecht,EXA Infrastructure,Soesterberg,NL,Netherlands,Europe,52.123373,5.277846,True,0,0,1,2022
 11955,EXA Edge DC Basauri,EXA Infrastructure,Basauri,ES,Spain,Europe,43.229184,-2.881757,True,0,0,1,2022
 11956,EXA Edge DC Hereña,EXA Infrastructure,Hereña,ES,Spain,Europe,,,False,0,0,1,2022
 11968,EXA Edge DC Valencia,EXA Infrastructure,Valencia,ES,Spain,Europe,39.473433,-0.536672,True,0,0,1,2022
@@ -4447,7 +4447,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 12267,Scala Data Centers SGRUTB04,Scala Data Centers,Barueri,BR,Brazil,South America,-23.498104,-46.81614,True,0,0,0,2022
 12272,VITRO Clark,Vitro Inc.,Mabalacat,PH,Philippines,Asia Pacific,15.177996,120.520481,True,4,0,0,2022
 12284,ETIX Bangkok #1,Etix Everywhere,Bangkok,TH,Thailand,Asia Pacific,13.609313,100.778057,True,11,3,0,2022
-12288,ViaData Toren,ViaData ICT Infrastructuur BV,Tjerkgaast,NL,"Netherlands, Kingdom of the",Europe,52.909137,5.698611,True,1,0,0,2022
+12288,ViaData Toren,ViaData ICT Infrastructuur BV,Tjerkgaast,NL,Netherlands,Europe,52.909137,5.698611,True,1,0,0,2022
 12289,RPBG Connectivity,PARBONET N.V.,Paramaribo,SR,Suriname,South America,5.828828,-55.156274,True,0,0,0,2022
 12295,BASIS DC Kolkata,BASIS Technologies,Kolkata,IN,India,Asia Pacific,22.569577,88.436278,True,4,1,0,2022
 12297,TNG DataCentre Kiel - Wik,TNG Stadtnetz GmbH,Kiel,DE,Germany,Europe,54.363564,10.133804,True,1,0,0,2022
@@ -4524,7 +4524,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 12508,Penta Infra Dusseldorf DUS01,Penta C.V.,Meerbusch,DE,Germany,Europe,51.245111,6.694634,True,5,0,0,2022
 12509,Penta Infra Berlin BER02,Penta C.V.,Berlin,DE,Germany,Europe,52.513685,13.61756,True,4,0,0,2022
 12510,Penta Infra Copenhagen CPH01,Penta C.V.,"Glostrup, Copenhagen",DK,Denmark,Europe,55.68209,12.395427,True,3,0,0,2022
-12511,Penta Infra Geleen GLN01,Penta C.V.,Geleen,NL,"Netherlands, Kingdom of the",Europe,50.979857,5.828044,True,3,0,1,2022
+12511,Penta Infra Geleen GLN01,Penta C.V.,Geleen,NL,Netherlands,Europe,50.979857,5.828044,True,3,0,1,2022
 12512,HRCOM,HRcom Inc.,Guaynabo,PR,Puerto Rico,North America,18.416424,-66.105537,True,7,0,0,2022
 12513,Equinix AT4 - Atlanta,"Equinix, Inc.",Atlanta,US,United States,North America,33.895445,-84.453611,True,5,1,2,2022
 12514,Penta Infra Leipzig LEJ01,Penta C.V.,Leipzig,DE,Germany,Europe,51.33967,12.301757,True,3,0,0,2022
@@ -4698,8 +4698,8 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 13047,Ufinet Ciudad Digital Data Center,Ufinet Ecuador,Guayaquil,EC,Ecuador,South America,-2.07607,-79.922609,True,11,1,0,2022
 13051,PIX-Tri Telecom,Tri Telecom,Porto Alegre,BR,Brazil,South America,-29.985864,-51.120506,True,0,1,0,2022
 13052,PIX Telium Porto Alegre,Telium Telecomunicações Ltda,Porto Alegre,BR,Brazil,South America,-30.029201,-51.207881,True,10,1,0,2022
-13055,Eurofiber Datacenter Groningen 1,Eurofiber,Groningen,NL,"Netherlands, Kingdom of the",Europe,53.244613,6.527313,True,6,1,3,2022
-13065,Holland Datacenters,Holland Datacenters B.V.,Kloetinge,NL,"Netherlands, Kingdom of the",Europe,51.502547,3.909723,True,1,0,0,2022
+13055,Eurofiber Datacenter Groningen 1,Eurofiber,Groningen,NL,Netherlands,Europe,53.244613,6.527313,True,6,1,3,2022
+13065,Holland Datacenters,Holland Datacenters B.V.,Kloetinge,NL,Netherlands,Europe,51.502547,3.909723,True,1,0,0,2022
 13072,DCI Indonesia (JK5),DCI Indonesia,"Greater Jakarta, Bekasi, Cibitung",ID,Indonesia,Asia Pacific,-6.299731,107.089244,True,24,2,0,2022
 13073,nLighten Nottingham EMA1,nLighten HQ BV,Nottingham,GB,United Kingdom,Europe,53.006759,-1.213003,True,2,0,0,2022
 13074,nLighten Chester MAN1,nLighten HQ BV,Chester,GB,United Kingdom,Europe,53.245819,-2.935048,True,2,0,0,2022
@@ -4775,21 +4775,21 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 13311,DCI Indonesia (H2-01),DCI Indonesia,Karawang,ID,Indonesia,Asia Pacific,-6.404877,107.254362,True,6,1,0,2023
 13312,DCI Indonesia (H2-02),DCI Indonesia,Karawang,ID,Indonesia,Asia Pacific,-6.404877,107.254362,True,7,1,0,2023
 13313,MDC San Diego,MDC Data Centers,San Diego,US,United States,North America,32.594192,-117.085384,True,3,0,1,2023
-13322,ITB2 Datacenter Deventer,ITB-Kwadraat B.V.,Deventer,NL,"Netherlands, Kingdom of the",Europe,52.238674,6.195148,True,6,0,3,2023
-13323,ITB2 Datacenter Apeldoorn,ITB-Kwadraat B.V.,Apeldoorn,NL,"Netherlands, Kingdom of the",Europe,52.200471,6.025796,True,6,0,2,2023
-13324,ILA/Regeneration site PoP-Culemborg,Relined Fiber Network,Culemborg,NL,"Netherlands, Kingdom of the",Europe,,,False,0,0,0,2023
-13325,ILA/Regeneration site PoP-Dodewaard,Relined Fiber Network,Dodewaard,NL,"Netherlands, Kingdom of the",Europe,51.92705,5.66586,True,0,0,0,2023
-13326,ILA/Regeneration site PoP-Doetinchem,Relined Fiber Network,Doetinchem,NL,"Netherlands, Kingdom of the",Europe,51.98303,6.25283,True,0,0,0,2023
-13327,ILA/Regeneration site PoP-Eemshaven,Relined Fiber Network,Eemshaven,NL,"Netherlands, Kingdom of the",Europe,53.43473,6.86839,True,0,0,0,2023
-13328,ILA/Regeneration site PoP-Ens,Relined Fiber Network,Ens,NL,"Netherlands, Kingdom of the",Europe,52.613664,5.807626,True,0,0,0,2023
+13322,ITB2 Datacenter Deventer,ITB-Kwadraat B.V.,Deventer,NL,Netherlands,Europe,52.238674,6.195148,True,6,0,3,2023
+13323,ITB2 Datacenter Apeldoorn,ITB-Kwadraat B.V.,Apeldoorn,NL,Netherlands,Europe,52.200471,6.025796,True,6,0,2,2023
+13324,ILA/Regeneration site PoP-Culemborg,Relined Fiber Network,Culemborg,NL,Netherlands,Europe,,,False,0,0,0,2023
+13325,ILA/Regeneration site PoP-Dodewaard,Relined Fiber Network,Dodewaard,NL,Netherlands,Europe,51.92705,5.66586,True,0,0,0,2023
+13326,ILA/Regeneration site PoP-Doetinchem,Relined Fiber Network,Doetinchem,NL,Netherlands,Europe,51.98303,6.25283,True,0,0,0,2023
+13327,ILA/Regeneration site PoP-Eemshaven,Relined Fiber Network,Eemshaven,NL,Netherlands,Europe,53.43473,6.86839,True,0,0,0,2023
+13328,ILA/Regeneration site PoP-Ens,Relined Fiber Network,Ens,NL,Netherlands,Europe,52.613664,5.807626,True,0,0,0,2023
 13329,ILA/Regeneration site PoP-Fanø,Relined Fiber Network,Fanø,DK,Denmark,Europe,55.41808,8.398957,True,0,0,0,2023
-13330,ILA/Regeneration site PoP-Hooghalen,Relined Fiber Network,Hooghalen,NL,"Netherlands, Kingdom of the",Europe,,,False,0,0,0,2023
-13331,ILA/Regeneration site PoP-Krimpen aan den IJssel,Relined Fiber Network,Krimpen aan den IJssel,NL,"Netherlands, Kingdom of the",Europe,51.910842,4.629424,True,0,0,0,2023
-13332,ILA/Regeneration site PoP-Lelystad,Relined Fiber Network,Lelystad,NL,"Netherlands, Kingdom of the",Europe,,,False,0,0,0,2023
-13333,ILA/Regeneration site PoP-Maasbracht,Relined Fiber Network,Maasbracht,NL,"Netherlands, Kingdom of the",Europe,51.147893,5.911645,True,0,0,0,2023
-13334,ILA/Regeneration site PoP-Middenmeer,Relined Fiber Network,Middenmeer,NL,"Netherlands, Kingdom of the",Europe,,,False,0,0,0,2023
-13335,ILA/Regeneration site PoP-Zwolle,Relined Fiber Network,Zwolle,NL,"Netherlands, Kingdom of the",Europe,,,False,0,0,0,2023
-13339,Qupra DC,Qupra B.V.,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.395257,4.86353,True,81,10,4,2023
+13330,ILA/Regeneration site PoP-Hooghalen,Relined Fiber Network,Hooghalen,NL,Netherlands,Europe,,,False,0,0,0,2023
+13331,ILA/Regeneration site PoP-Krimpen aan den IJssel,Relined Fiber Network,Krimpen aan den IJssel,NL,Netherlands,Europe,51.910842,4.629424,True,0,0,0,2023
+13332,ILA/Regeneration site PoP-Lelystad,Relined Fiber Network,Lelystad,NL,Netherlands,Europe,,,False,0,0,0,2023
+13333,ILA/Regeneration site PoP-Maasbracht,Relined Fiber Network,Maasbracht,NL,Netherlands,Europe,51.147893,5.911645,True,0,0,0,2023
+13334,ILA/Regeneration site PoP-Middenmeer,Relined Fiber Network,Middenmeer,NL,Netherlands,Europe,,,False,0,0,0,2023
+13335,ILA/Regeneration site PoP-Zwolle,Relined Fiber Network,Zwolle,NL,Netherlands,Europe,,,False,0,0,0,2023
+13339,Qupra DC,Qupra B.V.,Amsterdam,NL,Netherlands,Europe,52.395257,4.86353,True,81,10,4,2023
 13340,Pulsant Manchester NW-1,Pulsant,Manchester,GB,United Kingdom,Europe,53.46131,-2.324106,True,16,2,1,2023
 13345,TELLCORP - INTERNET DATA CENTER,TELLCORP - TELECOMUNICACOES CORPORATIVAS LTDA,Caucaia,BR,Brazil,South America,-3.739784,-38.618587,True,3,0,0,2023
 13346,PeeringDB Example Facility North,PeeringDB Example Organization,Example Town,AQ,Antarctica,Other,-82.862752,135.0,True,0,1,1,2023
@@ -4858,7 +4858,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 13513,Lumen Pittsburgh,Lumen Technologies Inc,Pittsburgh,US,United States,North America,40.425388,-79.970352,True,1,0,0,2023
 13514,Lumen Philadelphia,Lumen Technologies Inc,Philadelphia,US,United States,North America,39.959621,-75.161021,True,1,0,0,2023
 13515,BIX-SEEF-POP,Bahrain Internet Exchange,Seef,BH,Bahrain,Middle East,26.235632,50.54153,True,0,0,0,2023
-13516,"AlexHost, Netherlands",AlexHost SRL,Dronten,NL,"Netherlands, Kingdom of the",Europe,52.543805,5.704895,True,1,0,0,2023
+13516,"AlexHost, Netherlands",AlexHost SRL,Dronten,NL,Netherlands,Europe,52.543805,5.704895,True,1,0,0,2023
 13517,PKIX Islamabad,PKIX,Islamabad,PK,Pakistan,Asia Pacific,33.673603,73.054592,True,2,0,0,2023
 13531,Web Werks Mumbai 2,Web Werks DataCenter Pvt. Ltd.,"Navi Mumbai,",IN,India,Asia Pacific,,,False,4,1,0,2023
 13532,Web Werks Hyderabad,Web Werks DataCenter Pvt. Ltd.,"Serilingampally,Hyderabad",IN,India,Asia Pacific,17.461865,78.343068,True,3,0,0,2023
@@ -4966,9 +4966,9 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 13846,YOTTA D1,Yotta Data Services Private Limited,Greater Noida,IN,India,Asia Pacific,28.55235,77.48342,True,17,2,0,2023
 13849,Mountain West Technologies - Casper,Mountain West Technologies Corporation,Casper,US,United States,North America,42.849554,-106.326238,True,3,0,0,2023
 13850,Mountain West Technologies - Cheyenne,Mountain West Technologies Corporation,Cheyenne,US,United States,North America,41.175834,-104.82786,True,3,0,0,2023
-13856,NorthC Groningen 2,NorthC Datacenters,Groningen,NL,"Netherlands, Kingdom of the",Europe,53.207467,6.473884,True,2,0,0,2023
-13857,NorthC Rotterdam Zestienhoven 2,NorthC Datacenters,Rotterdam,NL,"Netherlands, Kingdom of the",Europe,51.953115,4.44805,True,1,0,2,2023
-13858,NorthC Eindhoven 2,NorthC Datacenters,Eindhoven,NL,"Netherlands, Kingdom of the",Europe,51.475777,5.406428,True,10,0,1,2023
+13856,NorthC Groningen 2,NorthC Datacenters,Groningen,NL,Netherlands,Europe,53.207467,6.473884,True,2,0,0,2023
+13857,NorthC Rotterdam Zestienhoven 2,NorthC Datacenters,Rotterdam,NL,Netherlands,Europe,51.953115,4.44805,True,1,0,2,2023
+13858,NorthC Eindhoven 2,NorthC Datacenters,Eindhoven,NL,Netherlands,Europe,51.475777,5.406428,True,10,0,1,2023
 13860,Marunouchi Direct Access Ohtemachi Data Center 1,"Marunouchi Direct Access Co., Ltd.",Tokyo,JP,Japan,Asia Pacific,,,False,3,0,0,2023
 13862,BR.Digital Cuiabá (CBA1),BR.Digital,Cuiabá,BR,Brazil,South America,-15.637312,-56.024933,True,2,1,1,2023
 13865,BR.Digital Cuiabá (CBA2),BR.Digital,Cuiabá,BR,Brazil,South America,-15.602172,-56.101585,True,3,0,1,2023
@@ -5025,7 +5025,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 14045,Cabase CNQ,Cámara Argentina de Internet (CABASE),Corrientes,AR,Argentina,South America,-27.472261,-58.818661,True,0,0,0,2023
 14049,STTGDC JKT1,STTGDC,Bekasi,ID,Indonesia,Asia Pacific,-6.373337,107.201313,True,2,1,0,2023
 14059,Hostzone Data Center CGE1,Hostzone Tecnologia LTDA,Campina Grande,BR,Brazil,South America,,,False,1,0,0,2023
-14068,Interconnect Services DC3 's-Hertogenbosch,Interconnect Services BV,'s-Hertogenbosch,NL,"Netherlands, Kingdom of the",Europe,51.691408,5.353065,True,5,1,5,2023
+14068,Interconnect Services DC3 's-Hertogenbosch,Interconnect Services BV,'s-Hertogenbosch,NL,Netherlands,Europe,51.691408,5.353065,True,5,1,5,2023
 14075,Mauritius Telecom RBDC,Mauritius Telecom Ltd,Rose Belle,MU,Mauritius,Africa,-20.420012,57.609248,True,0,0,0,2023
 14076,Mauritius Telecom RHDC,Mauritius Telecom Ltd,Rose Hill,MU,Mauritius,Africa,,,False,0,0,0,2023
 14082,RUBIX DATACENTER - DC-1,RUBIX DATACENTER,Le Creusot,FR,France,Europe,,,False,0,0,0,2023
@@ -5105,10 +5105,10 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 14316,nLighten Leeds LBA1,nLighten HQ BV,Normanton,GB,United Kingdom,Europe,53.699308,-1.397674,True,2,0,0,2023
 14325,Open DC PE1 - Suntech Penang Cybercity,OPEN DC SDN BHD,Penang,MY,Malaysia,Asia Pacific,5.325826,100.286772,True,5,3,0,2023
 14327,CoreSite - Miami (MI2),CoreSite,Doral,US,United States,North America,25.793318,-80.333581,True,4,2,1,2023
-14330,Cellnex Datacenter Rotterdam,Cellnex Netherlands B.V.,Rotterdam,NL,"Netherlands, Kingdom of the",Europe,51.875343,4.449031,True,2,0,1,2023
-14331,Cellnex Datacenter Amsterdam,Cellnex Netherlands B.V.,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.336273,4.886635,True,9,0,3,2023
-14332,Cellnex Datacenter Hilversum,Cellnex Netherlands B.V.,Hilversum,NL,"Netherlands, Kingdom of the",Europe,52.242621,5.164383,True,4,0,2,2023
-14333,Cellnex Datacenter Alphen aan den Rijn,Cellnex Netherlands B.V.,Alphen aan den Rijn,NL,"Netherlands, Kingdom of the",Europe,52.136933,4.646501,True,3,0,1,2023
+14330,Cellnex Datacenter Rotterdam,Cellnex Netherlands B.V.,Rotterdam,NL,Netherlands,Europe,51.875343,4.449031,True,2,0,1,2023
+14331,Cellnex Datacenter Amsterdam,Cellnex Netherlands B.V.,Amsterdam,NL,Netherlands,Europe,52.336273,4.886635,True,9,0,3,2023
+14332,Cellnex Datacenter Hilversum,Cellnex Netherlands B.V.,Hilversum,NL,Netherlands,Europe,52.242621,5.164383,True,4,0,2,2023
+14333,Cellnex Datacenter Alphen aan den Rijn,Cellnex Netherlands B.V.,Alphen aan den Rijn,NL,Netherlands,Europe,52.136933,4.646501,True,3,0,1,2023
 14336,Scala Data Centers SPOAPA01,Scala Data Centers,Porto Alegre,BR,Brazil,South America,-30.002768,-51.198149,True,9,1,0,2023
 14338,PIX Hilan,Hilan Telecom Ltda,Brasília,BR,Brazil,South America,-15.796123,-47.891871,True,6,0,0,2023
 14339,Scala Data Centers SMEXTP01,Scala Data Centers,Tepotzotlán,MX,Mexico,North America,19.726354,-99.206124,True,1,0,0,2023
@@ -5135,7 +5135,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 14374,Castle-IT Tours,Caste-IT SAS,Larcay,FR,France,Europe,47.349585,0.769303,True,1,0,1,2023
 14375,AtlasEdge DC Hamburg HAM002,AtlasEdge,Ahrensburg,DE,Germany,Europe,53.678625,10.27049,True,7,0,1,2023
 14379,ProRacks Datacenter- Kansas City,ProRacks Datacenter Solutions,Kansas City,US,United States,North America,39.104854,-94.568004,True,0,0,0,2023
-14380,Penta Infra Amsterdam AMS01,Penta C.V.,Haarlem,NL,"Netherlands, Kingdom of the",Europe,52.388154,4.669096,True,4,0,1,2023
+14380,Penta Infra Amsterdam AMS01,Penta C.V.,Haarlem,NL,Netherlands,Europe,52.388154,4.669096,True,4,0,1,2023
 14392,dc2scale PAR3 (Vélizy-Villacoublay),dc2scale SAS,Vélizy-Villacoublay,FR,France,Europe,48.78425,2.209191,True,11,0,0,2023
 14403,Bahnhof Gullan,Bahnhof,Kista,SE,Sweden,Europe,59.402241,17.962735,True,1,0,1,2024
 14409,eStruxture CAL-2,eStruxture Data Centers Inc.,Rocky View,CA,Canada,North America,51.201442,-113.93294,True,3,0,0,2024
@@ -5163,7 +5163,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 14510,Data Felix DF01,Data Felix srl,Caserta,IT,Italy,Europe,41.0664,14.321438,True,8,3,1,2024
 14512,Digital Edge TYO7 - Tokyo,Digital Edge DC,Chuo-ku,JP,Japan,Asia Pacific,35.685196,139.778348,True,0,0,1,2024
 14516,Hut 8 GTA2,Hut 8 HPC,Vaughan,CA,Canada,North America,43.798468,-79.529694,True,0,0,0,2024
-14519,Qonnected II Markelo (Cellnex),Qonnected B.V.,Markelo,NL,"Netherlands, Kingdom of the",Europe,52.237003,6.44128,True,3,0,0,2024
+14519,Qonnected II Markelo (Cellnex),Qonnected B.V.,Markelo,NL,Netherlands,Europe,52.237003,6.44128,True,3,0,0,2024
 14524,DCXV Czechia,DCXV INTERNATIONAL LTD,"Praha, 10",CZ,Czechia,Europe,50.080498,14.521341,True,1,0,0,2024
 14534,Kaldera,Kaldera Ltd,3rd,MU,Mauritius,Africa,,,False,1,0,0,2024
 14549,NEXTDC PH1,NEXTDC,Port Hedland,AU,Australia,Australia,-20.379668,118.611734,True,1,0,1,2024
@@ -5195,7 +5195,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 14628,Viettel (Cambodia) Pte. Ltd (VTC6),Viettel (Cambodia) Pte. Ltd.,Phnom Penh,KH,Cambodia,Asia Pacific,,,False,2,1,0,2024
 14629,Viettel (Cambodia) Pte. Ltd (VTC5),Viettel (Cambodia) Pte. Ltd.,Phnom Penh,KH,Cambodia,Asia Pacific,11.54589,104.909734,True,0,0,0,2024
 14638,Ufinet Chile Data Center Magnus II,es.lyntia,Santiago,CL,Chile,South America,-33.386875,-70.616428,True,8,0,0,2024
-14646,Greenhouse Datacenters DC3,Greenhouse Datacenters B.V.,Naaldwijk,NL,"Netherlands, Kingdom of the",Europe,52.001434,4.209414,True,16,3,3,2024
+14646,Greenhouse Datacenters DC3,Greenhouse Datacenters B.V.,Naaldwijk,NL,Netherlands,Europe,52.001434,4.209414,True,16,3,3,2024
 14651,AtlasEdge DC Vienna VIE001,AtlasEdge,Vienna,AT,Austria,Europe,48.26668,16.4215,True,0,0,0,2024
 14653,Equinix DX3 - Dubai,"Equinix, Inc.",Dubai,AE,United Arab Emirates,Middle East,25.0265,55.1867,True,2,2,0,2024
 14664,MekongNet DC,"ANGKOR DATA COMMUNICATION GROUP CO., LTD.",Phnom Penh,KH,Cambodia,Asia Pacific,11.547921,104.927022,True,1,0,0,2024
@@ -5440,7 +5440,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 15455,LSTI 401 Market,"LightSpeed Technologies, LLC",Canton,US,United States,North America,40.800863,-81.374423,True,1,0,1,2024
 15457,Portus MUC1,Portus Data Centers,Kirchheim,DE,Germany,Europe,48.158529,11.768818,True,7,1,2,2024
 15459,Turk Telekom Gayrettepe IDC,Turk Telekomunikasyon Anonim Sirketi,Gayrettepe,TR,Turkey,Middle East,41.063782,29.001482,True,18,3,0,2024
-15473,InterBox Internet,InterBox Internet,Capelle aan den IJssel,NL,"Netherlands, Kingdom of the",Europe,51.962873,4.584283,True,1,0,0,2024
+15473,InterBox Internet,InterBox Internet,Capelle aan den IJssel,NL,Netherlands,Europe,51.962873,4.584283,True,1,0,0,2024
 15475,EXA Edge DC Dusseldorf,EXA Infrastructure,Düsseldorf,DE,Germany,Europe,51.258694,6.798828,True,1,0,1,2024
 15476,San Martin,S3WIRELESS COLOMBIA S.A,Bogota,CO,Colombia,South America,4.675713,-74.065342,True,0,0,0,2024
 15477,Bogotá - Barrio Colombia,S3WIRELESS COLOMBIA S.A,Bogota,CO,Colombia,South America,4.659731,-74.066487,True,0,0,0,2024
@@ -5575,7 +5575,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 15901,Grya Data,PT. GRYA DATA INDONESIA,Denpasar,ID,Indonesia,Asia Pacific,-8.608357,115.225605,True,2,0,0,2025
 15905,SP4,Entel S.A. - EntelNet,São Paulo,BR,Brazil,South America,-23.493133,-46.810674,True,1,0,0,2025
 15908,Angola Cables,Angola Cables,Fortaleza,BR,Brazil,South America,-3.735243,-38.4623,True,6,0,0,2025
-15913,Eutel N.V.,Eutel N.V.,Oranjestad,BQ,"Bonaire, Sint Eustatius and Saba",North America,,,False,1,1,0,2025
+15913,Eutel N.V.,Eutel N.V.,Oranjestad,BQ,Caribbean Netherlands,North America,,,False,1,1,0,2025
 15919,NetRealty SEL1 - Gasan,NetRealty,Geumcheon-gu,KR,South Korea,Asia Pacific,37.479416,126.887341,True,10,1,0,2025
 15934,DigiCo Brisbane BNE2 (iseek LDR2),DigiCo,Eagle Farm,AU,Australia,Australia,-27.415766,153.091707,True,3,1,0,2025
 15938,CMC Duy Tan (Hanoi),CMC Telecom,Hanoi,VN,Vietnam,Asia Pacific,21.03042,105.784363,True,0,0,0,2025
@@ -5587,7 +5587,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 15990,Velosting Ambala,VELOSTING,Ambala,IN,India,Asia Pacific,30.367963,76.777943,True,1,0,0,2025
 15991,Velosting YamunaNagar,VELOSTING,YamunaNagar,IN,India,Asia Pacific,,,False,1,0,0,2025
 15994,Alastyr Datacenter,Alastyr Telekomunikasyon A.S.,Izmir,TR,Turkey,Middle East,38.421333,27.1859,True,1,0,0,2025
-15997,ZeroPlex DC01,ZeroPlex B.V.,Venlo,NL,"Netherlands, Kingdom of the",Europe,51.391569,6.186715,True,1,0,0,2025
+15997,ZeroPlex DC01,ZeroPlex B.V.,Venlo,NL,Netherlands,Europe,51.391569,6.186715,True,1,0,0,2025
 16012,Chief LY2 Building Taipei,Chief Telecom Inc.,Taipei,TW,Taiwan,Asia Pacific,25.062689,121.577749,True,1,1,0,2025
 16014,Big Network Indonesia,Big Network Indonesia,Jombang,ID,Indonesia,Asia Pacific,-7.535304,112.24141,True,0,0,0,2025
 16023,American Tower RA1,American Tower,Raleigh,US,United States,North America,35.78812,-78.726568,True,1,1,0,2025
@@ -5610,7 +5610,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 16101,CEMO DC,"CENTRIC MOBILITY (CEMO), S.R.L",Santiago,DO,Dominican Republic,North America,19.443373,-70.697215,True,11,1,0,2025
 16107,KHULNA COLO,Khulna Colo,Khulna,BD,Bangladesh,Asia Pacific,22.812213,89.557474,True,1,0,0,2025
 16109,DTEL-IX SP50,Digital Telecom IX LLC,Kyiv,UA,Ukraine,Europe,50.46436,30.33271,True,6,1,0,2025
-16111,Qupra DC2,Qupra B.V.,Amsterdam,NL,"Netherlands, Kingdom of the",Europe,52.399837,4.842327,True,6,0,1,2025
+16111,Qupra DC2,Qupra B.V.,Amsterdam,NL,Netherlands,Europe,52.399837,4.842327,True,6,0,1,2025
 16117,PIX-MP - Ministério Público do Estado de Roraima,PROCURADORIA GERAL DE JUSTICA DE RORAIMA,Boa Vista,BR,Brazil,South America,,,False,0,1,0,2025
 16125,365 Data Centers Buffalo (PA1),365 Data Centers,Philadelphia,US,United States,North America,39.962369,-75.163734,True,0,0,0,2025
 16126,365 Data Centers Philadelphia (PA1),365 Data Centers,Philadelphia,US,United States,North America,39.962369,-75.163734,True,4,1,0,2025
@@ -5685,7 +5685,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 16456,Cogent Cleveland 2,"Cogent Communications, Inc.",Cleveland,US,United States,North America,41.484768,-81.674771,True,1,0,0,2025
 16457,Cogent Columbus 2,"Cogent Communications, Inc.",Columbus,US,United States,North America,39.974016,-82.998627,True,0,0,0,2025
 16458,Galaxy Communications Corp (Ovnicom),Galaxy Communications,Ciudad de Panama,PA,Panama,North America,8.980556,-79.509843,True,0,0,0,2025
-16466,e-Quest Datacenter Veghel,e-Quest IT Diensten b.v.,Veghel,NL,"Netherlands, Kingdom of the",Europe,51.619364,5.525496,True,0,0,0,2025
+16466,e-Quest Datacenter Veghel,e-Quest IT Diensten b.v.,Veghel,NL,Netherlands,Europe,51.619364,5.525496,True,0,0,0,2025
 16467,CoreSite - Secaucus (NY3),CoreSite,Secaucus,US,United States,North America,40.784289,-74.064895,True,1,0,0,2025
 16477,Sify Infinit Spaces Limited - Lucknow,Sify Technologies Limited,Lucknow,IN,India,Asia Pacific,26.791895,81.019263,True,4,0,0,2025
 16516,PIX Amplitude,AS SISTEMAS LTDA,Belém,BR,Brazil,South America,,,False,0,1,0,2025
@@ -5838,9 +5838,9 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 17344,Quadrivium Digital (QGEN01),Quadrivium Digital,Genova,IT,Italy,Europe,44.401088,8.982633,True,0,0,1,2026
 17373,RURA,Rwanda Utilities Regulatory Authority,Kigali,RW,Rwanda,Africa,,,False,3,1,0,2026
 17378,ETIX Lille #4,Etix Everywhere,Fretin,FR,France,Europe,50.583077,3.133676,True,1,0,0,2026
-17391,Digital Realty AMS11 - Amsterdam,Digital Realty,Schiphol-Rijk,NL,"Netherlands, Kingdom of the",Europe,52.284964,4.764761,True,5,1,2,2026
-17392,Digital Realty AMS16 - Amsterdam,Digital Realty,Hoofddorp,NL,"Netherlands, Kingdom of the",Europe,,,False,0,0,0,2026
-17393,Digital Realty AMS6 - Amsterdam,Digital Realty,Schiphol-Rijk,NL,"Netherlands, Kingdom of the",Europe,52.285514,4.765644,True,0,0,0,2026
+17391,Digital Realty AMS11 - Amsterdam,Digital Realty,Schiphol-Rijk,NL,Netherlands,Europe,52.284964,4.764761,True,5,1,2,2026
+17392,Digital Realty AMS16 - Amsterdam,Digital Realty,Hoofddorp,NL,Netherlands,Europe,,,False,0,0,0,2026
+17393,Digital Realty AMS6 - Amsterdam,Digital Realty,Schiphol-Rijk,NL,Netherlands,Europe,52.285514,4.765644,True,0,0,0,2026
 17394,MEVSPACE DC-2,Mevspace sp. z o.o.,Warsaw,PL,Poland,Europe,52.178277,21.060198,True,1,0,0,2026
 17396,Digital Realty ROM1 - Rome,Digital Realty,Roma,IT,Italy,Europe,41.776142,12.489193,True,0,0,0,2026
 17410,Netoip DC01,Netoip.com srl,Ancona,IT,Italy,Europe,43.563151,13.512423,True,3,0,0,2026
@@ -5887,7 +5887,7 @@ facility_id,facility_name,org_name,city,country_code,country_name,region,latitud
 17660,BR.Digital Campo Grande (CPE1),BR.Digital,Campo Grande,BR,Brazil,South America,-20.459741,-54.62644,True,1,1,0,2026
 17683,Biznet Yogyakarta Technocenter Jefferson,Biznet Networks,Yogyakarta,ID,Indonesia,Asia Pacific,-7.783228,110.365837,True,1,0,0,2026
 17684,Biznet Technocenter Semarang,Biznet Networks,Semarang,ID,Indonesia,Asia Pacific,-6.982678,110.392717,True,0,0,0,2026
-17702,IAF DC1,IAF B.V.,Doetinchem,NL,"Netherlands, Kingdom of the",Europe,51.971192,6.272286,True,0,0,0,2026
+17702,IAF DC1,IAF B.V.,Doetinchem,NL,Netherlands,Europe,51.971192,6.272286,True,0,0,0,2026
 17704,Cloudnium Phoenix (Tempe),Cloudnium LLC,Tempe,US,United States,North America,33.394674,-111.952423,True,0,0,0,2026
 17705,Cloudnium Chicago (Lombard),Cloudnium LLC,Lombard,US,United States,North America,41.849371,-88.029604,True,0,0,0,2026
 17713,iHost Mark-1,iHost,Chișinău,MD,Moldova,Europe,47.053789,28.833881,True,0,0,0,2026
