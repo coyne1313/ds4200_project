@@ -57,9 +57,10 @@ box = ax.boxplot(
     tick_labels=box_labels,
     patch_artist=True,
     showfliers=False,
+    medianprops={'color': 'black', 'linewidth': 1.5},
 )
 for patch, label in zip(box['boxes'], box_labels):
-    patch.set_facecolor(color_by_continent[label])
+    patch.set_facecolor('lightskyblue')
     patch.set_alpha(0.7)
 
 ax.set_yscale('symlog', linthresh=1)

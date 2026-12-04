@@ -34,39 +34,45 @@
 
     <div class="prose">
       <p>
-        A facility listing answers “does this building exist in the directory?”
-        This chart asks what is inside it. <em>Networks</em> are autonomous
-        systems that have listed themselves at the site. <em>Carriers</em> are
-        transport providers that can be reached there. Both counts are
-        self-reported, so zeros are common: many sites have networks listed
-        and no carriers, or the reverse.
+        While the facility directory tells us where infrastructure exists, 
+        this chart provides a better understanding of what exists within 
+        each facility. <em>Networks</em> represent autonomous systems that 
+        have listed themselves at a given site, while <em>carriers</em> 
+        represent transport providers accessible through that site. Both 
+        metrics are self-reported, meaning that a facility may have a 
+        number of listed networks but no listed carriers, or vice versa.
       </p>
       <p>
-        The cloud of points sits near the origin on every continent. The
-        median facility has two or three networks and zero listed carriers.
-        The interesting structure is the long tail: facilities with tens or
-        hundreds of networks, and a smaller set that also stack up on the
-        carrier axis. Those are the carrier hotels and major colocation
-        campuses — Equinix, Digital Realty, DE-CIX-adjacent buildings — where
-        peering actually happens at scale.
+        Across all continents, the majority of facilities are concentrated 
+        around the origin, with the median facility housing two or three 
+        networks and zero listed carriers. What's particularly interesting 
+        is the distribution of facilities outside of this cluster. A 
+        relatively small subset of facilities house tens or even hundreds 
+        of networks, with some also having a considerable number of 
+        carriers. These tend to be larger colocation facilities and carrier 
+        hotels, such as those operated by Equinix and Digital Realty, where 
+        much of the world's interconnection activity is concentrated.
       </p>
       <p>
-        Europe reaches farther up the carrier axis than other regions. That
-        matches a market with dense city exchanges and a long history of
-        open colocation. North America and Asia Pacific fill out the
-        high-network, low-carrier band: large internet buildings that are
-        busy with networks but not always listed as multi-carrier hotels.
-        Africa, the Middle East, and South America occupy the same small-site
-        cluster; they are not a different shape of facility so much as fewer
-        points in the tail.
+        Europe generally sees higher carrier counts than other regions, 
+        which is consistent with its density of internet exchanges and 
+        established colocation market. North America and Asia Pacific, 
+        comparatively, have a greater presence of facilities with high 
+        network counts but relatively few listed carriers. Africa, the 
+        Middle East, and South America follow a similar overall distribution 
+        to the other regions. The primary difference is not necessarily 
+        the composition of their average facility, but rather the number 
+        of larger facilities that exist within each region.
       </p>
       <p>
-        The log scales are doing real work. On a linear axis the handful of
-        giant sites would flatten everyone else to the axes. The story is
-        inequality <em>within</em> the directory: interconnection is
-        concentrated in buildings, not just in countries. That is the
-        facility-level version of the
-        <a href="index.html#countries">country ranking</a>.
+        The use of logarithmic scales here is particularly important, as 
+        the presence of a handful of disproportionately large facilities 
+        would otherwise make it difficult to distinguish between the 
+        majority of smaller sites. Much like what we saw in the
+        <a href="index.html#countries">country ranking</a>, the distribution 
+        of internet infrastructure is far from uniform. At the facility 
+        level, we can see that this concentration exists not only between 
+        countries, but between individual buildings within them.
       </p>
     </div>
   </main>
