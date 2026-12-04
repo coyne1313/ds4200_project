@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project introduction — Where the internet meets</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="project.html" aria-current="page">Project introduction</a>
+      <a href="index.html">Overview</a>
+      <a href="networks.html">Networks and carriers</a>
+      <a href="continents.html">Networks by continent</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <h1>Project introduction</h1>
+    <div class="prose">
+      <p>The internet feels like it's everywhere, but it runs on physical places: data centers and interconnection facilities where networks connect to each other and exchange traffic. Where those facilities are located matters, because it can shape how accessible, fast, and reliable internet service is for the people in a region. Our project asks: how evenly distributed is the physical infrastructure that connects the world's networks?</p>
+      <p>To answer that, we work through four tasks. First, we examine where interconnection facilities are listed worldwide and look for the main clusters. Second, we measure how concentrated they are across countries and regions. Third, we check whether the pattern still holds after adjusting for population, to separate concentration from differences in country size. Fourth, we look at how facility listings have grown over time and how well connected individual sites are. The visualizations move from a global overview to more specific comparisons, and together they support one takeaway: listed physical internet infrastructure is unevenly distributed.</p>
+      <h2>Data</h2>
+      <p>Our main dataset is <a href="https://www.peeringdb.com/">PeeringDB</a>, initially accessed through <a href="https://data360.worldbank.org/en/dataset/PEERING_DB">World Bank Data360</a>. It is a public, community-maintained database of the networks, internet exchange points, and interconnection facilities that make up the core of the internet. We pulled active facility records from the <a href="https://www.peeringdb.com/api/fac">PeeringDB API</a>, giving us 5,893 facilities.</p>
+      <p>After cleaning, each facility has 14 attributes: facility and organization identifiers and names; city, country, continental region, latitude and longitude; a coordinate-availability indicator; the number of networks, exchanges, and carriers at the site; and the year the record was added to PeeringDB. These include categorical, numerical, and geographic variables. Geographic data allows us to examine location, while connectivity counts provide context about the scale of activity at individual sites. We also joined <a href="https://data.worldbank.org/indicator/SP.POP.TOTL">World Bank population estimates</a> for 2024 by country, producing a table of 249 countries and territories with facility counts and facilities per million people, including places without listed facilities.</p>
+      <p>The data has limitations. PeeringDB is maintained voluntarily by participating organizations, so it is not a complete census. About 10% of facilities (606) have no coordinates, so they cannot be shown on a facility-location map but are still counted in country totals. Thirty-four countries and territories have no World Bank population figure. Gray on the population-adjusted map marks countries or geographic areas without a matched population estimate. The data has no traffic or bandwidth measures, only counts of connections. Finally, the year-added field shows when a record was created in PeeringDB, not when a facility was built.</p>
+      <h2>Related research</h2>
+      <p>Tagat, A., &amp; Phokeer, A. (2026). Dissecting the cost of peering: Global evidence from internet exchange points (IXPs). <em>Telecommunications Policy, 50</em>(8), 103253. <a href="https://doi.org/10.1016/j.telpol.2026.103253">https://doi.org/10.1016/j.telpol.2026.103253</a></p>
+      <p>This paper explores the economics of internet exchange points and their relationship with telecommunications costs and market outcomes. The authors find associations between lower peering costs, lower broadband prices, and expanded mobile coverage. This motivates our investigation of geographic disparities in network infrastructure coverage.</p>
+      <p>Tashiro, M., Fontugne, R., &amp; Fukuda, K. (2026). IXP dependencies: Measuring the role of IXPs in the Internet topology. <em>Computer Communications, 255</em>, 108541. <a href="https://doi.org/10.1016/j.comcom.2026.108541">https://doi.org/10.1016/j.comcom.2026.108541</a></p>
+      <p>This paper explores the importance of IXPs as connectivity hubs and discusses how their impacts reach beyond directly connected members. The analysis contextualizes our investigation of the concentration of networks and exchanges across physical infrastructure.</p>
+      <h2>Visualizations and findings</h2>
+      <p>Hover over countries on the population-adjusted map to see facility density. In the country ranking, use the dropdown to compare facilities, network connections, and exchanges; click a region in the legend to highlight it. On the growth chart, click the legend to highlight a region and hover over points for details.</p>
+      <ol>
+        <li><strong>Density and count tell different stories.</strong> The country ranking shows that the top ten countries hold 59% of listed facilities. The population-adjusted map adds context: India ranks fifth by facility count but has 0.17 facilities per million people, while the Netherlands has 9.0 per million.</li>
+        <li><strong>Facilities are concentrated between countries and between buildings.</strong> The networks-versus-carriers scatter plot shows a small number of very large facilities alongside many smaller ones. The continent box plots show that the typical listed facility has two or three networks across regions.</li>
+        <li><strong>Growth is uneven, but the leaders remain.</strong> The growth chart shows Europe and North America still have the most listings, while Asia Pacific and South America have grown faster from a smaller base. The sharp 2010 jump reflects PeeringDB coming online, not a sudden boom in construction.</li>
+      </ol>
+      <p>These figures describe listed infrastructure, not a complete picture of actual internet access or traffic.</p>
+      <h2>Future work</h2>
+      <p>Future work could compare PeeringDB with other facility directories, investigate missing locations and population estimates, and incorporate traffic, bandwidth, prices, or service-quality data where available. This would help distinguish differences in reported infrastructure from differences in internet access and performance.</p>
+    </div>
+  </main>
+</body>
+</html>

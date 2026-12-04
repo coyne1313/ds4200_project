@@ -10,9 +10,13 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="page">
-  <header class="page-bar">
-    <a href="index.html#countries">← Back to the story</a>
-    <span>PeeringDB facilities</span>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="project.html">Project introduction</a>
+      <a href="index.html">Overview</a>
+      <a href="networks.html">Networks and carriers</a>
+      <a href="continents.html" aria-current="page">Networks by continent</a>
+    </nav>
   </header>
 
   <main class="page-main">
@@ -37,7 +41,7 @@
       <p>
         The map and the country ranking make the world look sharply unequal:
         Europe and North America have the buildings; Africa and much of Asia
-        do not. This chart asks a narrows the question: assuming that a facility
+        do not. This chart narrows the question: assuming that a facility
         exists, how packed is it with networks?
       </p>
       <p>
@@ -48,7 +52,7 @@
         may lead you to expect.
       </p>
       <p>
-        Hiding outliers from the giant carrier hotels
+        Showing outliers from the giant carrier hotels
         (visible as the long tail in
         <a href="networks.html">networks versus carriers</a>)
         would stretch the boxes until every continent looked the same: a
@@ -59,7 +63,7 @@
         So the geographic gap in PeeringDB is mostly a gap in <em>how many
         facilities get listed</em>, not a gap in how densely each one is
         filled. Policy and investment arguments that treat “Africa has fewer
-        networks per building” as the main fact are looking at the wrong
+        networks per building” as the main fact may be looking at the wrong
         distribution. The missing objects are the buildings themselves.
       </p>
     </div>
