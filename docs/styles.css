@@ -52,8 +52,8 @@ a:hover {
 
 .site-tabs {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  width: min(100% - 1rem, 40rem);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: min(100% - 1rem, 48rem);
   min-height: var(--site-bar-height);
   margin: 0 auto;
 }
@@ -70,7 +70,7 @@ a:hover {
   color: var(--muted);
 }
 
-.site-tab[aria-current="page"] {
+.site-tab[aria-current] {
   border-color: var(--ink);
   color: var(--ink);
   font-weight: 600;
@@ -117,7 +117,7 @@ a:hover {
   font-family: var(--sans);
 }
 
-.landing-header h1 {
+.landing-header :is(h1, h2) {
   margin-top: 0.35em;
   font-size: clamp(2.35rem, 5.25vw, 4.6rem);
   line-height: 1.04;
@@ -148,7 +148,7 @@ a:hover {
   border-top: 1px solid var(--line);
 }
 
-.landing-section h2 {
+.landing-section :is(h2, h3) {
   font-size: clamp(1.55rem, 2.7vw, 2.3rem);
 }
 
@@ -237,7 +237,8 @@ a:hover {
 }
 
 h1,
-h2 {
+h2,
+h3 {
   margin: 0;
   font-family: var(--serif);
   font-weight: 500;
@@ -347,6 +348,22 @@ h2 {
   margin-bottom: 0.75rem;
 }
 
+.story-conclusion {
+  width: min(42rem, calc(100% - 3rem));
+  min-height: calc(100vh - var(--site-bar-height));
+  min-height: calc(100svh - var(--site-bar-height));
+  scroll-snap-align: start;
+}
+
+.related-views {
+  margin: 0.85em 0 0;
+  padding-inline-start: 1.25em;
+}
+
+.related-views li + li {
+  margin-top: 0.65em;
+}
+
 .lede {
   font-size: 1.05rem;
   max-width: 62ch;
@@ -380,6 +397,16 @@ figcaption {
 
 .prose p {
   margin: 0;
+}
+
+@media (max-width: 425px) {
+  :root {
+    --site-bar-height: 4.25rem;
+  }
+
+  .site-tab {
+    padding-inline: 0.25rem;
+  }
 }
 
 @media (max-width: 760px) {
