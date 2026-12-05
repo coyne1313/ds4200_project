@@ -35,17 +35,26 @@ countries = pd.read_csv(CLEAN / "country_table.csv", keep_default_na=False, na_v
 ts = pd.read_csv(CLEAN / "facilities_by_year.csv")
 
 # ================================================================ CHART 1
-# Top 20 countries by number of facilities, colored by region.
+# Compare three metrics for the same 20 countries with the most facilities.
 top = countries.nlargest(20, "facilities")
 
 pick_region = alt.selection_point(fields=["region"], bind="legend")
+ranking_metric = alt.param(
+    name="rankingMetric",
+    value="facilities",
+    bind=alt.binding_select(
+        options=["facilities", "networks", "exchanges"],
+        labels=["Facilities", "Network connections", "Exchanges"],
+        name="Compare by: ",
+    ),
+)
 
 bars = (
     alt.Chart(top)
     .mark_bar()
     .encode(
         y=alt.Y("country_name:N", sort="-x", title=None),
-        x=alt.X("facilities:Q", title="Number of facilities"),
+        x=alt.X("metric_value:Q", title="Count"),
         color=alt.Color("region:N", scale=region_scale,
                         legend=alt.Legend(title="Region (click to highlight)")),
         opacity=alt.condition(pick_region, alt.value(1), alt.value(0.25)),
@@ -54,6 +63,7 @@ bars = (
             alt.Tooltip("region:N", title="Region"),
             alt.Tooltip("facilities:Q", title="Facilities"),
             alt.Tooltip("networks:Q", title="Network connections", format=","),
+            alt.Tooltip("exchanges:Q", title="Exchanges", format=","),
             alt.Tooltip("fac_per_million:Q", title="Facilities per million people", format=".2f"),
         ],
     )
@@ -65,17 +75,22 @@ labels = (
     .mark_text(align="left", dx=4, fontSize=11)
     .encode(
         y=alt.Y("country_name:N", sort="-x"),
-        x="facilities:Q",
-        text="facilities:Q",
+        x="metric_value:Q",
+        text=alt.Text("metric_value:Q", format=","),
     )
 )
 
-chart1 = (bars + labels).properties(
-    width=620, height=480,
-    title=alt.TitleParams(
-        "Ten countries host about 60% of the world's interconnection facilities",
-        subtitle="Top 20 countries by number of PeeringDB facilities, colored by region",
-    ),
+chart1 = (
+    (bars + labels)
+    .transform_calculate(metric_value="datum[rankingMetric]")
+    .add_params(ranking_metric)
+    .properties(
+        width=620, height=480,
+        title=alt.TitleParams(
+            "Connections and facilities by country",
+            subtitle="The 20 countries with the most PeeringDB facilities, colored by region",
+        ),
+    )
 )
 style(chart1).save(OUT / "chart1_top_countries.html")
 

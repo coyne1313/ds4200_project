@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="overview">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,25 +10,107 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <header class="site-bar">
+    <nav class="site-tabs" aria-label="Project pages">
+      <a class="site-tab" href="index.html" aria-current="page">Overview</a>
+      <a class="site-tab" href="networks.html">Networks and Carriers</a>
+      <a class="site-tab" href="continents.html">Networks by Continent</a>
+    </nav>
+  </header>
+
   <nav class="dots" aria-label="Story sections">
-    <a href="#density" class="is-active" data-scene="density" aria-label="Facility density map"></a>
-    <a href="#growth" data-scene="growth" aria-label="Growth by region"></a>
-    <a href="#countries" data-scene="countries" aria-label="Top countries"></a>
+    <a href="#introduction" aria-label="Project introduction" aria-current="location"></a>
+    <a href="#density" aria-label="Facility density map"></a>
+    <a href="#growth" aria-label="Growth by region"></a>
+    <a href="#countries" aria-label="Top countries"></a>
   </nav>
 
   <main class="story">
+    <article class="landing" id="introduction" aria-labelledby="introduction-title">
+      <figure class="landing-photo">
+        <img src="img/tower.png" alt="Communications tower" width="989" height="1477" fetchpriority="high">
+      </figure>
+
+      <div class="landing-copy">
+        <header class="landing-header">
+          <p class="kicker">Internet infrastructure</p>
+          <h1 id="introduction-title">Project introduction</h1>
+          <p class="landing-lede">
+            The internet feels like it's everywhere, but it runs on physical places: data centers and interconnection facilities where networks connect to each other and exchange traffic. Where those facilities are located matters, because it can shape how accessible, fast, and reliable internet service is for the people in a region. Our project asks: how evenly distributed is the physical infrastructure that connects the world's networks?
+          </p>
+        </header>
+        <p>
+          To answer that, we work through four tasks. First, we examine where interconnection facilities are listed worldwide and look for the main clusters. Second, we measure how concentrated they are across countries and regions. Third, we check whether the pattern still holds after adjusting for population, to separate concentration from differences in country size. Fourth, we look at how facility listings have grown over time and how well connected individual sites are. The visualizations move from a global overview to more specific comparisons, and together they support one takeaway: listed physical internet infrastructure is unevenly distributed.
+        </p>
+        <a class="landing-jump" href="#density">Explore the visualizations <span aria-hidden="true">↓</span></a>
+
+        <section class="landing-section">
+          <h2>Data</h2>
+          <p>
+            Our main dataset is PeeringDB, initially accessed through World Bank Data360. It is a public, community-maintained database of the networks, internet exchange points, and interconnection facilities that make up the core of the internet. We pulled active facility records from the PeeringDB API, giving us 5,893 facilities.
+          </p>
+          <p>
+            After cleaning, each facility has 14 attributes: facility and organization identifiers and names; city, country, continental region, latitude and longitude; a coordinate-availability indicator; the number of networks, exchanges, and carriers at the site; and the year the record was added to PeeringDB. These include categorical, numerical, and geographic variables. Geographic data allows us to examine location, while connectivity counts provide context about the scale of activity at individual sites. We also joined World Bank population estimates for 2024 by country, producing a table of 249 countries and territories with facility counts and facilities per million people, including places without listed facilities.
+          </p>
+          <p>
+            The data has limitations. PeeringDB is maintained voluntarily by participating organizations, so it is not a complete census. About 10% of facilities (606) have no coordinates, so they cannot be shown on a facility-location map but are still counted in country totals. Thirty-four countries and territories have no World Bank population figure. Gray on the population-adjusted map marks countries or geographic areas without a matched population estimate. The data has no traffic or bandwidth measures, only counts of connections. Finally, the year-added field shows when a record was created in PeeringDB, not when a facility was built.
+          </p>
+        </section>
+
+        <section class="landing-section">
+          <h2>Related research</h2>
+          <p class="landing-reference">
+            Tagat, A., &amp; Phokeer, A. (2026). Dissecting the cost of peering: Global evidence from internet exchange points (IXPs). <cite>Telecommunications Policy</cite>, 50(8), 103253. <a href="https://doi.org/10.1016/j.telpol.2026.103253">https://doi.org/10.1016/j.telpol.2026.103253</a>
+          </p>
+          <p>
+            This paper explores the economics of internet exchange points and their relationship with telecommunications costs and market outcomes. The authors find associations between lower peering costs, lower broadband prices, and expanded mobile coverage. This motivates our investigation of geographic disparities in network infrastructure coverage.
+          </p>
+          <p class="landing-reference">
+            Tashiro, M., Fontugne, R., &amp; Fukuda, K. (2026). IXP dependencies: Measuring the role of IXPs in the Internet topology. <cite>Computer Communications</cite>, 255, 108541. <a href="https://doi.org/10.1016/j.comcom.2026.108541">https://doi.org/10.1016/j.comcom.2026.108541</a>
+          </p>
+          <p>
+            This paper explores the importance of IXPs as connectivity hubs and discusses how their impacts reach beyond directly connected members. The analysis contextualizes our investigation of the concentration of networks and exchanges across physical infrastructure.
+          </p>
+        </section>
+
+        <section class="landing-section">
+          <h2>Visualizations and findings</h2>
+          <p>
+            Hover over countries on the <a href="#density">population-adjusted map</a> to see facility density. In the <a href="#countries">country ranking</a>, use the dropdown to compare facilities, network connections, and exchanges; click a region in the legend to highlight it. On the <a href="#growth">growth chart</a>, click the legend to highlight a region and hover over points for details.
+          </p>
+          <p>
+            <strong>Density and count tell different stories.</strong> The country ranking shows that the top ten countries hold 59% of listed facilities. The population-adjusted map adds context: India ranks fifth by facility count but has 0.17 facilities per million people, while the Netherlands has 9.0 per million.
+          </p>
+          <p>
+            <strong>Facilities are concentrated between countries and between buildings.</strong> The <a href="networks.html">networks-versus-carriers scatter plot</a> shows a small number of very large facilities alongside many smaller ones. The <a href="continents.html">continent box plots</a> show that the typical listed facility has two or three networks across regions.
+          </p>
+          <p>
+            <strong>Growth is uneven, but the leaders remain.</strong> The growth chart shows Europe and North America still have the most listings, while Asia Pacific and South America have grown faster from a smaller base. The sharp 2010 jump reflects PeeringDB coming online, not a sudden boom in construction.
+          </p>
+          <p>These figures describe listed infrastructure, not a complete picture of actual internet access or traffic.</p>
+        </section>
+
+        <section class="landing-section">
+          <h2>Future work</h2>
+          <p>
+            Future work could compare PeeringDB with other facility directories, investigate missing locations and population estimates, and incorporate traffic, bandwidth, prices, or service-quality data where available. This would help distinguish differences in reported infrastructure from differences in internet access and performance.
+          </p>
+        </section>
+      </div>
+    </article>
+
     <section class="scene" id="density">
       <div class="viz">
         <div class="viz-frame">
           <iframe
             src="charts/chart2_density_map.html"
             title="World map of PeeringDB facilities per million people"
-            loading="eager"></iframe>
+            loading="lazy"></iframe>
         </div>
       </div>
       <aside class="panel">
         <p class="kicker">Internet infrastructure</p>
-        <h1>Where the internet actually lives</h1>
+        <h2 class="scene-title">Where the internet actually lives</h2>
         <p>
           Physical infrastructure defines access to the internet. Traffic between two networks must
           cross in at least one point of interconnection: a colocation facility, a carrier hotel, or an
@@ -111,9 +193,9 @@
           countries.</strong>
         </p>
         <p>
-          This ranking is about how many buildings exist. However, the interconnectedness of
-          these buildings is more stable across continents
-          than the map might suggest. Check out
+          The dropdown compares facilities, network connections, and exchanges for the same
+          20 countries. The number of networks at a typical facility is more consistent across
+          continents than the map might suggest. Check out
           <a href="continents.html" target="_blank" rel="noopener">network counts by continent</a>.
         </p>
         <p class="note">
@@ -124,7 +206,7 @@
         <div class="viz-frame">
           <iframe
             src="charts/chart1_top_countries.html"
-            title="Top 20 countries by number of PeeringDB facilities"
+            title="Facilities, network connections, and exchanges for the 20 countries with the most PeeringDB facilities"
             loading="lazy"></iframe>
         </div>
       </div>
@@ -132,46 +214,41 @@
   </main>
 
   <script>
-    const scenes = [...document.querySelectorAll(".scene")];
-    const dots = [...document.querySelectorAll(".dots a")];
+    const storyLinks = [...document.querySelectorAll(".dots a")].map((link) => ({
+      link,
+      section: document.getElementById(link.hash.slice(1))
+    }));
 
-    function scrollToScene(id) {
-      const el = document.getElementById(id);
-      if (!el) return;
-      const html = document.documentElement;
-      html.style.scrollSnapType = "none";
-      el.scrollIntoView({ behavior: "auto", block: "start" });
-      requestAnimationFrame(() => {
-        html.style.scrollSnapType = "";
+    function updateStoryLinks() {
+      const midpoint = window.innerHeight / 2;
+      const current = storyLinks.find(({ section }) => {
+        const { top, bottom } = section.getBoundingClientRect();
+        return top <= midpoint && bottom > midpoint;
+      });
+
+      storyLinks.forEach((entry) => {
+        if (entry === current) {
+          entry.link.setAttribute("aria-current", "location");
+        } else {
+          entry.link.removeAttribute("aria-current");
+        }
       });
     }
 
-    dots.forEach((dot) => {
-      dot.addEventListener("click", (event) => {
-        event.preventDefault();
-        scrollToScene(dot.dataset.scene);
-        history.replaceState(null, "", "#" + dot.dataset.scene);
-      });
-    });
+    window.addEventListener("scroll", updateStoryLinks, { passive: true });
+    window.addEventListener("resize", updateStoryLinks);
 
-    if (location.hash) {
-      scrollToScene(location.hash.slice(1));
+    // Keep direct chart links aligned after the landing article has laid out.
+    const initialHash = location.hash;
+    const initialSection = storyLinks.find(({ link }) => link.hash === initialHash)?.section;
+    if (initialSection && performance.getEntriesByType("navigation")[0]?.type !== "back_forward") {
+      initialSection.scrollIntoView({ block: "start" });
+      window.addEventListener("load", () => {
+        if (location.hash === initialHash) initialSection.scrollIntoView({ block: "start" });
+      }, { once: true });
     }
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          const id = entry.target.id;
-          dots.forEach((dot) => {
-            dot.classList.toggle("is-active", dot.dataset.scene === id);
-          });
-        });
-      },
-      { threshold: 0.55 }
-    );
-
-    scenes.forEach((scene) => observer.observe(scene));
+    updateStoryLinks();
   </script>
 </body>
 </html>
