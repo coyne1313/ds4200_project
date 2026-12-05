@@ -15,6 +15,7 @@
       <a class="site-tab" href="index.html" aria-current="page">Overview</a>
       <a class="site-tab" href="networks.html">Networks and Carriers</a>
       <a class="site-tab" href="continents.html">Networks by Continent</a>
+      <a class="site-tab" href="#conclusion">Conclusion</a>
     </nav>
   </header>
 
@@ -23,6 +24,7 @@
     <a href="#density" aria-label="Facility density map"></a>
     <a href="#growth" aria-label="Growth by region"></a>
     <a href="#countries" aria-label="Top countries"></a>
+    <a href="#conclusion" aria-label="Conclusion"></a>
   </nav>
 
   <main class="story">
@@ -88,13 +90,6 @@
             <strong>Growth is uneven, but the leaders remain.</strong> The growth chart shows Europe and North America still have the most listings, while Asia Pacific and South America have grown faster from a smaller base. The sharp 2010 jump reflects PeeringDB coming online, not a sudden boom in construction.
           </p>
           <p>These figures describe listed infrastructure, not a complete picture of actual internet access or traffic.</p>
-        </section>
-
-        <section class="landing-section">
-          <h2>Future work</h2>
-          <p>
-            Future work could compare PeeringDB with other facility directories, investigate missing locations and population estimates, and incorporate traffic, bandwidth, prices, or service-quality data where available. This would help distinguish differences in reported infrastructure from differences in internet access and performance.
-          </p>
         </section>
       </div>
     </article>
@@ -211,9 +206,58 @@
         </div>
       </div>
     </section>
+
+    <section class="page-main story-conclusion" id="conclusion" aria-labelledby="conclusion-title" tabindex="-1">
+      <div class="landing-copy">
+        <header class="landing-header">
+          <p class="kicker">Internet infrastructure</p>
+          <h2 id="conclusion-title">Conclusion</h2>
+          <p class="landing-lede">
+            Listed physical internet infrastructure is unevenly distributed at every
+            scale we looked at. By country, the top ten hold about 59% of all PeeringDB
+            facilities. By region, Europe and North America lead in both totals and
+            density, while Asia Pacific and South America are growing faster from
+            smaller bases. By building, most facilities are small and a handful of
+            carrier hotels hold most networks and carriers. A typical facility looks
+            similar on every continent, so the gap is mainly in how many facilities
+            are listed, not in how large each one is.
+          </p>
+        </header>
+        <p>
+          These results describe PeeringDB listings, which are voluntary and
+          self-reported. They do not measure actual traffic, bandwidth, price,
+          or quality of access.
+        </p>
+
+        <section class="landing-section" id="more-charts">
+          <h3>More views</h3>
+          <ul class="related-views">
+            <li>
+              <a href="networks.html">Networks vs. carriers</a>:
+              most facilities have only two or three networks, while a few carrier
+              hotels hold far more. Europe tends to have higher carrier counts.
+            </li>
+            <li>
+              <a href="continents.html">Networks per facility by continent</a>:
+              median facility size barely changes across continents, so the gap is
+              in the number of facilities, not their size.
+            </li>
+          </ul>
+        </section>
+
+        <section class="landing-section" id="future-work">
+          <h3>Future work</h3>
+          <p>
+            Future work could compare PeeringDB with other facility directories, investigate missing locations and population estimates, and incorporate traffic, bandwidth, prices, or service-quality data where available. This would help distinguish differences in reported infrastructure from differences in internet access and performance.
+          </p>
+        </section>
+      </div>
+    </section>
   </main>
 
   <script>
+    const overviewTab = document.querySelector('.site-tab[href="index.html"]');
+    const conclusionTab = document.querySelector('.site-tab[href="#conclusion"]');
     const storyLinks = [...document.querySelectorAll(".dots a")].map((link) => ({
       link,
       section: document.getElementById(link.hash.slice(1))
@@ -233,14 +277,22 @@
           entry.link.removeAttribute("aria-current");
         }
       });
+
+      if (current?.link.hash === "#conclusion") {
+        overviewTab.removeAttribute("aria-current");
+        conclusionTab.setAttribute("aria-current", "location");
+      } else {
+        conclusionTab.removeAttribute("aria-current");
+        overviewTab.setAttribute("aria-current", "page");
+      }
     }
 
     window.addEventListener("scroll", updateStoryLinks, { passive: true });
     window.addEventListener("resize", updateStoryLinks);
 
-    // Keep direct chart links aligned after the landing article has laid out.
+    // Keep direct section links aligned after the landing article has laid out.
     const initialHash = location.hash;
-    const initialSection = storyLinks.find(({ link }) => link.hash === initialHash)?.section;
+    const initialSection = document.getElementById(initialHash.slice(1));
     if (initialSection && performance.getEntriesByType("navigation")[0]?.type !== "back_forward") {
       initialSection.scrollIntoView({ block: "start" });
       window.addEventListener("load", () => {
