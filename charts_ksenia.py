@@ -1,19 +1,3 @@
-"""
-charts_ksenia.py  --  3 Altair charts for "The Geography of the Internet".
-
-Run from the repo root AFTER clean_data.py:
-    pip install altair pandas
-    python charts_ksenia.py
-
-Writes 3 standalone HTML files to charts/ (open them in a browser):
-    chart1_top_countries.html    bar chart, colored by region. Interactions: measure dropdown
-                                 (incl. per million), hide-US checkbox, legend click, tooltip
-    chart2_density_map.html      two maps (total facilities / facilities per million).
-                                 Interactions: "Zoom to" dropdown (moves both maps), tooltip
-    chart3_growth_by_region.html line chart over time. Interactions: view dropdown
-                                 (indexed / running total / new per year), legend click, tooltip
-"""
-
 from pathlib import Path
 
 import altair as alt
@@ -25,9 +9,7 @@ OUT.mkdir(exist_ok=True)
 
 WORLD_URL = "https://cdn.jsdelivr.net/npm/vega-datasets@v1.29.0/data/world-110m.json"
 
-# ---------------------------------------------------------------- shared look
-# One color per region, used in charts 1 and 3 so the figures match.
-# ("Other" = 2 facilities in Antarctica; it is left out so it doesn't clutter the legend.)
+
 REGIONS = ["Europe", "North America", "Asia Pacific", "South America",
            "Africa", "Australia", "Middle East"]
 REGION_COLORS = ["#4C78A8", "#F58518", "#54A24B", "#E45756",
@@ -45,17 +27,15 @@ def style(chart):
             .configure_legend(labelFontSize=12, titleFontSize=13))
 
 
-# ---------------------------------------------------------------- data
+# ---------------------------------------------------------------- 
 countries = pd.read_csv(CLEAN / "country_table.csv", keep_default_na=False, na_values=[""])
 ts = pd.read_csv(CLEAN / "facilities_by_year.csv")
 
-# ================================================================ CHART 1
-# Top 20 countries, colored by region.
-#  - Dropdown: facilities / facilities per million people / network connections / exchanges.
-#    The ranking re-sorts itself for whichever measure is chosen.
-#  - Checkbox: hide the United States (its bar is so long it squashes everyone else).
-#  - Legend click: highlight one region.
-MIN_FAC_PER_MILLION = 5   # per-million view only ranks countries with at least this many facilities
+# Minimum facility count required for countries in the per-million ranking.
+MIN_FAC_PER_MILLION = 5
+
+
+
 
 metric_param = alt.param(
     name="metric",
@@ -140,9 +120,6 @@ chart1 = (
 style(chart1).save(OUT / "chart1_top_countries.html")
 
 # ================================================================ CHART 2
-# Two choropleths stacked (a "facet"): total facilities on top, facilities per million below,
-# so you can see which countries change once population is taken into account.
-# One "Zoom to" dropdown moves both maps. No-data countries are gray with their own legend swatch.
 geo = countries.dropna(subset=["numeric_id"]).copy()
 geo["numeric_id"] = geo["numeric_id"].astype(int)
 
@@ -277,11 +254,6 @@ chart2 = (
 style(chart2).save(OUT / "chart2_density_map.html")
 
 # ================================================================ CHART 3
-# Facility listings over time, by region. A dropdown switches the view:
-#   Indexed (2015 = 100)  growth relative to each region's own starting size
-#   Running total        cumulative listings
-#   New per year         listings added each year
-# 'Other' is 2 facilities in Antarctica, so it is left out of this chart.
 ts = ts[ts["region"] != "Other"].copy()
 
 base_2015 = ts[ts["year"] == 2015].set_index("region")["cumulative_facilities"]
