@@ -24,19 +24,23 @@
     <h1>Most facilities are small. A few are the internet’s living rooms.</h1>
     <p class="lede">
       Each point is one PeeringDB facility. Axes use a symmetric log scale
-      because a handful of carrier hotels dwarf everyone else.
+      because a handful of carrier hotels dwarf everyone else. A carrier hotel is a
+      building where many networks and carriers keep their equipment so they can
+      connect directly to each other.
     </p>
 
     <figure>
-      <img
-        src="img/networks_vs_carriers.png"
-        alt="Scatter plot of networks versus carriers at PeeringDB facilities, colored by continent, on symmetric log scales.">
+      <div class="chart-scroll" role="region" aria-label="Networks and carriers chart; scroll horizontally to see more" tabindex="0">
+        <img
+          src="img/networks_vs_carriers.png"
+          alt="Scatter plots of networks versus carriers at PeeringDB facilities, with one panel per continent, colored by continent and using symmetric log scales.">
+      </div>
       <figcaption>
-        Networks connected to a facility versus carriers available there.
-        Color is continent. Both axes are symlog with a linear threshold at 1.
+        Each panel is one continent. Color matches the continent colors on the other charts.
       </figcaption>
     </figure>
-    <p class="note">This chart is a static image; there are no interactive controls.</p>
+    <p class="note">Counts are self-reported, so a facility may be under- or over-listed.</p>
+    <p class="note">Points are slightly jittered to reveal overlap. This static chart can be scrolled horizontally on smaller screens.</p>
 
     <div class="prose">
       <p>

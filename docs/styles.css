@@ -383,6 +383,14 @@ figure img {
   border: 1px solid var(--line);
 }
 
+.chart-scroll {
+  overflow-x: auto;
+}
+
+.chart-scroll img {
+  min-width: 700px;
+}
+
 figcaption {
   margin-top: 0.6rem;
   font-size: 0.82rem;
