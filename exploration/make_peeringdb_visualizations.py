@@ -29,6 +29,7 @@ order = [region for region in REGION_COLORS if region in data["region"].unique()
 if not order:
     raise ValueError("No facilities with known regions and network/carrier counts.")
 
+saved_rc = plt.rcParams.copy()
 plt.rcParams.update({"font.family": "sans-serif", "font.size": 11})
 
 fig, axes = plt.subplots(2, 4, figsize=(14, 7), sharex=True, sharey=True)
@@ -49,26 +50,52 @@ fig.supxlabel("Networks listed at facility")
 fig.supylabel("Carriers listed at facility")
 fig.suptitle("Most facilities are small; a few are very large", y=0.98)
 fig.tight_layout(rect=(0.03, 0.03, 1, 0.94))
-fig.savefig(OUTPUT / "networks_vs_carriers.png", dpi=200, bbox_inches="tight")
+fig.savefig(OUTPUT / "networks_vs_carriers.png", dpi=500, bbox_inches="tight")
 plt.close(fig)
-
-fig, ax = plt.subplots(figsize=(9, 5))
-values = [data.loc[data["region"] == region, "networks"] for region in order]
-box = ax.boxplot(values, patch_artist=True, showfliers=False)
-ax.set_xticks(range(1, len(order) + 1), order, rotation=20, ha="right")
-for patch, region in zip(box["boxes"], order):
-    patch.set_facecolor(REGION_COLORS[region])
-    patch.set_alpha(0.85)
-for median in box["medians"]:
-    median.set_color("black")
-ax.set_yscale("symlog", linthresh=1)
-ax.set_ylim(bottom=0)
-ax.set_xlabel("Continent")
-ax.set_ylabel("Networks per facility")
-ax.set_title("A typical facility looks similar on every continent")
-fig.tight_layout()
-fig.savefig(OUTPUT / "facility_networks_by_continent.png", dpi=200, bbox_inches="tight")
-plt.close(fig)
+plt.rcParams.update(saved_rc)
 
 print(f"Used {len(data):,} facilities from {len(order)} regions.")
-print(f"Saved charts to {OUTPUT}")
+print(f"Saved {OUTPUT / 'networks_vs_carriers.png'}")
+
+folder = Path(__file__).parent
+data = pd.read_csv(folder / 'peeringdb_fac.csv')
+
+for column in ['net_count', 'ix_count', 'carrier_count']:
+    data[column] = pd.to_numeric(data[column], errors='coerce')
+
+data = data.dropna(subset=['net_count', 'carrier_count', 'region_continent'])
+
+continents = sorted(data['region_continent'].unique())
+
+box_data = []
+box_labels = []
+for continent in continents:
+    values = data.loc[data['region_continent'] == continent, 'net_count'].dropna()
+    if len(values) > 0:
+        box_data.append(values)
+        box_labels.append(continent)
+
+fig, ax = plt.subplots(figsize=(11, 7))
+box = ax.boxplot(
+    box_data,
+    tick_labels=box_labels,
+    patch_artist=True,
+    showfliers=False,
+    medianprops={'color': 'black', 'linewidth': 1.5},
+)
+for patch, label in zip(box['boxes'], box_labels):
+    patch.set_facecolor('lightskyblue')
+    patch.set_alpha(0.7)
+
+ax.set_yscale('symlog', linthresh=1)
+ax.set_title('Facility Network Counts by Continent')
+ax.set_xlabel('Continent')
+ax.set_ylabel('Networks connected to facility (symlog scale)')
+ax.grid(True, axis='y', alpha=0.2)
+ax.tick_params(axis='x', rotation=20)
+fig.tight_layout()
+fig.savefig(folder / 'facility_networks_by_continent.png', dpi=200)
+plt.close(fig)
+
+print(f'Used {len(data):,} facilities from {folder / "peeringdb_fac.csv"}')
+print(f'Saved {folder / "facility_networks_by_continent.png"}')
