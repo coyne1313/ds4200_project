@@ -26,7 +26,7 @@ BJ,BEN,204,Benin,1,1,0,0,Africa,14462724.0,False,0.06914326789337888
 BM,BMU,60,Bermuda,0,0,0,0,No facilities listed,64636.0,False,0.0
 BT,BTN,64,Bhutan,3,2,1,0,Asia Pacific,791524.0,False,3.790156710346117
 BO,BOL,68,Bolivia,2,3,1,0,South America,12413315.0,False,0.16111731636553167
-BQ,BES,535,"Bonaire, Sint Eustatius and Saba",1,1,1,0,North America,,True,
+BQ,BES,535,Caribbean Netherlands,1,1,1,0,North America,,True,
 BA,BIH,70,Bosnia and Herzegovina,1,2,1,0,Europe,3164253.0,False,0.31603035534769186
 BW,BWA,72,Botswana,1,2,1,0,Africa,2521139.0,False,0.3966461190755448
 BV,BVT,74,Bouvet Island,0,0,0,0,No facilities listed,,True,
@@ -155,7 +155,7 @@ MM,MMR,104,Myanmar,9,13,3,0,Asia Pacific,54500091.0,False,0.1651373389449937
 NA,NAM,516,Namibia,1,2,0,0,Africa,3030131.0,False,0.33001873516359526
 NR,NRU,520,Nauru,0,0,0,0,No facilities listed,11947.0,False,0.0
 NP,NPL,524,Nepal,8,4,2,0,Asia Pacific,29651054.0,False,0.269804911488138
-NL,NLD,528,"Netherlands, Kingdom of the",162,3608,289,653,Europe,17993485.0,False,9.003258679460927
+NL,NLD,528,Netherlands,162,3608,289,653,Europe,17993485.0,False,9.003258679460927
 NC,NCL,540,New Caledonia,2,2,1,0,Asia Pacific,292639.0,False,6.8343590567217625
 NZ,NZL,554,New Zealand,93,720,43,13,Asia Pacific,5290000.0,False,17.58034026465028
 NI,NIC,558,Nicaragua,1,0,0,0,North America,6916140.0,False,0.14458932294603638
@@ -188,7 +188,7 @@ BL,BLM,652,Saint Barthélemy,1,4,1,0,North America,,True,
 SH,SHN,654,"Saint Helena, Ascension and Tristan da Cunha",0,0,0,0,No facilities listed,,True,
 KN,KNA,659,Saint Kitts and Nevis,0,0,0,0,No facilities listed,46843.0,False,0.0
 LC,LCA,662,Saint Lucia,0,0,0,0,No facilities listed,179744.0,False,0.0
-MF,MAF,663,Saint Martin (French part),1,4,1,0,North America,26129.0,False,38.27165218722492
+MF,MAF,663,Saint Martin,1,4,1,0,North America,26129.0,False,38.27165218722492
 PM,SPM,666,Saint Pierre and Miquelon,0,0,0,0,No facilities listed,,True,
 VC,VCT,670,Saint Vincent and the Grenadines,0,0,0,0,No facilities listed,100616.0,False,0.0
 WS,WSM,882,Samoa,0,0,0,0,No facilities listed,218019.0,False,0.0
@@ -200,7 +200,7 @@ RS,SRB,688,Serbia,10,59,9,6,Europe,6586476.0,False,1.5182625731878474
 SC,SYC,690,Seychelles,0,0,0,0,No facilities listed,121354.0,False,0.0
 SL,SLE,694,Sierra Leone,2,10,3,0,Africa,8642022.0,False,0.23142732105981678
 SG,SGP,702,Singapore,46,1138,68,58,Asia Pacific,6036860.0,False,7.6198553552674735
-SX,SXM,534,Sint Maarten (Dutch part),1,2,1,0,North America,43350.0,False,23.06805074971165
+SX,SXM,534,Sint Maarten,1,2,1,0,North America,43350.0,False,23.06805074971165
 SK,SVK,703,Slovakia,6,100,15,7,Europe,5422069.0,False,1.106588647248864
 SI,SVN,705,Slovenia,11,36,6,2,Europe,2127400.0,False,5.170630816959669
 SB,SLB,90,Solomon Islands,1,0,0,0,Asia Pacific,819198.0,False,1.2207061052395147

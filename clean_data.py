@@ -1,3 +1,20 @@
+"""
+clean_data.py  --  builds the clean tables that all 3 Altair charts use.
+
+Run from the repo root:
+    pip install pandas pycountry
+    python clean_data.py
+
+Reads:
+    data/snapshot/peeringdb_fac.csv
+    data/snapshot/wb_population.csv
+    data/country_regions.csv          (put your country_regions.csv here)
+
+Writes to data/clean/:
+    facilities_clean.csv     one row per facility (all rows kept; has_coords flags the ones with lat/lon)
+    country_table.csv        one row per country (facility counts, population, facilities per million)
+    facilities_by_year.csv   region x year (new + cumulative facilities)
+"""
 
 from pathlib import Path
 
@@ -29,6 +46,8 @@ SHORT_NAMES = {
     "MD": "Moldova", "CD": "DR Congo", "CG": "Republic of the Congo",
     "LA": "Laos", "TW": "Taiwan", "PS": "Palestine", "FM": "Micronesia",
     "MO": "Macao", "BN": "Brunei", "TR": "Turkey",
+    "NL": "Netherlands", "BQ": "Caribbean Netherlands",
+    "MF": "Saint Martin", "SX": "Sint Maarten",
 }
 cr["country_name"] = cr["name"]
 for code, nice in SHORT_NAMES.items():
