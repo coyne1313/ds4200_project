@@ -23,20 +23,24 @@
     <a class="back-to-story" href="index.html#countries">← Back to the story</a>
     <h1>A typical facility looks similar on every continent</h1>
     <p class="lede">
-      Boxplots of how many networks are listed at each facility. Outliers are
-      hidden; the y-axis is a symmetric log so the upper quartiles stay readable.
+      Boxplots of how many networks are listed at each facility. The y-axis uses
+      a symmetric log scale so the upper quartiles stay readable.
     </p>
 
+    <p id="outlier-controls" hidden>
+      <label><input id="show-outliers" type="checkbox" aria-controls="continent-boxplot"> Show outliers</label>
+    </p>
     <figure>
       <div class="chart-scroll" role="region" aria-label="Networks by continent chart; scroll horizontally to see more" tabindex="0">
         <img
+          id="continent-boxplot"
           src="img/facility_networks_by_continent.png"
-          alt="Boxplots of networks listed per facility for each continent on a symmetric log scale, with outliers hidden.">
+          alt="Boxplots of networks listed per facility for each continent on a symmetric log scale.">
       </div>
       <figcaption>
         Networks per facility, by continent. Boxes show the interquartile
-        range; whiskers follow the usual 1.5× IQR rule. Extreme outliers are
-        omitted so the typical site is visible.
+        range; whiskers follow the 1.5× IQR rule.
+        <span id="outlier-status" aria-live="polite">Outliers are hidden so the typical site is visible.</span>
       </figcaption>
     </figure>
     <p class="note">This static chart can be scrolled horizontally on smaller screens.</p>
@@ -72,5 +76,23 @@
       </p>
     </div>
   </main>
+  <script>
+    const showOutliers = document.getElementById("show-outliers");
+    const boxplot = document.getElementById("continent-boxplot");
+    const outlierStatus = document.getElementById("outlier-status");
+
+    function updateBoxplot() {
+      boxplot.src = showOutliers.checked
+        ? "img/facility_networks_by_continent_outliers.png"
+        : "img/facility_networks_by_continent.png";
+      outlierStatus.textContent = showOutliers.checked
+        ? "Outliers are shown as dots beyond the whiskers."
+        : "Outliers are hidden so the typical site is visible.";
+    }
+
+    showOutliers.addEventListener("change", updateBoxplot);
+    updateBoxplot();
+    document.getElementById("outlier-controls").hidden = false;
+  </script>
 </body>
 </html>

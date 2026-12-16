@@ -75,27 +75,32 @@ for continent in continents:
         box_data.append(values)
         box_labels.append(continent)
 
-fig, ax = plt.subplots(figsize=(11, 7))
-box = ax.boxplot(
-    box_data,
-    tick_labels=box_labels,
-    patch_artist=True,
-    showfliers=False,
-    medianprops={'color': 'black', 'linewidth': 1.5},
-)
-for patch, label in zip(box['boxes'], box_labels):
-    patch.set_facecolor('lightskyblue')
-    patch.set_alpha(0.7)
+for show_outliers, image_path in (
+    (False, folder / 'facility_networks_by_continent.png'),
+    (True, OUTPUT / 'facility_networks_by_continent_outliers.png'),
+):
+    fig, ax = plt.subplots(figsize=(11, 7))
+    box = ax.boxplot(
+        box_data,
+        tick_labels=box_labels,
+        patch_artist=True,
+        showfliers=show_outliers,
+        medianprops={'color': 'black', 'linewidth': 1.5},
+        flierprops={'markersize': 3, 'markeredgecolor': '#4c78a8', 'alpha': 0.6},
+    )
+    for patch in box['boxes']:
+        patch.set_facecolor('lightskyblue')
+        patch.set_alpha(0.7)
 
-ax.set_yscale('symlog', linthresh=1)
-ax.set_title('Facility Network Counts by Continent')
-ax.set_xlabel('Continent')
-ax.set_ylabel('Networks connected to facility (symlog scale)')
-ax.grid(True, axis='y', alpha=0.2)
-ax.tick_params(axis='x', rotation=20)
-fig.tight_layout()
-fig.savefig(folder / 'facility_networks_by_continent.png', dpi=200)
-plt.close(fig)
+    ax.set_yscale('symlog', linthresh=1)
+    ax.set_title('Facility Network Counts by Continent')
+    ax.set_xlabel('Continent')
+    ax.set_ylabel('Networks connected to facility (symlog scale)')
+    ax.grid(True, axis='y', alpha=0.2)
+    ax.tick_params(axis='x', rotation=20)
+    fig.tight_layout()
+    fig.savefig(image_path, dpi=200)
+    plt.close(fig)
+    print(f'Saved {image_path}')
 
 print(f'Used {len(data):,} facilities from {folder / "peeringdb_fac.csv"}')
-print(f'Saved {folder / "facility_networks_by_continent.png"}')
